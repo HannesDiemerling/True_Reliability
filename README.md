@@ -37,11 +37,15 @@ quarto add quarto-ext/shinylive
 quarto preview
 ```
 
-`quarto add` installs the extension into `_extensions/`, which is not part of
-the repository.
+`quarto render` writes the site to `_site/`. `quarto add` installs the
+extension into `_extensions/`, which is not part of the repository.
 
 Every push to `main` publishes the site to GitHub Pages.
 
 ## License
 
-MIT
+Code: MIT (see `LICENSE`). This repository states no separate license for the workshop texts.
+
+## Author
+
+Hannes Diemerling ([GitHub](https://github.com/HannesDiemerling), ORCID [0009-0002-6027-9181](https://orcid.org/0009-0002-6027-9181))
