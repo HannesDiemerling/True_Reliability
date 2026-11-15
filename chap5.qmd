@@ -8,7 +8,7 @@ format: html
 ### Theorie: Das Ende der absoluten Gewissheit
 Wissenschaft liefert keine absoluten Wahrheiten. Jede Messung in der realen Welt enthält einen unvermeidbaren Zufallsfehler. Ein einzelner berechneter Mittelwert, der sogenannte Punktschätzer, ist mit an Sicherheit grenzender Wahrscheinlichkeit niemals exakt richtig. Die wahre Kunst der Statistik liegt darin, diese unvermeidbare Unsicherheit ehrlich zu quantifizieren.
 
-Konfidenzintervalle oder Glaubwürdigkeitsintervalle liefern beide diese Information. Sie rahmen den gemessenen Effekt ein und zeigen den Bereich der Werte, die mit den gesammelten Daten mathematisch kompatibel sind. Die Betrachtung diese Intervalle zwingt uns, die fehlerhafte und reduktive binäre Logik von signifikant und nicht signifikant zu überwinden. Anstatt eine künstliche Schwelle anzubeten, bewerten wir die gesamte Spanne der plausiblen Wahrheiten.
+Konfidenzintervalle oder Glaubwürdigkeitsintervalle liefern beide diese Information. Sie rahmen den gemessenen Effekt ein und zeigen den Bereich der Werte, die mit den gesammelten Daten mathematisch kompatibel sind. Die Betrachtung dieser Intervalle zwingt uns, die fehlerhafte und reduktive binäre Logik von signifikant und nicht signifikant zu überwinden. Anstatt eine künstliche Schwelle anzubeten, bewerten wir die gesamte Spanne der plausiblen Wahrheiten.
 
 ### Beispiel SmartRail: Die gefährliche Illusion der Präzision
 Die Deutsche Bahn evaluiert die Verspätungsreduktion durch SmartRail auf dem gesamten ICE-Netz.
@@ -23,7 +23,7 @@ Die Applikation visualisiert die gemessene Verspätungsreduktion durch SmartRail
 
 1. **Beobachten:** Bei wenigen ausgewerteten Fahrten ist das Konfidenzintervall (der dicke Balken) sehr breit. Es kreuzt die Nulllinie. SmartRail könnte die Pünktlichkeit in Wahrheit massiv verbessern oder sogar leicht verschlechtern; wir wissen es nicht. Die Unsicherheit ist zu groß für eine belastbare Schlussfolgerung.
 2. **Präzision erzwingen:** Erhöhe die Anzahl der ausgewerteten ICE-Fahrten massiv. Der berechnete Effekt bleibt exakt bei 2.5 Minuten, aber das Konfidenzintervall schrumpft dramatisch zusammen.
-3. **Erkenntnis bewerten:** Das Intervall löst sich von der Nulllinie. Du bekommst einen Eindruck davon, wie viele Fahren nötig sind, um den gesuchten Effekt mit einer bestimmten Präzision schätzen zu können.
+3. **Erkenntnis bewerten:** Das Intervall löst sich von der Nulllinie. Du bekommst einen Eindruck davon, wie viele Fahrten nötig sind, um den gesuchten Effekt mit einer bestimmten Präzision schätzen zu können.
 
 <div id="shiny-loading" style="background:#f0f4ff; border-left:4px solid #4a6fa5; border-radius:4px; padding:10px 14px; margin-bottom:10px; font-size:14px; color:#2c3e50;">
   ⏳ Die Anwendung wird geladen, dies kann bis zu 30 Sekunden dauern.
