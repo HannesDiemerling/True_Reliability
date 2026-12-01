@@ -1,39 +1,81 @@
 ---
-title: "Repräsentativität und Stichprobengröße: Ein interaktiver Workshop"
+pagetitle: "Start"
 ---
 
-## Von der Stichprobe zur Population: Dein Einstieg
+::: {.ws-hero}
+[Workshop 02 · Methodik]{.ws-eyebrow}
 
-Dieser interaktive Workshop bietet dir einen fundierten Einstieg in die Konzepte der Repräsentativität und der Stichprobengröße. Er ist für alle konzipiert, die verstehen möchten, wie verlässlich ein statistischer Effekt ist und unter welchen Bedingungen er sich von einer isolierten Studie auf die gesamte Bevölkerung verallgemeinern lässt.
+# Repräsentativität & Stichprobengröße
 
-Solltest du diesen Workshop im Rahmen einer begleiteten Veranstaltung besuchen, koordinieren die Kursleiter das weitere Vorgehen mit dir. Wenn du den Kurs eigenständig absolvierst, führt dich dieser Leitfaden durch die Struktur und die optimale Nutzung der Inhalte.
+Finde heraus, wie verlässlich ein Effekt ist und wann du von einer Stichprobe auf die ganze Population schließen darfst.
 
----
+[5 Kapitel]{.ws-pill} [ca. 75 min]{.ws-pill} [im eigenen Tempo]{.ws-pill}
 
-### Technische Grundlagen
-Die interaktiven Anwendungen basieren auf Python und Shinylive. Sie werden direkt in deinem Browser ausgeführt, sodass keine Softwareinstallation erforderlich ist. Sämtliche Daten und Berechnungen verbleiben lokal auf deinem Rechner.
+[Kapitel 1 starten](chap1.qmd){.ws-btn}
+:::
 
-Beim ersten Aufruf initialisiert der Browser im Hintergrund eine Python Laufzeitumgebung. Dieser Vorgang kann einen Moment dauern, stellt jedoch sicher, dass alle Prozesse sicher und privat auf deinem Endgerät ablaufen.
+## Worum es geht
 
----
+Dieser Workshop ist dein Einstieg in Repräsentativität und Stichprobengröße. Du erfährst, wie verlässlich ein statistischer Effekt ist. Und du siehst, unter welchen Bedingungen er sich von einer einzelnen Studie auf die gesamte Bevölkerung verallgemeinern lässt.
 
-### Navigation und Struktur
-Über das Menü auf der linken Seite gelangst du zu den einzelnen Kapiteln. Die Inhalte bauen thematisch aufeinander auf, von der Schätzung der Populationswahrheit über die Verzerrung durch fehlende Daten bis hin zur exakten Quantifizierung von Unsicherheit.
+Die Kapitel bauen aufeinander auf: von der Schätzung des wahren Werts in der Population über die Verzerrung durch fehlende Daten bis dahin, Unsicherheit genau in Zahlen zu fassen.
 
-Zur besseren Planung findest du bei jedem Abschnitt Angaben zum Schwierigkeitsgrad und zur voraussichtlichen Bearbeitungsdauer. Obwohl jedes Kapitel in sich abgeschlossen ist und separat bearbeitet werden kann, ist für ein tieferes Verständnis das Durchlaufen der empfohlenen Reihenfolge ratsam.
+## Für wen
 
----
+Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich ein statistischer Effekt ist und wann er sich verallgemeinern lässt. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn in einer begleiteten Veranstaltung, stimmt die Kursleitung das Vorgehen mit dir ab.
 
-### Aufbau der Aufgaben
-Jedes Kapitel kombiniert Theorie mit interaktiven Aufgaben. Diese Praxisbausteine laden dich dazu ein, die gelernten Konzepte unmittelbar anzuwenden und methodische Verzerrungen sowie statistische Zusammenhänge eigenständig zu explorieren.
+## So funktioniert der Workshop
 
----
+::: {.ws-steps}
+::: {}
+**1 · Lesen**
 
-### Feedback und Unterstützung
-Deine Rückmeldungen helfen dabei, dieses Lernangebot stetig zu optimieren. Bei inhaltlichen Fragen oder Anregungen kannst du dich jederzeit an die Kursleitung wenden oder die Kontaktmöglichkeiten auf dieser Plattform nutzen.
+Jedes Kapitel beginnt mit einer kurzen Erklärung und einem Beispiel.
+:::
 
-<nav class="workshop-nav">
+::: {}
+**2 · Ausprobieren**
+
+In einer App im Browser wendest du das Gelesene sofort an.
+:::
+
+::: {}
+**3 · Prüfen**
+
+Am Ende vergleichst du deine Beobachtung mit der Auflösung.
+:::
+:::
+
+Die Apps laufen mit Python und Shinylive direkt in deinem Browser. Du musst nichts installieren. Alle Daten und Berechnungen bleiben auf deinem Gerät. Beim ersten Aufruf lädt der Browser im Hintergrund eine Python-Umgebung. Das kann einen Moment dauern.
+
+In den Aufgaben wendest du die Konzepte direkt an und erkundest methodische Verzerrungen und statistische Zusammenhänge selbst.
+
+## Die Kapitel
+
+Der ganze Workshop dauert etwa 75 Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Jedes Kapitel ist in sich abgeschlossen. Am meisten lernst du, wenn du die Reihenfolge einhältst.
+
+::: {.ws-chapters}
+1. [Von der Stichprobe zur Population](chap1.qmd) [15 min]{.ws-pill}
+2. [Verzerrung durch Dropouts und Missings](chap2.qmd) [15 min]{.ws-pill}
+3. [p-Hacking und falsch-positive Ergebnisse](chap3.qmd) [15 min]{.ws-pill}
+4. [Schätzgenauigkeit und tolerierbarer Fehler](chap4.qmd) [15 min]{.ws-pill}
+5. [Unsicherheit quantifizieren](chap5.qmd) [15 min]{.ws-pill}
+:::
+
+## Fragen und Rückmeldungen
+
+Deine Rückmeldung hilft, diesen Workshop zu verbessern. Bei Fragen oder Anregungen wende dich an die Kursleitung oder nutze die [Kontaktseite von Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/kontakt/).
+
+## Die anderen Workshops
+
+::: {.ws-more}
+- [Workshop 01 · Beyond Significance](https://hannesdiemerling.github.io/Beyond_Significance/) Effekte verstehen statt p-Werte ablesen
+- [Workshop 03 · Denke Bayesianisch](https://hannesdiemerling.github.io/Thinking_Bayesian/) Bayesianische Intuition aufbauen
+- [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/) Alle Workshops, Methoden und Ressourcen im Überblick.
+:::
+
+<nav class="workshop-nav" aria-label="Kapitelnavigation">
   <span class="wnav-prev wnav-spacer"></span>
-  <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/"><span class="wnav-dir">⌂ Hub</span><span class="wnav-sub">Übersicht</span></a>
-  <a class="wnav-next" href="chap1.html"><span class="wnav-dir">Workshop starten →</span><span class="wnav-sub">Von der Stichprobe zur Population</span></a>
+  <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Alle Workshops</span></a>
+  <a class="wnav-next" href="chap1.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">1 · Von der Stichprobe zur Population</span></a>
 </nav>
