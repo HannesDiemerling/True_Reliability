@@ -31,7 +31,7 @@ Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden
 :::
 
 ::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
-Das 95-%-Konfidenzintervall (kurz: 95-%-KI) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten. (Kapitel 5)
+Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten. (Kapitel 5)
 :::
 
 ::: {.callout-note title="Begriff: Mindestwirkung"}

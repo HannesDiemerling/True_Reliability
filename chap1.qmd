@@ -27,7 +27,7 @@ Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten.
 :::
 
-**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten machen den Fehler nur genauer. Darum geht es in Kapitel 2.
+**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann nur dasselbe schiefe Ergebnis, bloß mit weniger Schwanken. Darum geht es in Kapitel 2.
 
 Aber auch eine gut gemischte Stichprobe trifft den wahren Wert nicht genau. Jede zufällige Auswahl fällt etwas anders aus, und mit ihr das Ergebnis. Dieses Schwanken heißt Zufallsfehler. **Je mehr du misst, desto kleiner wird er.** Das probierst du in diesem Kapitel aus.
 

@@ -62,7 +62,7 @@ Nebenbei ist die Stichprobe geschrumpft: Von 120 Fahrten sind 21 übrig. Sie ste
 Die App enthält genau diesen Datensatz: 60 Fahrten je Gruppe, kein wahrer Unterschied. Du findest drei Schalter und eine Auswahl. „Ohne Ausreißer“ streicht in jeder Gruppe die Fahrt mit der größten Verspätung. Jede Kombination ist ein eigener Pfad durch den Garten. Zusammen sind es 24 Pfade.
 
 1. Lass alle Schalter aus. Notiere den p-Wert und die beiden Mittelwerte.
-2. Vollziehe den Weg des Teams nach: ohne Regentage, nur Werktage, nur Berufsverkehr. Prüfe p-Wert und Fahrtenzahl. Gibt es einen zweiten Pfad unter 0.05? Und genügt dafür ein einzelner Klick?
+2. Vollziehe den Weg des Teams nach: ohne Regentage, nur Werktage, nur Berufsverkehr. Prüfe p-Wert und Fahrtenzahl. Gibt es einen zweiten Pfad unter 0.05? Setze danach alles zurück: Bringt ein einzelner Schalter allein den p-Wert unter 0.05?
 3. Lies im Feld mit den Kennzahlen die Zeile „Alle 24 Pfade“. Sie ändert sich nicht, wenn du klickst, denn sie fasst alle Kombinationen zusammen. Überlege: Was stünde im Bericht des Teams, alle 24 Auswertungen oder eine?
 
 ::: {.ws-loading}
@@ -224,6 +224,7 @@ N_UNTER = int(np.sum(ALLE_P < 0.05))
 # Beschriftungen der Regler, Häkchen und Auswahlknöpfe in Navy.
 ZUSATZ_CSS = """
 .checkbox label, .radio label, .form-check-label { font-size: .92rem; white-space: nowrap; }
+h5 { white-space: nowrap; overflow-wrap: normal; }
 input[type=checkbox]:checked, input[type=radio]:checked {
   background-color: #2A3F66 !important; border-color: #2A3F66 !important; }
 """
@@ -324,11 +325,11 @@ app = App(app_ui, server)
 ::: {.callout-note collapse="true" title="Auflösung"}
 **Schritt 1.** Ohne Schalter ist p = 0.369. Die Mittelwerte sind 12,3 Minuten (altes System) und 11,8 Minuten (SmartRail). SmartRail liegt rein zufällig eine halbe Minute vorn.
 
-**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12 Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11 Fahrten. Ein einzelner Klick genügt nicht. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
+**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12 Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11 Fahrten. Ein einzelner Schalter allein genügt nicht: Aus der Startstellung bleibt jeder einzelne Klick über 0.05, der kleinste Wert ist p = 0.127. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
 
 **Schritt 3.** 2 der 24 Pfade liegen unter 0.05. Im Bericht stünde nur einer davon. Von den übrigen 22 Auswertungen würde niemand erfahren.
 
-**Ist dieser Datensatz ein Sonderfall?** Nein. Für diesen Workshop haben wir eine eigene Simulation mit dem Code dieser App gerechnet: 4.000 Zufallsdatensätze ohne Effekt. In rund jedem dritten (32 Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Nur in etwa der Hälfte dieser Fälle lag dabei SmartRail vorn. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5 Prozent.
+**Ist dieser Datensatz ein Sonderfall?** Nein. Für diesen Workshop haben wir eine eigene Simulation mit dem Code dieser App gerechnet: 4.000 Zufallsdatensätze ohne Effekt. In rund jedem dritten (32 Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5 Prozent. Und nur in etwa der Hälfte der Treffer lag SmartRail vorn, in den übrigen sah es „signifikant“ schlechter aus.
 
 Die 32 Prozent liegen unter den 61 Prozent von Simmons et al., weil dort andere Freiheiten kombiniert wurden als in dieser App. Die Richtung ist dieselbe: weit mehr Zufallstreffer als die vorgesehenen 5 Prozent.
 

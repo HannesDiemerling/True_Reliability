@@ -77,7 +77,7 @@ Deine Rückmeldung hilft, diesen Workshop zu verbessern. Bei Fragen oder Anregun
 ::: {.ws-more}
 - [Workshop 01 · Beyond Significance](https://hannesdiemerling.github.io/Beyond_Significance/) Effekte verstehen statt p-Werte ablesen
 - [Workshop 03 · Denke Bayesianisch](https://hannesdiemerling.github.io/Thinking_Bayesian/) Bayesianische Intuition aufbauen
-- [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/) Alle Workshops, Methoden und Ressourcen im Überblick.
+- [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/) Alle Workshops, Methoden und Ressourcen im Überblick
 :::
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">

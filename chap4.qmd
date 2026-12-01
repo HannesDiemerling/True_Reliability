@@ -27,7 +27,7 @@ Wie stark ein Durchschnitt von Studie zu Studie schwankt, hast du in Kapitel 1 a
 Der Standardfehler sagt, wie stark ein Durchschnitt von Studie zu Studie schwankt. Du teilst die Standardabweichung $s$ durch die Wurzel aus der Zahl der Messungen $n$: $SE = \frac{s}{\sqrt{n}}$. Beispiel: Bei einer Standardabweichung von 8 Minuten und 100 Fahrten ist der Standardfehler 8 geteilt durch 10, also 0,8 Minuten.
 :::
 
-In etwa 95 von 100 Studien liegt der Durchschnitt höchstens 1,96 Standardfehler neben dem wahren Wert. Diese Spanne nennen wir hier den Schätzfehler an der 95-%-Grenze:
+In etwa 95 von 100 Studien liegt der Durchschnitt höchstens 1,96 Standardfehler neben dem wahren Wert. Diese Spanne nennen wir hier den Schätzfehler an der [95-%-Grenze]{.text-nowrap}:
 
 $$\text{Schätzfehler} = \text{1,96} \cdot \frac{s}{\sqrt{n}}$$
 
@@ -39,7 +39,7 @@ Stellst du die Formel nach $n$ um, erhältst du die nötige Zahl der Messungen f
 
 $$n = \left(\frac{\text{1,96} \cdot s}{E}\right)^2$$
 
-Das Ergebnis wird aufgerundet. Beispiel: $s$ = 8 Minuten und $E$ = 1,5 Minuten ergeben 109,3, also 110 Fahrten.
+Das Ergebnis wird aufgerundet. Beispiel: $s$ = 8 Minuten und $E$ = 2 Minuten ergeben 61,5, also 62 Fahrten.
 
 Die Rechnung hat eine Schwachstelle: Sie braucht die Standardabweichung. Vor der Erhebung kennst du sie nur ungefähr, etwa aus früheren Messungen. Streuen die Daten in Wahrheit stärker als angenommen, brauchst du mehr davon.
 
@@ -53,7 +53,7 @@ Das Team rechnet mit der Standardabweichung von 8 Minuten aus Kapitel 1. Misst e
 
 ## Deine Aufgabe
 
-Die App zeichnet die Formel als Kurve. Waagerecht steht die Zahl der Fahrten, senkrecht der Schätzfehler an der 95-%-Grenze in Minuten. Mit dem Regler stellst du den tolerierbaren Fehler ein. Die App liest ab, ab wie vielen Fahrten die Kurve darunter liegt.
+Die App zeichnet die Formel als Kurve. Waagerecht steht die Zahl der Fahrten, senkrecht der Schätzfehler an der [95-%-Grenze]{.text-nowrap} in Minuten. Mit dem Regler stellst du den tolerierbaren Fehler ein. Die App liest ab, ab wie vielen Fahrten die Kurve darunter liegt.
 
 1. Der Regler „Tolerierbarer Fehler“ steht auf 1,5 Minuten. Wie viele Fahrten braucht die Pilotphase?
 2. Schätze, bevor du schiebst: Wie viele Fahrten wären es für die doppelte Genauigkeit, also etwa 0,7 oder 0,8 Minuten? Stelle beide Werte ein.

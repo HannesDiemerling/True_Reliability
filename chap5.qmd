@@ -9,7 +9,7 @@ format: html
 
 ## Worum es geht
 
-In Kapitel 4 hast du geplant, wie genau eine Schätzung werden soll. Jetzt liegt ein Ergebnis vor. Wie berichtest du es ehrlich? Danach kannst du ein 95-%-Konfidenzintervall lesen und es an einer inhaltlich begründeten Mindestwirkung messen. Und du kannst erklären, warum das mehr sagt als „signifikant“ oder „nicht signifikant“.
+In Kapitel 4 hast du geplant, wie genau eine Schätzung werden soll. Jetzt liegt ein Ergebnis vor. Wie berichtest du es ehrlich? Danach kannst du ein [95-%-Konfidenzintervall]{.text-nowrap} lesen und es an einer inhaltlich begründeten Mindestwirkung messen. Und du kannst erklären, warum das mehr sagt als „signifikant“ oder „nicht signifikant“.
 
 ## Theorie: Eine Zahl mit Spanne
 
@@ -22,7 +22,7 @@ Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefe
 Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schätzfehler aus Kapitel 4, einmal nach unten und einmal nach oben abgetragen. So entsteht das Konfidenzintervall.
 
 ::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
-Das 95-%-Konfidenzintervall (kurz: 95-%-KI) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
+Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
 :::
 
 In diesem Kapitel nutzen wir das Konfidenzintervall. Sein bayesianisches Gegenstück, das Glaubwürdigkeitsintervall, lernst du in Workshop 03 kennen. Die beiden sehen ähnlich aus, beantworten aber nicht dieselbe Frage.
@@ -47,7 +47,7 @@ Für die Entscheidung hat die Bahn vorab eine Mindestwirkung festgelegt. Du kenn
 
 ## Deine Aufgabe
 
-Die App zeigt den Messwert von 2,5 Minuten als senkrechten Strich und das 95-%-Konfidenzintervall als Balken. Zwei Marken dienen als Maßstab: die Linie bei null (keine Wirkung) und der getönte Bereich unter der Mindestwirkung von 1 Minute.
+Die App zeigt den Messwert von 2,5 Minuten als senkrechten Strich und das [95-%-Konfidenzintervall]{.text-nowrap} als Balken. Zwei Marken dienen als Maßstab: die Linie bei null (keine Wirkung) und der getönte Bereich unter der Mindestwirkung von 1 Minute.
 
 Zur Vereinfachung bleibt der Messwert fest bei 2,5 Minuten. In echten Studien wandert auch er, wie du in Kapitel 1 gesehen hast.
 
