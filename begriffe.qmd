@@ -2,7 +2,116 @@
 title: "Begriffe und Formeln"
 ---
 
-Hier findest du die wichtigsten Fachbegriffe und Formeln dieses Workshops zum Nachschlagen.
+Hier findest du die Fachbegriffe und Formeln dieses Workshops zum Nachschlagen. Die Erklärungen sind dieselben wie in den Kapiteln. In Klammern steht, wo der Begriff zuerst vorkommt.
+
+## Begriffe von A bis Z
+
+::: {.callout-note title="Begriff: Auswahlverzerrung"}
+Ein Ergebnis ist verzerrt, wenn die ausgewertete Gruppe anders zusammengesetzt ist als die Population. Die Abweichung ist dann kein Zufall, sie hat eine Richtung. Beispiel: Eine Umfrage zur Mensa, die nur in der Mensa ausliegt, erreicht niemanden, der dort nicht mehr isst. (Kapitel 2)
+:::
+
+::: {.callout-note title="Begriff: Dropout und Missings"}
+Ein Dropout ist ein Fall, der im Lauf der Studie ganz ausscheidet. Missings sind fehlende Werte: einzelne Messungen, die nicht vorliegen. Beispiel: Wer nach der zweiten Therapiesitzung nicht mehr kommt, ist ein Dropout. Wer im Fragebogen die Frage nach dem Einkommen überspringt, hinterlässt einen fehlenden Wert. (Kapitel 2)
+:::
+
+::: {.callout-note title="Begriff: Falsch-positives Ergebnis und Alpha-Fehler"}
+Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Der Alpha-Fehler ist die Wahrscheinlichkeit dafür. Mit der Schwelle 0.05 soll sie bei 5 Prozent liegen. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt. (Kapitel 3)
+:::
+
+::: {.callout-note title="Begriff: Fragwürdige Forschungspraktiken (QRPs)"}
+Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug sind, aber Ergebnisse besser aussehen lassen, als die Daten hergeben. Die Abkürzung QRP kommt vom englischen „questionable research practices“. Beispiel: von fünf gemessenen Größen nur die eine berichten, bei der sich etwas zeigt. (Kapitel 3)
+:::
+
+::: {.callout-note title="Begriff: Glaubwürdigkeitsintervall"}
+Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Es sieht ähnlich aus, beantwortet aber eine andere Frage. Erklärt wird es in Workshop 03. (Kapitel 5)
+:::
+
+::: {.callout-note title="Begriff: Histogramm"}
+Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App von Kapitel 1 zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten. (Kapitel 1)
+:::
+
+::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
+Das 95-%-Konfidenzintervall reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten. (Kapitel 5)
+:::
+
+::: {.callout-note title="Begriff: Mindestwirkung"}
+Die Mindestwirkung ist die kleinste Wirkung, die praktisch noch etwas bringt. Sie wird inhaltlich begründet und vor der Auswertung festgelegt, nicht aus den Daten abgelesen. Beispiel: Ein Mittel, das Kopfschmerzen zwei Minuten früher beendet, wirkt. Kaufen würde es deshalb niemand. (Kapitel 5)
+:::
+
+::: {.callout-note title="Begriff: p-Hacking"}
+p-Hacking heißt: so lange an der Auswertung drehen, bis das Ergebnis signifikant ist, und dann nur diesen einen Pfad berichten. Beispiel: Wer würfelt, bis eine Sechs fällt, und nur diesen Wurf erwähnt, hat nicht gelogen und trotzdem getäuscht. (Kapitel 3)
+:::
+
+::: {.callout-note title="Begriff: p-Wert und „signifikant“"}
+Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop 01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html). (Kapitel 3)
+:::
+
+::: {.callout-note title="Begriff: Population und Stichprobe"}
+Die Population sind alle, über die du etwas wissen willst. Die Stichprobe ist der Teil davon, den du wirklich misst. Beispiel: Du willst wissen, wie lange Studierende in Deutschland schlafen (Population), und befragst 200 von ihnen (Stichprobe). (Kapitel 1)
+:::
+
+::: {.callout-note title="Begriff: Präregistrierung"}
+Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So kann später jeder sehen, was geplant war und was erst im Nachhinein dazukam. (Kapitel 3)
+:::
+
+::: {.callout-note title="Begriff: Punktschätzer"}
+Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefert, zum Beispiel ein Mittelwert. Beispiel: Die Wettervorhersage sagt „morgen 21 Grad“. Wie sicher das ist, sagt die Zahl allein nicht. (Kapitel 5)
+:::
+
+::: {.callout-note title="Begriff: Repräsentativität"}
+Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten. (Kapitel 1)
+:::
+
+::: {.callout-note title="Begriff: Schätzfehler an der 95-%-Grenze"}
+So weit liegt der Durchschnitt einer Studie in etwa 95 von 100 Fällen höchstens neben dem wahren Wert: 1,96 Standardfehler. Das ist keine Obergrenze. In etwa 5 von 100 Studien liegt die Schätzung weiter daneben. Beispiel: Bei 110 Fahrten und einer Standardabweichung von 8 Minuten sind es 1,5 Minuten. (Kapitel 4)
+:::
+
+::: {.callout-note title="Begriff: SmartRail"}
+SmartRail ist ein fiktives Pilot-System der Deutschen Bahn. Es soll ICE-Züge pünktlicher machen und dient in allen Workshops als durchgehendes Beispiel. In diesem Workshop gilt: SmartRail spart im Schnitt 2,5 Minuten Verspätung je Fahrt, bei einer Standardabweichung von 8 Minuten. Kapitel 3 nutzt ein eigenes Szenario ohne Wirkung. (Kapitel 1)
+:::
+
+::: {.callout-note title="Begriff: Standardabweichung"}
+Die Standardabweichung sagt, wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. Beispiel: Bei einem Durchschnitt von 2,5 Minuten und einer Standardabweichung von 8 Minuten spart manche Fahrt 10 Minuten, und manche kommt 5 Minuten später an als ohne SmartRail. (Kapitel 1)
+:::
+
+::: {.callout-note title="Begriff: Standardfehler"}
+Der Standardfehler sagt, wie stark ein Durchschnitt von Studie zu Studie schwankt. Du teilst die Standardabweichung $s$ durch die Wurzel aus der Zahl der Messungen $n$: $SE = \frac{s}{\sqrt{n}}$. Beispiel: Bei einer Standardabweichung von 8 Minuten und 100 Fahrten ist der Standardfehler 8 geteilt durch 10, also 0,8 Minuten. (Kapitel 4)
+:::
+
+::: {.callout-note title="Begriff: Streudiagramm"}
+Ein Streudiagramm zeigt jeden Fall als Punkt. Seine Lage ergibt sich aus zwei Messwerten, einem waagerecht und einem senkrecht. Beispiel: In der App von Kapitel 2 ist jeder Punkt eine Fahrt, waagerecht steht ihre Streckenkomplexität, senkrecht stehen die eingesparten Minuten. (Kapitel 2)
+:::
+
+::: {.callout-note title="Begriff: Tolerierbarer Fehler"}
+Der tolerierbare Fehler ist die größte Abweichung zwischen Schätzung und wahrem Wert, mit der du noch arbeiten kannst. Beispiel: Eine Küchenwaage darf beim Backen 5 Gramm danebenliegen, eine Apothekenwaage nicht. (Kapitel 4)
+:::
+
+::: {.callout-note title="Begriff: Zufallsauswahl"}
+Bei einer Zufallsauswahl hat jeder Fall der Population die gleiche Chance, in die Stichprobe zu kommen. Beispiel: Aus der Liste aller ICE-Fahrten eines Jahres werden 500 ausgelost. (Kapitel 1)
+:::
+
+::: {.callout-note title="Begriff: Zufallsfehler"}
+Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt selten genau fünfmal Kopf. (Kapitel 1)
+:::
+
+## Formeln und Zeichen
+
+| Zeichen | Name | Bedeutung | Kapitel |
+|-----------|-----------|------------------------|-----|
+| $n$ | Stichprobengröße | Zahl der Messungen, hier die Zahl der ausgewerteten Fahrten. | 1, 4, 5 |
+| $\bar{x}$ | Mittelwert | Durchschnitt der gemessenen Werte, hier die im Schnitt eingesparten Minuten. | 1, 5 |
+| $s$ | Standardabweichung | Wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. | 1, 4, 5 |
+| $SE = \frac{s}{\sqrt{n}}$ | Standardfehler | Wie stark ein Durchschnitt von Studie zu Studie schwankt. | 4, 5 |
+| $\text{1,96} \cdot \frac{s}{\sqrt{n}}$ | Schätzfehler an der 95-%-Grenze | So weit liegt der Durchschnitt in etwa 95 von 100 Studien höchstens neben dem wahren Wert. | 4 |
+| $n = \left(\frac{\text{1,96} \cdot s}{E}\right)^2$ | Nötige Stichprobengröße | Dieselbe Formel, nach $n$ umgestellt: so viele Messungen braucht der tolerierbare Fehler $E$. Das Ergebnis wird aufgerundet. | 4 |
+| $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$ | 95-%-Konfidenzintervall | Messwert mit Spanne: die Werte, die zu den Daten passen. | 5 |
+| $p$ | p-Wert | Wie wahrscheinlich ein mindestens so großer Unterschied wäre, wenn es keinen Effekt gäbe. | 3 |
+
+Zur Schreibweise: p-Werte stehen in diesem Workshop nach der Fachkonvention mit Punkt (p = 0.041). Alle anderen Zahlen stehen mit Komma (2,5 Minuten).
+
+## Mehr Begriffe
+
+Weitere Begriffe aus allen drei Workshops erklärt das [Glossar von Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/).
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="index.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">Start</span></a>

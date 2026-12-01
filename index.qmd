@@ -16,13 +16,15 @@ Finde heraus, wie verlässlich ein Effekt ist und wann du von einer Stichprobe a
 
 ## Worum es geht
 
-Dieser Workshop ist dein Einstieg in Repräsentativität und Stichprobengröße. Du erfährst, wie verlässlich ein statistischer Effekt ist. Und du siehst, unter welchen Bedingungen er sich von einer einzelnen Studie auf die gesamte Bevölkerung verallgemeinern lässt.
+Stell dir vor, du arbeitest im Projektteam der Deutschen Bahn. Ein neues Assistenzsystem namens SmartRail soll ICE-Züge pünktlicher machen. SmartRail ist erfunden und begleitet dich als Beispiel durch alle Kapitel. Der Vorstand will von dir eine Zahl: Wie viele Minuten Verspätung spart das System?
 
-Die Kapitel bauen aufeinander auf: von der Schätzung des wahren Werts in der Population über die Verzerrung durch fehlende Daten bis dahin, Unsicherheit genau in Zahlen zu fassen.
+Du kannst nicht alle Fahrten messen. Also misst du einige und schließt von ihnen auf alle. **Dieser Workshop zeigt dir, wann dieser Schluss gelingt und wann nicht.** Zwei Dinge entscheiden darüber: ob deine Stichprobe so zusammengesetzt ist wie das Ganze (Repräsentativität) und wie groß sie ist (Stichprobengröße).
 
 ## Für wen
 
-Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich ein statistischer Effekt ist und wann er sich verallgemeinern lässt. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn in einer begleiteten Veranstaltung, stimmt die Kursleitung das Vorgehen mit dir ab.
+Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich das Ergebnis einer Studie ist und wann es auch für alle gilt, die nicht untersucht wurden. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn in einer begleiteten Veranstaltung, stimmt die Kursleitung das Vorgehen mit dir ab.
+
+Vorwissen brauchst du kaum. Kapitel 3 nutzt den p-Wert und das Wort „signifikant“. Beides erklärt [Workshop 01](https://hannesdiemerling.github.io/Beyond_Significance/), eine Kurzfassung steht im Kapitel selbst. Alle Fachbegriffe findest du außerdem unter [Begriffe und Formeln](begriffe.qmd).
 
 ## So funktioniert der Workshop
 
@@ -30,7 +32,7 @@ Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich ein
 ::: {}
 **1 · Lesen**
 
-Jedes Kapitel beginnt mit einer kurzen Erklärung und einem Beispiel.
+Jedes Kapitel beginnt mit einer kurzen Erklärung und einem Beispiel. Fachbegriffe stehen in kleinen Kästen.
 :::
 
 ::: {}
@@ -42,17 +44,21 @@ In einer App im Browser wendest du das Gelesene sofort an.
 ::: {}
 **3 · Prüfen**
 
-Am Ende vergleichst du deine Beobachtung mit der Auflösung.
+Danach vergleichst du deine Beobachtung mit der Auflösung und beantwortest zwei bis drei Fragen.
 :::
 :::
 
-Die Apps laufen mit Python und Shinylive direkt in deinem Browser. Du musst nichts installieren. Alle Daten und Berechnungen bleiben auf deinem Gerät. Beim ersten Aufruf lädt der Browser im Hintergrund eine Python-Umgebung. Das kann einen Moment dauern.
-
-In den Aufgaben wendest du die Konzepte direkt an und erkundest methodische Verzerrungen und statistische Zusammenhänge selbst.
+Die Apps laufen direkt in deinem Browser. Du musst nichts installieren, und alle Berechnungen bleiben auf deinem Gerät. Beim ersten Aufruf lädt der Browser im Hintergrund Python nach. Das kann bis zu einer Minute dauern.
 
 ## Die Kapitel
 
-Der ganze Workshop dauert etwa 75 Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Jedes Kapitel ist in sich abgeschlossen. Am meisten lernst du, wenn du die Reihenfolge einhältst.
+Der ganze Workshop dauert etwa 75 Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Die Kapitel bauen aufeinander auf, halte deshalb am besten die Reihenfolge ein. Jedes Kapitel beantwortet eine Frage:
+
+1. Wie stark schwankt ein Ergebnis, wenn ich nur wenige Fahrten messe?
+2. Was passiert, wenn ausgerechnet die schwierigen Fahrten fehlen?
+3. Wie leicht lässt sich ein Erfolg herbeirechnen, den es nicht gibt?
+4. Wie viele Fahrten brauche ich für eine brauchbare Schätzung?
+5. Wie berichte ich ehrlich, wie unsicher mein Ergebnis ist?
 
 ::: {.ws-chapters}
 1. [Von der Stichprobe zur Population](chap1.qmd) [15 min]{.ws-pill}
