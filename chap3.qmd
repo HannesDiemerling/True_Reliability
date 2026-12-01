@@ -36,20 +36,20 @@ Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug s
 Warum ist das ein Problem? Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5 von 100 Studien ohne echten Effekt fälschlich einen Erfolg melden. Das gilt aber nur für eine einzige, vorher festgelegte Auswertung. **Mit jedem weiteren Pfad wächst die Chance auf einen Zufallstreffer.**
 
 ::: {.callout-note title="Begriff: Falsch-positives Ergebnis und Alpha-Fehler"}
-Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Der Alpha-Fehler ist die Wahrscheinlichkeit dafür. Mit der Schwelle 0.05 soll sie bei 5 Prozent liegen. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt.
+Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Dieser Irrtum heißt auch Alpha-Fehler. Die Schwelle 0.05 soll dafür sorgen, dass er nur in etwa 5 von 100 Studien ohne echten Effekt vorkommt. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt.
 :::
 
-Simmons et al. (2011) haben das in einer Simulation durchgerechnet: Wer vier solcher Entscheidungsfreiheiten kombiniert, erhält in rund 61 Prozent der Fälle ein signifikantes Ergebnis, obwohl es keinen Effekt gibt.
+Simmons et al. (2011) haben simuliert, was passiert, wenn vier übliche Freiheiten der Auswertung zusammenkommen: Die Rate falsch-positiver Ergebnisse stieg von den vorgesehenen 5 Prozent auf rund 61 Prozent. Die vollständige Quelle steht in der [Literaturliste von Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/literatur/).
 
 Was schützt davor? Die Auswertung festlegen, bevor die Daten da sind.
 
 ::: {.callout-note title="Begriff: Präregistrierung"}
-Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So kann später jeder sehen, was geplant war und was erst im Nachhinein dazukam.
+Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So können später alle sehen, was geplant war und was erst im Nachhinein dazukam.
 :::
 
-## Beispiel SmartRail: Der Streckentest Köln–Düsseldorf
+## Beispiel SmartRail: Der Streckentest bei Köln
 
-Für dieses Kapitel gilt ein eigenes Szenario. Die Bahn testet SmartRail nur auf der kurzen Strecke Köln–Düsseldorf. Dort bringt das System in Wahrheit nichts: Der wahre Effekt ist null. Anders als in den übrigen Kapiteln vergleicht das Team zwei Gruppen, 60 Fahrten mit dem alten System und 60 Fahrten mit SmartRail. Gemessen wird die Verspätung in Minuten.
+Für dieses Kapitel gilt ein eigenes Szenario. Die Bahn testet SmartRail nur auf der kurzen Strecke zwischen Köln und Düsseldorf. Dort bringt das System in Wahrheit nichts: Der wahre Effekt ist null. Anders als in den übrigen Kapiteln vergleicht das Team zwei Gruppen, 60 Fahrten mit dem alten System und 60 Fahrten mit SmartRail. Gemessen wird die Verspätung in Minuten.
 
 Die erste Auswertung ergibt p = 0.37. Kein Erfolg. Aber der Vorstand wartet auf gute Nachrichten, also schaut das Team genauer hin. „Regentage verfälschen das Bild, die nehmen wir raus.“ „Am Wochenende gilt ein anderer Fahrplan, wir nehmen nur Werktage.“ „Eigentlich zählt doch der Berufsverkehr.“
 
@@ -62,7 +62,7 @@ Nebenbei ist die Stichprobe geschrumpft: Von 120 Fahrten sind 21 übrig. Sie ste
 Die App enthält genau diesen Datensatz: 60 Fahrten je Gruppe, kein wahrer Unterschied. Du findest drei Schalter und eine Auswahl. „Ohne Ausreißer“ streicht in jeder Gruppe die Fahrt mit der größten Verspätung. Jede Kombination ist ein eigener Pfad durch den Garten. Zusammen sind es 24 Pfade.
 
 1. Lass alle Schalter aus. Notiere den p-Wert und die beiden Mittelwerte.
-2. Du willst einen „Erfolg“ melden. Suche eine Kombination mit einem p-Wert unter 0.05. Wie viele Fahrten sind dann noch in jeder Gruppe?
+2. Vollziehe den Weg des Teams nach: ohne Regentage, nur Werktage, nur Berufsverkehr. Prüfe p-Wert und Fahrtenzahl. Gibt es einen zweiten Pfad unter 0.05? Und genügt dafür ein einzelner Klick?
 3. Lies im Feld mit den Kennzahlen die Zeile „Alle 24 Pfade“. Sie ändert sich nicht, wenn du klickst, denn sie fasst alle Kombinationen zusammen. Überlege: Was stünde im Bericht des Teams, alle 24 Auswertungen oder eine?
 
 ::: {.ws-loading}
@@ -220,8 +220,16 @@ ALLE_P = np.array([
 ])
 N_UNTER = int(np.sum(ALLE_P < 0.05))
 
+# Nur für diese App: Beschriftungen der Schalter einzeilig und so groß wie die
+# Beschriftungen der Regler, Häkchen und Auswahlknöpfe in Navy.
+ZUSATZ_CSS = """
+.checkbox label, .radio label, .form-check-label { font-size: .92rem; white-space: nowrap; }
+input[type=checkbox]:checked, input[type=radio]:checked {
+  background-color: #2A3F66 !important; border-color: #2A3F66 !important; }
+"""
+
 app_ui = ui.page_fluid(
-    ui.tags.style(APP_CSS),
+    ui.tags.style(APP_CSS + ZUSATZ_CSS),
     ui.card(
         ui.card_header("SmartRail: Der Garten der sich verzweigenden Pfade"),
         ui.layout_columns(
@@ -234,8 +242,8 @@ app_ui = ui.page_fluid(
                 ),
                 ui.input_radio_buttons(
                     "subgroup", "Welche Fahrten?",
-                    {"all": "Alle Fahrten", "morning": "Nur Berufsverkehr",
-                     "long": "Nur Abendfahrten"},
+                    {"all": "Alle Fahrten", "morning": "Berufsverkehr",
+                     "long": "Abendfahrten"},
                     selected="all",
                 ),
                 col_widths={"sm": (6, 6)},
@@ -260,7 +268,7 @@ def server(input, output, session):
 
         fig, ax = figur()
         ax.scatter(np.r_[X_ALT[~m_alt], X_SR[~m_sr]], np.r_[ALT[~m_alt], SR[~m_sr]],
-                   s=36, facecolor="none", edgecolor=SAND, linewidth=1.3,
+                   s=36, facecolor="none", edgecolor=GRAU, linewidth=1.1,
                    label="Fahrt ausgeschlossen")
         ax.scatter(X_ALT[m_alt], ALT[m_alt], s=36, color=GRAU,
                    label="Altes System, ausgewertet")
@@ -303,8 +311,8 @@ def server(input, output, session):
                       ui.tags.span(f"{int(m_alt.sum()):2d}", class_="ws-zahl"), " alt, ",
                       ui.tags.span(f"{int(m_sr.sum()):2d}", class_="ws-zahl"), " SmartRail"),
             ui.tags.p("Mittel: ",
-                      ui.tags.span(de(mittel_alt), class_="ws-zahl"), " und ",
-                      ui.tags.span(de(mittel_sr), class_="ws-zahl"), " Minuten"),
+                      ui.tags.span(de(mittel_alt), class_="ws-zahl"), " alt, ",
+                      ui.tags.span(de(mittel_sr), class_="ws-zahl"), " SmartRail"),
             ui.tags.p(f"Alle {len(ALLE_P)} Pfade: {N_UNTER} mit p unter 0.05",
                       class_="ws-klein"),
             class_="ws-info",
@@ -314,13 +322,15 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Ohne Schalter ist p = 0.369. Die Mittelwerte sind 12,3 und 11,8 Minuten. SmartRail liegt rein zufällig eine halbe Minute vorn.
+**Schritt 1.** Ohne Schalter ist p = 0.369. Die Mittelwerte sind 12,3 Minuten (altes System) und 11,8 Minuten (SmartRail). SmartRail liegt rein zufällig eine halbe Minute vorn.
 
-**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Nur Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12 Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11 Fahrten. Ein einzelner Klick genügt nicht. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
+**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12 Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11 Fahrten. Ein einzelner Klick genügt nicht. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
 
 **Schritt 3.** 2 der 24 Pfade liegen unter 0.05. Im Bericht stünde nur einer davon. Von den übrigen 22 Auswertungen würde niemand erfahren.
 
-**Ist dieser Datensatz ein Sonderfall?** Nein. Wir haben dieselbe Rechnung für 4.000 Zufallsdatensätze ohne Effekt wiederholt. In rund jedem dritten (32 Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5 Prozent.
+**Ist dieser Datensatz ein Sonderfall?** Nein. Für diesen Workshop haben wir eine eigene Simulation mit dem Code dieser App gerechnet: 4.000 Zufallsdatensätze ohne Effekt. In rund jedem dritten (32 Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Nur in etwa der Hälfte dieser Fälle lag dabei SmartRail vorn. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5 Prozent.
+
+Die 32 Prozent liegen unter den 61 Prozent von Simmons et al., weil dort andere Freiheiten kombiniert wurden als in dieser App. Die Richtung ist dieselbe: weit mehr Zufallstreffer als die vorgesehenen 5 Prozent.
 
 **Zum Etikett in der App.** Die App zeigt das Wort „signifikant“ nur, um vorzuführen, wie leicht es sich herbeiklicken lässt. Ein Urteil über SmartRail ist es nicht: Der wahre Effekt ist null.
 :::
