@@ -1,21 +1,23 @@
 ---
-title: "P Hacking und falsch positive Ergebnisse"
+title: "p-Hacking und falsch-positive Ergebnisse"
 format: html
 ---
 
-## Zeit: 15 min
+::: {.ws-meta}
+[Dauer: 15 min]{.ws-pill}
+:::
 
-### Theorie: Die Manipulation der Wahrheit
+## Theorie: Die Manipulation der Wahrheit
 Wissenschaftliche Integrität erfordert, dass die Analysemethoden vor der Betrachtung der Daten feststehen. In der Praxis probieren Forscher jedoch oft unzählige Varianten der Datenauswertung aus, bis das Ergebnis endlich signifikant wird. Diese fragwürdige Praxis nennt man P Hacking.
 
 Forscher nutzen verborgene Freiheitsgrade. Sie entfernen schrittweise unbequeme Ausreißer, testen Dutzende von Subgruppen oder fügen willkürlich Kontrollvariablen hinzu. Dieses Herumprobieren treibt den Alpha Fehler extrem in die Höhe. Die Wahrscheinlichkeit für ein falsch positives Ergebnis steigt durch solche Praktiken auf absurde 61 Prozent (Simmons et al., 2011, False Positive Psychology). Ein komplett nutzloses Konzept wird durch reine Datenmanipulation plötzlich als hochwirksam publiziert. Das untergräbt die wissenschaftliche Glaubwürdigkeit maßgeblich.
 
-### Beispiel SmartRail: Der manipulierte Streckentest
+## Beispiel SmartRail: Der manipulierte Streckentest
 Die Deutsche Bahn testet SmartRail auf der Strecke Köln–Düsseldorf. Der wahre Effekt auf die Pünktlichkeit ist auf dieser kurzen Strecke exakt null. SmartRail bringt hier keinerlei Verbesserung.
 
 Nach der ersten Auswertung von je 30 Fahrten mit dem alten und dem neuen System liegt der p Wert bei 0.35. Das Ergebnis ist nicht signifikant. Das Projektteam steht aber unter Druck, einen Erfolg zu melden. Es betrachtet die Rohdaten. Es beschließt nachträglich, besonders pünktliche Fahrten des alten Systems als Sonderfälle zu deklarieren und die verspätetsten SmartRail-Fahrten als Messfehler aus dem Datensatz zu löschen. Plötzlich fällt der p Wert auf 0.04. Das Team meldet einen signifikanten Durchbruch. Der Effekt wurde nicht entdeckt, er wurde durch selektives Löschen künstlich erzeugt.
 
-### Deine Aufgabe
+## Deine Aufgabe
 Die Applikation simuliert einen reinen Zufallsdatensatz ohne echten SmartRail-Effekt. Du triffst nacheinander vernünftig klingende Analyse-Entscheidungen.
 
 1. **Beobachten:** Mit der Standardauswertung (keine Optionen aktiv) liegen altes System und SmartRail praktisch gleichauf. Der p Wert ist groß, das Urteil lautet nicht signifikant.

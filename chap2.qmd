@@ -3,21 +3,23 @@ title: "Verzerrung durch Dropouts und Missings"
 format: html
 ---
 
-## Zeit: 15 min
+::: {.ws-meta}
+[Dauer: 15 min]{.ws-pill}
+:::
 
-### Theorie: Die Gefahr der schrumpfenden Gruppe
+## Theorie: Die Gefahr der schrumpfenden Gruppe
 In der empirischen Forschung reicht es nicht aus, mit einer perfekten Stichprobe zu starten. Die Realität über einen längeren Zeitraum ist unordentlich. Teilnehmer brechen Studien ab, ziehen um oder verweigern Antworten. Diese fehlenden Datenpunkte bezeichnen wir als Dropouts oder Missings.
 
 Ein massives Problem entsteht, wenn diese Personen nicht rein zufällig verschwinden. Wenn zum Beispiel vor allem Menschen eine Studie abbrechen, bei denen eine Maßnahme nicht funktioniert, entsteht eine systematische Auswahlverzerrung. Die verbleibende Gruppe repräsentiert nicht mehr die allgemeine Bevölkerung. Wertet man nun naiv nur die verbliebenen Daten aus, bläht sich der berechnete Effekt künstlich auf. Die Daten lügen nicht, aber sie zeigen nur noch die verzerrte halbe Wahrheit.
 
-### Beispiel SmartRail: Die verschwundenen Problemfahrten
+## Beispiel SmartRail: Die verschwundenen Problemfahrten
 Die Deutsche Bahn testet SmartRail auf 100 ICE-Fahrten quer durch das Netz. Jede Fahrt wird aufgezeichnet und die Verspätungsreduktion gegenüber dem alten System gemessen.
 
 Die Realität sieht so aus: Auf ruhigen Strecken bei gutem Wetter funktioniert SmartRail hervorragend und spart spürbar Verspätung. Auf Fahrten mit Baustellen, Weichenstörungen oder extremem Wetter bringt SmartRail jedoch kaum Verbesserung. Genau bei diesen problematischen Fahrten fallen die Sensoren häufiger aus, die Datenübertragung bricht ab und die Aufzeichnung ist unvollständig. Diese Fahrten verschwinden als Missings aus dem Datensatz.
 
 Das Analyseteam ignoriert die unvollständigen Datensätze. Es berechnet die durchschnittliche Verspätungsreduktion ausschließlich auf Basis der verbliebenen, vollständigen Fahrten. Das Ergebnis sieht fantastisch aus. Das Team meldet einen sensationellen Erfolg. Für den echten Betriebsalltag ist diese Analyse jedoch irreführend, da SmartRail unter schwierigen Bedingungen kaum wirkt und genau diese Fahrten systematisch fehlen.
 
-### Deine Aufgabe
+## Deine Aufgabe
 Die Applikation zeigt dir die echten Daten aller 100 ICE-Fahrten als Streudiagramm. Jeder Punkt ist eine Fahrt. Die horizontale Achse zeigt die Streckenkomplexität (Baustellen, Weichen, Wetter), die vertikale Achse die gemessene Verspätungsreduktion durch SmartRail.
 
 1. **Beobachten:** Du siehst alle 100 Fahrten. Einige zeigen eine starke Verspätungsreduktion (Punkte über null), andere zeigen kaum Verbesserung oder sogar leichte Verschlechterung. Der wahre Durchschnittseffekt über alle Fahrten liegt nahe null.

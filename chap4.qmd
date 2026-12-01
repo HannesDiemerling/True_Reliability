@@ -3,19 +3,21 @@ title: "Schätzgenauigkeit und tolerierbarer Fehler"
 format: html
 ---
 
-## Zeit: 15 min
+::: {.ws-meta}
+[Dauer: 15 min]{.ws-pill}
+:::
 
-### Theorie: Planung der perfekten Studie
+## Theorie: Planung der perfekten Studie
 Wissenschaft fordert Präzision. Bevor Daten gesammelt werden, muss die Stichprobengröße geplant werden. Simulationen zeigen präzise auf, ab welcher Datenmenge der tolerierbare Fehler beim Schätzen von Populationsparametern mit hoher Wahrscheinlichkeit nicht überschritten wird. Dies bedient direkt die harte Anforderung aus der Praxis an verlässliche Studienergebnisse.
 
 Der Schätzfehler schrumpft mit wachsender Stichprobengröße. Er verhält sich jedoch in vielen Fällen asymptotisch nach dem Wurzelgesetz. Um den Fehler zu halbieren, musst du die Stichprobengröße vervierfachen. Diese unerbittliche mathematische Realität zwingt Forscher zur präzisen Planung vor Beginn jeder Datenerhebung.
 
-### Beispiel SmartRail: Wie viele Fahrten braucht die Pilotphase?
+## Beispiel SmartRail: Wie viele Fahrten braucht die Pilotphase?
 Die Deutsche Bahn plant die Pilotphase für SmartRail. Bevor das System bundesweit ausgerollt wird, muss die durchschnittliche Verspätungsreduktion verlässlich gemessen werden.
 
 Der Vorstand fordert eine Schätzgenauigkeit von plus/minus 1.5 Minuten. Dieser Wert ist der tolerierbare Fehler. Das Projektteam muss nun exakt berechnen, wie viele ICE-Fahrten in der Pilotphase aufgezeichnet werden müssen, um diese Fehlermarge (Margin of Error) statistisch nicht zu überschreiten. Werden zu wenige Fahrten gemessen, ist die Pilotphase zu unpräzise und damit kaum brauchbar. Werden zu viele gemessen, verzögert sich der Rollout unnötig und es entstehen vermeidbare Kosten.
 
-### Deine Aufgabe
+## Deine Aufgabe
 Die Applikation zeigt dir die Präzisionskurve. Die horizontale Achse ist die Anzahl der aufgezeichneten ICE-Fahrten. Die vertikale Achse ist der zu erwartende maximale Schätzfehler in Minuten für die durchschnittliche Verspätungsreduktion.
 
 1. **Beobachten:** Die blaue Kurve fällt am Anfang steil ab. Jede zusätzliche Fahrt bringt deutlich mehr Erkenntnisgewinn.
