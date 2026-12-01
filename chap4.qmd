@@ -7,22 +7,51 @@ format: html
 [Dauer: 15 min]{.ws-pill}
 :::
 
-## Theorie: Planung der perfekten Studie
-Wissenschaft fordert Präzision. Bevor Daten gesammelt werden, muss die Stichprobengröße geplant werden. Simulationen zeigen präzise auf, ab welcher Datenmenge der tolerierbare Fehler beim Schätzen von Populationsparametern mit hoher Wahrscheinlichkeit nicht überschritten wird. Dies bedient direkt die harte Anforderung aus der Praxis an verlässliche Studienergebnisse.
+## Worum es geht
 
-Der Schätzfehler schrumpft mit wachsender Stichprobengröße. Er verhält sich jedoch in vielen Fällen asymptotisch nach dem Wurzelgesetz. Um den Fehler zu halbieren, musst du die Stichprobengröße vervierfachen. Diese unerbittliche mathematische Realität zwingt Forscher zur präzisen Planung vor Beginn jeder Datenerhebung.
+Kapitel 1 hat gezeigt: Mehr Fahrten machen die Schätzung ruhiger. Kapitel 3 hat gezeigt: Wer erst nach der Erhebung entscheidet, öffnet dem Wunschdenken die Tür. Beides führt zur selben Aufgabe: vor der Erhebung festlegen, wie viele Daten nötig sind.
+
+Danach kannst du abschätzen, wie viele Messungen du für eine gewünschte Genauigkeit brauchst. Und du kannst erklären, warum doppelte Genauigkeit viermal so viele Daten kostet.
+
+## Theorie: Wie genau soll es sein?
+
+Die Planungsfrage lautet nicht „Wie viele Daten kann ich bekommen?“. Sie lautet: **Wie weit darf meine Schätzung danebenliegen, damit sie noch brauchbar ist?** Diese Grenze heißt tolerierbarer Fehler. Sie ergibt sich nicht aus der Statistik, sondern aus der Sache: Wofür brauchst du die Zahl?
+
+::: {.callout-note title="Begriff: Tolerierbarer Fehler"}
+Der tolerierbare Fehler ist die größte Abweichung zwischen Schätzung und wahrem Wert, mit der du noch arbeiten kannst. Beispiel: Eine Küchenwaage darf beim Backen 5 Gramm danebenliegen, eine Apothekenwaage nicht.
+:::
+
+Wie stark ein Durchschnitt von Studie zu Studie schwankt, hast du in Kapitel 1 am Histogramm gesehen. Die Kennzahl dafür ist der Standardfehler.
+
+::: {.callout-note title="Begriff: Standardfehler"}
+Der Standardfehler sagt, wie stark ein Durchschnitt von Studie zu Studie schwankt. Du teilst die Standardabweichung $s$ durch die Wurzel aus der Zahl der Messungen $n$: $SE = \frac{s}{\sqrt{n}}$. Beispiel: Bei einer Standardabweichung von 8 Minuten und 100 Fahrten ist der Standardfehler 8 geteilt durch 10, also 0,8 Minuten.
+:::
+
+In etwa 95 von 100 Studien liegt der Durchschnitt höchstens 1,96 Standardfehler neben dem wahren Wert. Diese Spanne nennen wir hier den Schätzfehler an der 95-%-Grenze:
+
+$$\text{Schätzfehler} = \text{1,96} \cdot \frac{s}{\sqrt{n}}$$
+
+Das ist keine Obergrenze. In etwa 5 von 100 Studien liegt die Schätzung weiter daneben.
+
+Weil $n$ unter der Wurzel steht, schrumpft der Fehler immer langsamer. **Wer den Fehler halbieren will, braucht viermal so viele Daten.**
+
+Die Rechnung hat eine Schwachstelle: Sie braucht die Standardabweichung. Vor der Erhebung kennst du sie nur ungefähr, etwa aus früheren Messungen. Streuen die Daten in Wahrheit stärker als angenommen, brauchst du mehr davon.
 
 ## Beispiel SmartRail: Wie viele Fahrten braucht die Pilotphase?
-Die Deutsche Bahn plant die Pilotphase für SmartRail. Bevor das System bundesweit ausgerollt wird, muss die durchschnittliche Verspätungsreduktion verlässlich gemessen werden.
 
-Der Vorstand fordert eine Schätzgenauigkeit von plus/minus 1.5 Minuten. Dieser Wert ist der tolerierbare Fehler. Das Projektteam muss nun exakt berechnen, wie viele ICE-Fahrten in der Pilotphase aufgezeichnet werden müssen, um diese Fehlermarge (Margin of Error) statistisch nicht zu überschreiten. Werden zu wenige Fahrten gemessen, ist die Pilotphase zu unpräzise und damit kaum brauchbar. Werden zu viele gemessen, verzögert sich der Rollout unnötig und es entstehen vermeidbare Kosten.
+Die Bahn plant die Pilotphase für SmartRail. Im Planungstreffen fragt die Projektleiterin: „Wie genau müssen wir es am Ende wissen?“ Der Vorstand antwortet: auf 1,5 Minuten genau.
+
+Die Zahl hat einen Grund. Erwartet wird eine Ersparnis von rund 2,5 Minuten je Fahrt. Unter 1 Minute würde sich die Einführung nicht lohnen. Die Schätzung soll diese beiden Fälle auseinanderhalten können, und zwischen ihnen liegen 1,5 Minuten.
+
+Das Team rechnet mit der Standardabweichung von 8 Minuten aus Kapitel 1. Misst es zu wenige Fahrten, bleibt die Schätzung zu ungenau. Misst es zu viele, kostet die Pilotphase unnötig Zeit und Geld.
 
 ## Deine Aufgabe
-Die Applikation zeigt dir die Präzisionskurve. Die horizontale Achse ist die Anzahl der aufgezeichneten ICE-Fahrten. Die vertikale Achse ist der zu erwartende maximale Schätzfehler in Minuten für die durchschnittliche Verspätungsreduktion.
 
-1. **Beobachten:** Die blaue Kurve fällt am Anfang steil ab. Jede zusätzliche Fahrt bringt deutlich mehr Erkenntnisgewinn.
-2. **Asymptote begreifen:** Im rechten Bereich flacht die Kurve massiv ab. Hunderte neue Fahrten verringern den Fehler dort kaum noch.
-3. **Planung durchführen:** Verändere den für dich akzeptablen, tolerierbaren Fehler. Das System berechnet dir den exakten Schnittpunkt. Du liest ab, wie viele ICE-Fahrten du für eine belastbare Pilotphase zwingend benötigst.
+Die App zeichnet die Formel als Kurve. Waagerecht steht die Zahl der Fahrten, senkrecht der Schätzfehler an der 95-%-Grenze in Minuten. Mit dem Regler stellst du den tolerierbaren Fehler ein. Die App liest ab, ab wie vielen Fahrten die Kurve darunter liegt.
+
+1. Der Regler „Tolerierbarer Fehler“ steht auf 1,5 Minuten. Wie viele Fahrten braucht die Pilotphase?
+2. Schätze, bevor du schiebst: Wie viele Fahrten wären es für die doppelte Genauigkeit, also etwa 0,7 oder 0,8 Minuten? Stelle beide Werte ein.
+3. Stelle 3,0 ein, also die halbe Genauigkeit. Wie viele Fahrten sind es jetzt? Beschreibe, wie die Kurve bei wenigen und bei vielen Fahrten verläuft.
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -30,76 +59,226 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 650
+#| viewerHeight: 550
 
 from shiny import App, render, ui
+import textwrap
 import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from matplotlib.layout_engine import ConstrainedLayoutEngine
+
+# ---------------------------------------------------------------
+# Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
+# ---------------------------------------------------------------
+# Farben des Hubs mit festen Rollen
+NAVY  = "#2A3F66"   # das Neue, die Hauptreihe (SmartRail)
+GRAU  = "#8A94A6"   # das Alte, die Vergleichsreihe
+CORAL = "#E27C5C"   # Hervorhebung: aktueller Wert, Schwelle
+TEAL  = "#4FA8A0"   # zweite Hervorhebung, Hilfslinien
+SAND  = "#E8C9A4"   # Flächen, Bereiche
+INK   = "#1B2436"   # Text, Achsen
+
+PLOT_H = "270px"    # feste Höhe jedes Plots, in jeder Fensterbreite
+
+plt.rcParams.update({
+    "font.size": 10.5,
+    "axes.labelsize": 10.5, "xtick.labelsize": 10, "ytick.labelsize": 10,
+    "legend.fontsize": 9.5, "legend.frameon": False,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": INK, "ytick.color": INK,
+})
+
+def de(x, n=1):
+    """Zahl mit Dezimalkomma: de(2.5) ergibt 2,5"""
+    return f"{x:.{n}f}".replace(".", ",")
+
+def de_ganz(x):
+    """Ganze Zahl mit Tausenderpunkt: de_ganz(5000) ergibt 5.000"""
+    return f"{x:,.0f}".replace(",", ".")
+
+def titel(fig, text, breite=26):
+    """Titel über die ganze Figur setzen und nach höchstens 26 Zeichen umbrechen.
+    So passt er auch auf ein Handy (Plot rund 290 px breit).
+    Ein eigener Zeilenumbruch im Text bleibt erhalten."""
+    zeilen = [textwrap.fill(z, breite) for z in text.split("\n")]
+    return fig.suptitle("\n".join(zeilen), fontsize=11, fontweight="bold")
+
+class _Layout(ConstrainedLayoutEngine):
+    # Shiny ersetzt layout="constrained" sonst stillschweigend durch "tight".
+    # Mit diesem Schalter bleibt Constrained Layout aktiv: Titel, Achsentexte
+    # und die Legende unter dem Plot bekommen ihren Platz, nichts wird abgeschnitten.
+    _adjust_compatible = True
+
+def figur(*args, **kw):
+    """Wie plt.subplots, aber mit Constrained Layout, das Shiny nicht überschreibt."""
+    fig, ax = plt.subplots(*args, **kw)
+    fig.set_layout_engine(_Layout())
+    return fig, ax
+
+def legende_unten(fig, ax, **kw):
+    """Legende unter den Plot setzen, außerhalb der Datenfläche.
+    Braucht eine Figur aus figur(), dann macht matplotlib selbst Platz dafür."""
+    griffe, namen = ax.get_legend_handles_labels()
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=1, **kw)
+
+APP_CSS = """
+@font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2"); }
+html, body { background: #fff; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; color: #1B2436; }
+.container-fluid { padding: 0; }
+.card { border: 0; border-radius: 0; box-shadow: none; margin: 0 !important; }
+.card-header { background: #2A3F66; color: #fff; font-weight: 700; border-radius: 0 !important; }
+.card-body { padding: .75rem 1rem; }
+h5 { font-size: 1rem; font-weight: 700; margin-bottom: .75rem; }
+.control-label { font-size: .92rem; }
+.irs--shiny .irs-bar { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-handle { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-single { background: #2A3F66; }
+.shiny-input-container { width: 100% !important; }
+.irs--shiny .irs-single, .irs--shiny .irs-min, .irs--shiny .irs-max { font-variant-numeric: tabular-nums; }
+.bslib-grid { margin-bottom: 0 !important; }
+.shiny-plot-output { margin-bottom: 0; }
+/* Infofeld: feste Zeilenzahl, jede Zeile einzeilig, Ziffern gleicher Breite.
+   So springt beim Verstellen nichts. */
+.ws-info { background: #F7F2EA; border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+.ws-zahl { font-variant-numeric: tabular-nums; }
+.ws-info p { margin: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ws-info .ws-klein { font-size: .82rem; color: #5b6577; margin-top: 8px; }
+.shiny-html-output.recalculating, .shiny-plot-output.recalculating { opacity: 1; }
+:focus-visible { outline: 3px solid #E27C5C; outline-offset: 2px; }
+"""
+# ---------------------------------------------------------------
+
+SD = 8.0                               # Standardabweichung der Fahrten in Minuten
+N_WERTE = np.arange(10, 1001, 1)
+FEHLER = 1.96 * SD / np.sqrt(N_WERTE)  # Schätzfehler an der 95-%-Grenze
+
+def noetige_fahrten(grenze):
+    """Kleinste Fahrtenzahl, bei der der Schätzfehler die Grenze nicht überschreitet."""
+    treffer = np.where(FEHLER <= grenze)[0]
+    return int(N_WERTE[treffer[0]]) if len(treffer) else None
+
+# Der Regler zeigt Dezimalzahlen sonst mit Punkt an.
+KOMMA_JS = """
+$(document).on("shiny:sessioninitialized", function () {
+  var regler = $("#max_error").data("ionRangeSlider");
+  if (regler) {
+    regler.update({ prettify: function (z) { return String(z).replace(".", ","); } });
+  }
+});
+"""
 
 app_ui = ui.page_fluid(
+    ui.tags.style(APP_CSS),
     ui.card(
         ui.card_header("SmartRail: Planung der Pilotphase"),
         ui.layout_columns(
             ui.div(
-                ui.h5("Pilotdesign festlegen"),
-                ui.input_slider("max_error", "Tolerierbarer Fehler in Minuten", 0.5, 5.0, 1.5, step=0.1),
-                ui.hr(),
-                ui.p("Die natürliche Schwankung der ICE-Verspätung liegt bei SD = 8 Minuten. Die Kurve zeigt den maximalen Schätzfehler bei gegebener Anzahl aufgezeichneter Fahrten."),
+                ui.h5("Gewünschte Genauigkeit"),
+                ui.input_slider("max_error", "Tolerierbarer Fehler (Minuten)",
+                                0.5, 5.0, 1.5, step=0.1),
             ),
-            ui.output_plot("precision_plot"),
-            col_widths=(4, 8)
-        )
-    )
+            ui.output_ui("kennzahlen"),
+            col_widths={"sm": (5, 7)},
+        ),
+        ui.output_plot("precision_plot", height="340px"),
+    ),
+    ui.tags.script(KOMMA_JS),
 )
 
 def server(input, output, session):
+
     @render.plot
     def precision_plot():
-        max_error = input.max_error()
+        grenze = input.max_error()
+        n = noetige_fahrten(grenze)
 
-        sd = 8.0
-        n_vals = np.arange(10, 1001, 1)
-
-        # Maximaler Schätzfehler (Margin of Error) für 95 Prozent Konfidenz
-        error_vals = 1.96 * (sd / np.sqrt(n_vals))
-
-        # Finde benötigte Fahrtenanzahl
-        required_n_idx = np.where(error_vals <= max_error)[0]
-        if len(required_n_idx) > 0:
-            optimal_n = n_vals[required_n_idx[0]]
-            optimal_error = error_vals[required_n_idx[0]]
+        fig, ax = figur()
+        ax.plot(N_WERTE, FEHLER, color=NAVY, linewidth=2,
+                label="Schätzfehler (95-%-Grenze)")
+        ax.axhline(grenze, color=CORAL, linestyle="dotted", linewidth=2,
+                   label="Tolerierbarer Fehler")
+        if n is not None:
+            ab = N_WERTE >= n
+            ax.fill_between(N_WERTE[ab], 0, FEHLER[ab], color=SAND, alpha=0.6,
+                            label="Fehler klein genug")
+            ax.axvline(n, color=TEAL, linewidth=2, label="Nötige Fahrten")
+            ax.scatter([n], [1.96 * SD / np.sqrt(n)], color=CORAL, edgecolor=INK,
+                       s=110, zorder=5)
         else:
-            optimal_n = 1000
-            optimal_error = error_vals[-1]
-
-        fig, ax = plt.subplots(figsize=(10, 6))
-
-        ax.plot(n_vals, error_vals, color='#2980b9', linewidth=3, label='Erwarteter Schätzfehler')
-
-        ax.axhline(max_error, color='#e74c3c', linestyle='dotted', linewidth=2, label=f'Tolerierbarer Fehler ({max_error} Min)')
-
-        if len(required_n_idx) > 0:
-            ax.axvline(optimal_n, color='#34495e', linestyle='solid', linewidth=2)
-            ax.scatter([optimal_n], [optimal_error], color='#c0392b', s=150, zorder=5)
-            ax.text(optimal_n + 20, optimal_error + 0.3, f'Benötigte Fahrten: {optimal_n}', color='#2c3e50', fontweight='bold', fontsize=12)
-
-            ax.fill_between(n_vals[required_n_idx[0]:], 0, error_vals[required_n_idx[0]:], color='#27ae60', alpha=0.2)
-
-        ax.set_title("Abnehmender Grenznutzen zusätzlicher Testfahrten", fontweight='bold')
-        ax.set_xlabel("Anzahl der ICE-Fahrten in der Pilotphase")
-        ax.set_ylabel("Maximaler Schätzfehler in Minuten")
+            ax.fill_between([], [], [], color=SAND, alpha=0.6, label="Fehler klein genug")
+            ax.plot([], [], color=TEAL, linewidth=2, label="Nötige Fahrten")
 
         ax.set_xlim(0, 1000)
         ax.set_ylim(0, 6)
-
-        ax.legend(loc="upper right")
-        ax.spines['top'].set_visible(False)
-        ax.spines['right'].set_visible(False)
-
+        ax.set_xticks([0, 200, 400, 600, 800, 1000])
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda x, _: de_ganz(x)))
+        ax.set_yticks([0, 1, 2, 3, 4, 5, 6])
+        ax.set_xlabel("Fahrten in der Pilotphase")
+        ax.set_ylabel("Schätzfehler (Minuten)")
+        titel(fig, "Fahrten und Schätzfehler")
+        legende_unten(fig, ax)
         return fig
+
+    @render.ui
+    def kennzahlen():
+        grenze = input.max_error()
+        n = noetige_fahrten(grenze)
+        fahrten = de_ganz(n) if n is not None else "mehr als 1.000"
+        return ui.div(
+            ui.tags.p(ui.tags.strong("Tolerierbarer Fehler: "),
+                      ui.tags.span(de(grenze), class_="ws-zahl"), " Minuten"),
+            ui.tags.p(ui.tags.strong("Nötige Fahrten: "),
+                      ui.tags.span(fahrten, class_="ws-zahl")),
+            ui.tags.p("Standardabweichung: 8 Minuten.", class_="ws-klein"),
+            class_="ws-info",
+        )
 
 app = App(app_ui, server)
 ```
+
+::: {.callout-note collapse="true" title="Auflösung"}
+**Schritt 1.** Für 1,5 Minuten braucht die Pilotphase 110 Fahrten.
+
+**Schritt 2.** Für 0,8 Minuten sind es 385 Fahrten, für 0,7 Minuten 502. Genau die doppelte Genauigkeit (0,75 Minuten) kostet nach der Formel 438 Fahrten. Das sind viermal so viele wie 110.
+
+**Schritt 3.** Für 3,0 Minuten genügen 28 Fahrten, also rund ein Viertel. Die Kurve fällt erst steil und wird dann flach: Von 10 auf 40 Fahrten halbiert sich der Fehler von 5,0 auf 2,5 Minuten. Von 400 auf 1.000 Fahrten sinkt er nur noch von 0,8 auf 0,5 Minuten.
+
+**Rückblick auf Kapitel 1.** Stelle 1,0 ein: 246 Fahrten. In Kapitel 1 hast du dieselbe Frage durch Ausprobieren beantwortet und bist bei 180 Fahrten gelandet. Der Unterschied ist Zufall, denn die App dort zeigt nur 100 Studien.
+:::
+
+## Prüfe dich
+
+::: {.ws-pruefe}
+**Frage 1.** Mit 100 Fahrten liegt der Schätzfehler bei rund 1,6 Minuten. Wie viele Fahrten brauchst du für 0,8 Minuten?
+
+::: {.callout-note collapse="true" title="Lösung"}
+400 Fahrten. Der Fehler soll sich halbieren, also braucht es viermal so viele Daten.
+:::
+
+**Frage 2.** Die Planung ging von 8 Minuten Standardabweichung aus. In der Pilotphase zeigt sich: Es sind 12 Minuten. Was bedeutet das für die 110 geplanten Fahrten?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Der Schätzfehler liegt dann bei rund 2,2 Minuten statt 1,5 Minuten. Für 1,5 Minuten bräuchte das Team 246 Fahrten. Die Planung ist nur so gut wie die angenommene Standardabweichung.
+:::
+
+**Frage 3.** Warum ist „so viele Fahrten wie möglich“ kein guter Plan?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Ab einigen hundert Fahrten bringt jede weitere fast nichts mehr, kostet aber Zeit und Geld. Und gegen eine einseitige Auswahl wie in Kapitel 2 hilft die Menge gar nicht.
+:::
+:::
+
+::: {.callout-tip title="Merksatz"}
+Doppelte Genauigkeit kostet vierfache Daten. Deshalb legst du vor der Erhebung fest, wie genau du es wissen musst.
+:::
+
+## Wie es weitergeht
+
+Bisher hast du geplant. Im letzten Kapitel liegt das Ergebnis vor, und du lernst, es zusammen mit seiner Unsicherheit zu berichten.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap3.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">3 · p-Hacking und falsch-positive Ergebnisse</span></a>
