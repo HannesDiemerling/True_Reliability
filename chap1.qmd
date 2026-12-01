@@ -7,83 +7,283 @@ format: html
 [Dauer: 15 min]{.ws-pill}
 :::
 
-## Theorie: Die Suche nach der absoluten Wahrheit
-In der empirischen Forschung messen wir fast nie die gesamte Population. Wir ziehen eine Stichprobe. Das Ziel ist es, von dieser kleinen, messbaren Gruppe auf die absolute Wahrheit in der Grundgesamtheit zu schließen.
+## Worum es geht
 
-Zwei Faktoren bestimmen maßgeblich, ob diese Schätzung gelingt: Die Repräsentativität und die Stichprobengröße. Eine systematisch verzerrte Stichprobe liefert immer falsche Ergebnisse, egal wie groß sie ist. Doch selbst bei absolut perfekter Repräsentativität schwankt das gemessene Ergebnis durch reinen Zufall. Erst mit zunehmender Stichprobengröße schrumpft dieser unvermeidbare Zufallsfehler. Die Schätzung konvergiert gegen die wahre Populationswahrheit.
+In Workshop 01 hast du gesehen, warum ein p-Wert allein wenig über einen Effekt sagt. Jetzt geht es um die Frage davor: Wie gut passt das, was du an wenigen misst, zu dem, was für alle gilt? Danach kannst du erklären, warum kleine Studien stark schwanken. Und du weißt, wogegen mehr Daten helfen und wogegen nicht.
 
-## Beispiel SmartRail: Die trügerische Stichprobe
-Die Deutsche Bahn will wissen, wie stark SmartRail die durchschnittliche Verspätung im gesamten ICE-Fernverkehr reduziert. Der wahre, noch unbekannte Effekt über alle Strecken und Tageszeiten hinweg liegt bei durchschnittlich 2.5 Minuten Verspätungsreduktion pro Fahrt.
+## Theorie: Vom Teil auf das Ganze schließen
 
-Wertet das Projektteam nur 20 zufällig ausgewählte Fahrten aus, ist das Ergebnis recht ungenau. Das heißt, eine andere zufällig gezogene Stichprobe mit 20 Fahrten könnte ein deutlich anderes Ergebnis liefern. Eine Stichprobe zeigt vielleicht 0.8 Minuten Verbesserung im Durchschnitt, eine andere 4.2 Minuten. Die Schätzung springt wild umher und zeigt, dass eine so kleine Studie für eine verlässliche Bewertung des Systems wenig brauchbar ist. Wertet das Team hingegen 500 oder 1000 Fahrten aus, greift das Gesetz der großen Zahlen. Die gemessene Verspätungsreduktion pendelt sich sehr eng um den echten Durchschnitt von 2.5 Minuten ein. Die wilden Schwankungen nehmen deutlich ab.
+Forschende können fast nie alle untersuchen, über die sie etwas wissen wollen. Sie messen einen Teil und schließen von ihm auf das Ganze. **Ob dieser Schluss gelingt, hängt an zwei Dingen: wie die Stichprobe zusammengesetzt ist und wie groß sie ist.**
+
+::: {.callout-note title="Begriff: Population und Stichprobe"}
+Die Population sind alle, über die du etwas wissen willst. Die Stichprobe ist der Teil davon, den du wirklich misst. Beispiel: Du willst wissen, wie lange Studierende in Deutschland schlafen (Population), und befragst 200 von ihnen (Stichprobe).
+:::
+
+Stell dir einen Topf Suppe vor. Um zu wissen, ob Salz fehlt, isst du nicht den ganzen Topf. Ein Löffel genügt, wenn vorher umgerührt wurde. Liegt das Salz noch am Boden, hilft auch die größte Kelle von oben nicht: Sie schmeckt fad, obwohl der Topf versalzen ist.
+
+Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population hat die gleiche Chance, in die Stichprobe zu kommen. Dann ist die Stichprobe im Kleinen so gemischt wie die Population im Großen.
+
+::: {.callout-note title="Begriff: Repräsentativität"}
+Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten.
+:::
+
+**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten machen den Fehler nur genauer. Darum geht es in Kapitel 2.
+
+Aber auch eine gut gemischte Stichprobe trifft den wahren Wert nicht genau. Jede zufällige Auswahl fällt etwas anders aus, und mit ihr das Ergebnis. Dieses Schwanken heißt Zufallsfehler. **Je mehr du misst, desto kleiner wird er.** Das probierst du in diesem Kapitel aus.
+
+::: {.callout-note title="Begriff: Zufallsfehler"}
+Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt selten genau fünfmal Kopf.
+:::
+
+## Beispiel SmartRail: Zwei Teams, zwei Ergebnisse
+
+SmartRail ist ein fiktives Pilot-System der Deutschen Bahn. Es soll ICE-Züge pünktlicher machen. Für jede Fahrt vergleicht die Bahn die tatsächliche Verspätung mit der Prognose für dieselbe Fahrt ohne SmartRail. Der Unterschied sind die eingesparten Minuten dieser Fahrt.
+
+Für unser Beispiel legen wir fest, was in Wirklichkeit niemand kennt: Über alle ICE-Fahrten spart SmartRail im Schnitt **2,5 Minuten** je Fahrt. Die einzelnen Fahrten streuen stark um diesen Wert, mit einer Standardabweichung von 8 Minuten. Diese beiden Zahlen begleiten dich durch den Workshop. Wo ein Kapitel davon abweicht, steht es dabei.
+
+::: {.callout-note title="Begriff: Standardabweichung"}
+Die Standardabweichung sagt, wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. Beispiel: Bei einem Durchschnitt von 2,5 Minuten und einer Standardabweichung von 8 Minuten spart manche Fahrt 10 Minuten, und manche kommt 5 Minuten später an als ohne SmartRail.
+:::
+
+Montagmorgen in der Projektgruppe. Team A hat 20 zufällig ausgewählte Fahrten ausgewertet und meldet: „SmartRail spart 5,1 Minuten!“ Team B hat 20 andere Fahrten gezogen und kommt auf 0,4 Minuten. Niemand hat sich verrechnet. **Beide Teams haben sauber gearbeitet, sie haben nur verschiedene Fahrten erwischt.**
+
+Wertet jedes Team dagegen 500 Fahrten aus, liegen die Ergebnisse nah beieinander und nah an 2,5 Minuten. Wie schnell das Schwanken abnimmt, findest du jetzt selbst heraus.
 
 ## Deine Aufgabe
-Die Applikation simuliert 100 unabhängige, wiederholt durchgeführte Studien gleichzeitig. Jede Studie zieht eine zufällige Stichprobe von ICE-Fahrten und berechnet die durchschnittliche Verspätungsreduktion durch SmartRail. Der wahre Effekt über das gesamte Netz ist als feste rote Linie bei 2.5 Minuten markiert.
 
-1. **Beobachten:** Belasse den Regler bei einer kleinen Stichprobengröße von 20 ausgewerteten Fahrten pro Studie. Das graue Histogramm zeigt dir die Ergebnisse aller 100 Studien (Die Verteilung der 100 Mittelwerte). Die gemessenen Werte streuen extrem breit über die horizontale Achse.
-2. **Datenmasse erhöhen:** Schiebe den Regler schrittweise auf 500 oder mehr ausgewertete Fahrten pro Studie hoch.
-3. **Konvergenz begreifen:** Die Verteilung der Ergebnisse konzentriert sich nun auf einen viel kleineren Wertebereich. Die Unsicherheit nimmt deutlich ab. Du triffst die wahre rote Linie nun mit fast jeder einzelnen möglichen Studie sehr präzise.
+Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5 Minuten.
+
+::: {.callout-note title="Begriff: Histogramm"}
+Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App dieses Kapitels zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten.
+:::
+
+1. Lass den Regler „Fahrten je Studie“ auf 20. Lies im Feld mit den Kennzahlen ab: Was ist das kleinste, was das größte Ergebnis der 100 Studien? Wie viele Studien liegen höchstens 1 Minute neben dem wahren Wert?
+2. Schätze, bevor du schiebst: Wie viele Studien liegen bei 500 Fahrten höchstens 1 Minute daneben? Stelle dann 500 ein und vergleiche.
+3. Suche die kleinste Fahrtenzahl, bei der mindestens 95 der 100 Studien höchstens 1 Minute danebenliegen.
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 :::
+
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 650
+#| viewerHeight: 530
 
 from shiny import App, render, ui
+import textwrap
 import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from matplotlib.layout_engine import ConstrainedLayoutEngine
+
+# ---------------------------------------------------------------
+# Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
+# ---------------------------------------------------------------
+# Farben des Hubs mit festen Rollen
+NAVY  = "#2A3F66"   # das Neue, die Hauptreihe (SmartRail)
+GRAU  = "#8A94A6"   # das Alte, die Vergleichsreihe
+CORAL = "#E27C5C"   # Hervorhebung: aktueller Wert, Schwelle
+TEAL  = "#4FA8A0"   # zweite Hervorhebung, Hilfslinien
+SAND  = "#E8C9A4"   # Flächen, Bereiche
+INK   = "#1B2436"   # Text, Achsen
+
+PLOT_H = "270px"    # feste Höhe jedes Plots, in jeder Fensterbreite
+
+plt.rcParams.update({
+    "font.size": 10.5,
+    "axes.labelsize": 10.5, "xtick.labelsize": 10, "ytick.labelsize": 10,
+    "legend.fontsize": 9.5, "legend.frameon": False,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": INK, "ytick.color": INK,
+})
+
+def de(x, n=1):
+    """Zahl mit Dezimalkomma: de(2.5) ergibt 2,5"""
+    return f"{x:.{n}f}".replace(".", ",")
+
+def de_ganz(x):
+    """Ganze Zahl mit Tausenderpunkt: de_ganz(5000) ergibt 5.000"""
+    return f"{x:,.0f}".replace(",", ".")
+
+def titel(fig, text, breite=26):
+    """Titel über die ganze Figur setzen und nach höchstens 26 Zeichen umbrechen.
+    So passt er auch auf ein Handy (Plot rund 290 px breit).
+    Ein eigener Zeilenumbruch im Text bleibt erhalten."""
+    zeilen = [textwrap.fill(z, breite) for z in text.split("\n")]
+    return fig.suptitle("\n".join(zeilen), fontsize=11, fontweight="bold")
+
+class _Layout(ConstrainedLayoutEngine):
+    # Shiny ersetzt layout="constrained" sonst stillschweigend durch "tight".
+    # Mit diesem Schalter bleibt Constrained Layout aktiv: Titel, Achsentexte
+    # und die Legende unter dem Plot bekommen ihren Platz, nichts wird abgeschnitten.
+    _adjust_compatible = True
+
+def figur(*args, **kw):
+    """Wie plt.subplots, aber mit Constrained Layout, das Shiny nicht überschreibt."""
+    fig, ax = plt.subplots(*args, **kw)
+    fig.set_layout_engine(_Layout())
+    return fig, ax
+
+def legende_unten(fig, ax, **kw):
+    """Legende unter den Plot setzen, außerhalb der Datenfläche.
+    Braucht eine Figur aus figur(), dann macht matplotlib selbst Platz dafür."""
+    griffe, namen = ax.get_legend_handles_labels()
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=1, **kw)
+
+APP_CSS = """
+@font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2"); }
+html, body { background: #fff; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; color: #1B2436; }
+.container-fluid { padding: 0; }
+.card { border: 0; border-radius: 0; box-shadow: none; margin: 0 !important; }
+.card-header { background: #2A3F66; color: #fff; font-weight: 700; border-radius: 0 !important; }
+.card-body { padding: .75rem 1rem; }
+h5 { font-size: 1rem; font-weight: 700; margin-bottom: .75rem; }
+.control-label { font-size: .92rem; }
+.irs--shiny .irs-bar { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-handle { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-single { background: #2A3F66; }
+.shiny-input-container { width: 100% !important; }
+.irs--shiny .irs-single, .irs--shiny .irs-min, .irs--shiny .irs-max { font-variant-numeric: tabular-nums; }
+.bslib-grid { margin-bottom: 0 !important; }
+.shiny-plot-output { margin-bottom: 0; }
+/* Infofeld: feste Zeilenzahl, jede Zeile einzeilig, Ziffern gleicher Breite.
+   So springt beim Verstellen nichts. */
+.ws-info { background: #F7F2EA; border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+.ws-zahl { font-variant-numeric: tabular-nums; }
+.ws-info p { margin: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ws-info .ws-klein { font-size: .82rem; color: #5b6577; margin-top: 8px; }
+.shiny-html-output.recalculating, .shiny-plot-output.recalculating { opacity: 1; }
+:focus-visible { outline: 3px solid #E27C5C; outline-offset: 2px; }
+"""
+# ---------------------------------------------------------------
+
+# Konstanten des Workshops: wahrer Wert und Streuung der einzelnen Fahrten
+WAHR = 2.5         # eingesparte Minuten je Fahrt, über alle ICE-Fahrten
+SD = 8.0           # Standardabweichung der einzelnen Fahrten in Minuten
+N_STUDIEN = 100
+N_MAX = 1000
+NAH = 1.0          # „höchstens 1 Minute daneben“
+
+# Einmal ziehen, dann erweitern: Jede der 100 Studien hat eine feste Reihe von
+# 1.000 Fahrten. Der Regler bestimmt nur, wie viele davon sie auswertet.
+RNG = np.random.default_rng(42)
+Z = RNG.standard_normal((N_STUDIEN, N_MAX))
+SUMME = np.cumsum(Z, axis=1)
+
+KLASSEN = np.arange(-6, 11.01, 0.5)   # feste Klassen, je eine halbe Minute breit
+
+def ergebnisse(n):
+    """Durchschnitt der ersten n Fahrten, für jede der 100 Studien."""
+    return WAHR + SD * SUMME[:, n - 1] / n
+
+def mz(x, n=1):
+    """Zahl mit Dezimalkomma und echtem Minuszeichen."""
+    t = de(x, n)
+    if float(t.replace(",", ".")) == 0:
+        t = t.lstrip("-")
+    return t.replace("-", "−")
 
 app_ui = ui.page_fluid(
+    ui.tags.style(APP_CSS),
     ui.card(
-        ui.card_header("SmartRail: Schätzung der wahren Verspätungsreduktion"),
+        ui.card_header("SmartRail: 100 Studien, ein wahrer Wert"),
         ui.layout_columns(
             ui.div(
-                ui.h5("Stichproben Parameter"),
-                ui.input_slider("n_sample", "Ausgewertete ICE-Fahrten pro Stichprobe", 10, 1000, 20, step=10),
-                ui.hr(),
-                ui.p("Wir simulieren 100 parallele Studien. Die wahre Verspätungsreduktion durch SmartRail über das gesamte ICE-Netz liegt bei durchschnittlich 2.5 Minuten pro Fahrt."),
+                ui.h5("Größe der Studien"),
+                ui.input_slider("n_sample", "Fahrten je Studie",
+                                10, 1000, 20, step=10, sep="."),
             ),
-            ui.output_plot("sample_plot"),
-            col_widths=(4, 8)
-        )
-    )
+            ui.output_ui("kennzahlen"),
+            col_widths={"sm": (5, 7)},
+        ),
+        ui.output_plot("sample_plot", height="320px"),
+    ),
 )
 
 def server(input, output, session):
+
     @render.plot
     def sample_plot():
-        n = input.n_sample()
-        true_effect = 2.5
-        sd = 5.0
-        n_evaluations = 100
+        m = ergebnisse(input.n_sample())
 
-        np.random.seed(42)
-        # 100 Studien simulieren, jede misst n Fahrten
-        samples = [np.random.normal(true_effect, sd, n) for _ in range(n_evaluations)]
-        measured_means = [np.mean(s) for s in samples]
+        fig, ax = figur()
+        ax.hist(m, bins=KLASSEN, color=NAVY, edgecolor="white",
+                label="Ergebnisse der 100 Studien")
+        ax.axvline(WAHR, color=CORAL, linewidth=2.5,
+                   label="Wahrer Wert: 2,5 Minuten")
 
-        fig, ax = plt.subplots(figsize=(10, 6))
-
-        ax.hist(measured_means, bins=15, color='#7f8c8d', alpha=0.8, edgecolor='white')
-
-        ax.axvline(true_effect, color='#e74c3c', linestyle='solid', linewidth=3, label='Wahre Verspätungsreduktion (2.5 Min)')
-
-        ax.set_title(f"Ergebnisse von 100 Studien (je {n} ICE-Fahrten)")
-        ax.set_xlabel("Gemessene Verspätungsreduktion in Minuten")
+        ax.set_xlim(-6, 11)
+        ax.set_ylim(0, 60)
+        ax.set_xticks(range(-6, 11, 2))
+        ax.set_yticks([0, 20, 40, 60])
+        ax.set_xlabel("Eingesparte Minuten je Fahrt")
         ax.set_ylabel("Anzahl der Studien")
-
-        ax.set_xlim(-3, 8)
-
-        ax.legend(loc="upper right")
-        ax.spines['top'].set_visible(False)
-        ax.spines['right'].set_visible(False)
-
+        titel(fig, "Was 100 gleich große Studien messen", breite=40)
+        legende_unten(fig, ax)
         return fig
+
+    @render.ui
+    def kennzahlen():
+        n = input.n_sample()
+        m = ergebnisse(n)
+        nah = int(np.sum(np.abs(m - WAHR) <= NAH))
+        return ui.div(
+            ui.tags.p(ui.tags.strong("Fahrten je Studie: "),
+                      ui.tags.span(de_ganz(n), class_="ws-zahl")),
+            ui.tags.p(ui.tags.strong("Ergebnisse: "),
+                      ui.tags.span(f"{mz(m.min())} bis {mz(m.max())}", class_="ws-zahl"),
+                      " Minuten"),
+            ui.tags.p(ui.tags.strong("Bis 1 Minute daneben: "),
+                      ui.tags.span(f"{nah}", class_="ws-zahl"), " von 100"),
+            ui.tags.p("Wahrer Wert: 2,5 Minuten je Fahrt.", class_="ws-klein"),
+            class_="ws-info",
+        )
 
 app = App(app_ui, server)
 ```
+
+::: {.callout-note collapse="true" title="Auflösung"}
+**Schritt 1.** Bei 20 Fahrten reichen die Ergebnisse von −2,7 bis 6,7 Minuten. Nur 44 der 100 Studien liegen höchstens 1 Minute neben dem wahren Wert. Eine einzelne kleine Studie kann sogar melden, SmartRail mache die Züge unpünktlicher.
+
+**Schritt 2.** Bei 500 Fahrten reichen die Ergebnisse von 1,3 bis 3,5 Minuten. 99 Studien liegen höchstens 1 Minute daneben. Beachte das Verhältnis: 25-mal so viele Fahrten machen die Spanne nur gut viermal schmaler (von 9,4 auf 2,2 Minuten).
+
+**Schritt 3.** Bei 180 Fahrten sind es zum ersten Mal 95 Studien. Danach schwankt die Zahl noch leicht, denn auch 100 Studien sind nur eine Stichprobe. Kapitel 4 zeigt dir die Formel dahinter. Sie nennt 246 Fahrten.
+
+**Was die App nicht zeigt.** Alle Studien ziehen hier zufällig aus allen Fahrten. Deshalb liegt die Mitte des Histogramms immer beim wahren Wert. Mehr Fahrten machen es nur schmaler.
+:::
+
+## Prüfe dich
+
+::: {.ws-pruefe}
+**Frage 1.** Zwei Umfragen kommen zum gleichen Mittelwert. Eine hat 50 Befragte, die andere 5.000. Welcher vertraust du mehr? Und woran könnte auch die große scheitern?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Der großen, denn ihr Ergebnis schwankt weniger durch Zufall. Scheitern kann sie trotzdem, wenn die Befragten einseitig ausgewählt sind. Dann ist sie groß, aber nicht repräsentativ.
+:::
+
+**Frage 2.** Ein Team wertet 5.000 SmartRail-Fahrten aus. Alle stammen von einer einzigen Strecke und aus einem Sommermonat. Stell dir das Histogramm vieler solcher Studien vor: Wie breit wäre es, und wo läge seine Mitte?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Es wäre sehr schmal, denn bei 5.000 Fahrten ist der Zufallsfehler winzig. Seine Mitte läge aber beim Durchschnitt dieser einen Strecke im Sommer, nicht unbedingt bei 2,5 Minuten. Die Stichprobe ist groß, aber nicht repräsentativ für alle ICE-Fahrten. Mehr Fahrten derselben Art ändern daran nichts. Das ist der Löffel aus dem nicht umgerührten Topf.
+:::
+
+**Frage 3.** Eine Studie mit 20 Fahrten meldet: „SmartRail spart 6 Minuten.“ Was kannst du daraus über den wahren Wert schließen?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Wenig. In der App lagen bei 20 Fahrten die Ergebnisse zwischen −2,7 und 6,7 Minuten, obwohl der wahre Wert 2,5 Minuten war. Ein Ergebnis von 6 Minuten passt also auch zu einem viel kleineren wahren Wert.
+:::
+:::
+
+::: {.callout-tip title="Merksatz"}
+Eine einzelne kleine Studie kann weit danebenliegen. Mehr Daten machen die Schätzung ruhiger, aber nur gegen den Zufall, nicht gegen eine einseitige Auswahl.
+:::
+
+## Wie es weitergeht
+
+Im nächsten Kapitel siehst du, wie eine Stichprobe einseitig wird, obwohl sie gut gemischt gestartet ist: Ausgerechnet die schwierigen Fahrten fehlen.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="https://hannesdiemerling.github.io/Beyond_Significance/"><span class="wnav-dir">Zurück</span><span class="wnav-sub">Workshop 01 · Beyond Significance</span></a>
