@@ -7,25 +7,53 @@ format: html
 [Dauer: 15 min]{.ws-pill}
 :::
 
-## Theorie: Das Ende der absoluten Gewissheit
-Wissenschaft liefert keine absoluten Wahrheiten. Jede Messung in der realen Welt enthält einen unvermeidbaren Zufallsfehler. Ein einzelner berechneter Mittelwert, der sogenannte Punktschätzer, ist mit an Sicherheit grenzender Wahrscheinlichkeit niemals exakt richtig. Die wahre Kunst der Statistik liegt darin, diese unvermeidbare Unsicherheit ehrlich zu quantifizieren.
+## Worum es geht
 
-Konfidenzintervalle oder Glaubwürdigkeitsintervalle liefern beide diese Information. Sie rahmen den gemessenen Effekt ein und zeigen den Bereich der Werte, die mit den gesammelten Daten mathematisch kompatibel sind. Die Betrachtung dieser Intervalle zwingt uns, die fehlerhafte und reduktive binäre Logik von signifikant und nicht signifikant zu überwinden. Anstatt eine künstliche Schwelle anzubeten, bewerten wir die gesamte Spanne der plausiblen Wahrheiten.
+In Kapitel 4 hast du geplant, wie genau eine Schätzung werden soll. Jetzt liegt ein Ergebnis vor. Wie berichtest du es ehrlich? Danach kannst du ein 95-%-Konfidenzintervall lesen und es an einer inhaltlich begründeten Mindestwirkung messen. Und du kannst erklären, warum das mehr sagt als „signifikant“ oder „nicht signifikant“.
 
-## Beispiel SmartRail: Die gefährliche Illusion der Präzision
-Die Deutsche Bahn evaluiert die Verspätungsreduktion durch SmartRail auf dem gesamten ICE-Netz.
+## Theorie: Eine Zahl mit Spanne
 
-Das binäre statistische Urteil lautet schlicht: SmartRail wirkt, das Ergebnis ist signifikant. Diese Aussage ist für eine Investitionsentscheidung in Milliardenhöhe gefährlich unpräzise.
-Der isolierte Punktschätzer sagt: SmartRail reduziert die Verspätung um durchschnittlich 2.5 Minuten pro Fahrt. Das suggeriert eine falsche absolute Gewissheit und ignoriert die Unsicherheit der realen Welt komplett.
+Kein Messergebnis trifft den wahren Wert genau. Das weißt du aus Kapitel 1. Trotzdem wird oft nur eine einzelne Zahl berichtet: der Punktschätzer.
 
-Die Angabe des Konfidenzintervalls liefert ein vollständigeres Bild der Wahrheit: SmartRail reduziert die Verspätung im Schnitt um 2.5 Minuten, aber die Unsicherheit ist massiv. Das berechnete Konfidenzintervall reicht von einer enormen Reduktion um 5 Minuten bis zu einer praktisch irrelevanten Verbesserung um lediglich 0.1 Minuten. Beide Extreme sind mit den Daten vereinbar. Erst diese ehrliche Quantifizierung der Unsicherheit ermöglicht eine fundierte Investitionsentscheidung.
+::: {.callout-note title="Begriff: Punktschätzer"}
+Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefert, zum Beispiel ein Mittelwert. Beispiel: Die Wettervorhersage sagt „morgen 21 Grad“. Wie sicher das ist, sagt die Zahl allein nicht.
+:::
+
+Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schätzfehler aus Kapitel 4, einmal nach unten und einmal nach oben abgetragen. So entsteht das Konfidenzintervall.
+
+::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
+Das 95-%-Konfidenzintervall reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
+:::
+
+In diesem Kapitel nutzen wir das Konfidenzintervall. Sein bayesianisches Gegenstück, das Glaubwürdigkeitsintervall, lernst du in Workshop 03 kennen. Die beiden sehen ähnlich aus, beantworten aber nicht dieselbe Frage.
+
+Wie liest du ein Intervall? Nicht mit der Frage „Ist null enthalten?“. Das wäre wieder das Ja-Nein-Urteil aus Workshop 01, nur in anderer Verpackung. **Frag stattdessen: Welche Werte passen zu den Daten, und was würde jeder davon praktisch bedeuten?** Dafür brauchst du einen Maßstab aus der Sache: die kleinste Wirkung, die sich lohnt.
+
+::: {.callout-note title="Begriff: Mindestwirkung"}
+Die Mindestwirkung ist die kleinste Wirkung, die praktisch noch etwas bringt. Sie wird inhaltlich begründet und vor der Auswertung festgelegt, nicht aus den Daten abgelesen. Beispiel: Ein Mittel, das Kopfschmerzen zwei Minuten früher beendet, wirkt. Kaufen würde es deshalb niemand.
+:::
+
+## Beispiel SmartRail: Drei Arten, dasselbe Ergebnis zu berichten
+
+Die ersten 40 Fahrten der Pilotphase sind ausgewertet. Die Projektleiterin steht vor dem Vorstand und hat drei Möglichkeiten, das Ergebnis zu berichten:
+
+1. **Ja oder Nein:** „SmartRail wirkt, das Ergebnis ist signifikant.“ Wie stark es wirkt, bleibt offen.
+2. **Eine Zahl:** „SmartRail spart im Schnitt 2,5 Minuten je Fahrt.“ Das klingt genau, verschweigt aber, wie unsicher die Zahl ist.
+3. **Eine Zahl mit Spanne:** „SmartRail spart im Schnitt 2,5 Minuten. Zu unseren Daten passen Werte von rund 0 bis rund 5 Minuten.“
+
+Erst die dritte Aussage zeigt dem Vorstand, woran er ist. **Nach 40 Fahrten ist von „bringt nichts“ bis „bringt doppelt so viel wie gedacht“ alles möglich.**
+
+Für die Entscheidung hat die Bahn vorab eine Mindestwirkung festgelegt. In unserem Beispiel gilt: Erst ab 1 Minute weniger Verspätung je Fahrt erreichen spürbar mehr Reisende ihren Anschluss. Darunter lohnt sich die Einführung nicht. Die Frage an das Intervall lautet deshalb: Liegt es ganz über 1 Minute, oder reicht es darunter?
 
 ## Deine Aufgabe
-Die Applikation visualisiert die gemessene Verspätungsreduktion durch SmartRail inklusive der berechneten Unsicherheit (dem 95 Prozent Konfidenzintervall). Die vertikale Nulllinie markiert die absolute Wirkungslosigkeit.
 
-1. **Beobachten:** Bei wenigen ausgewerteten Fahrten ist das Konfidenzintervall (der dicke Balken) sehr breit. Es kreuzt die Nulllinie. SmartRail könnte die Pünktlichkeit in Wahrheit massiv verbessern oder sogar leicht verschlechtern; wir wissen es nicht. Die Unsicherheit ist zu groß für eine belastbare Schlussfolgerung.
-2. **Präzision erzwingen:** Erhöhe die Anzahl der ausgewerteten ICE-Fahrten massiv. Der berechnete Effekt bleibt exakt bei 2.5 Minuten, aber das Konfidenzintervall schrumpft dramatisch zusammen.
-3. **Erkenntnis bewerten:** Das Intervall löst sich von der Nulllinie. Du bekommst einen Eindruck davon, wie viele Fahrten nötig sind, um den gesuchten Effekt mit einer bestimmten Präzision schätzen zu können.
+Die App zeigt den Messwert von 2,5 Minuten als senkrechten Strich und das 95-%-Konfidenzintervall als Balken. Zwei Marken dienen als Maßstab: die Linie bei null (keine Wirkung) und der getönte Bereich unter der Mindestwirkung von 1 Minute.
+
+Zur Vereinfachung bleibt der Messwert fest bei 2,5 Minuten. In echten Studien wandert auch er, wie du in Kapitel 1 gesehen hast.
+
+1. Lass die Startwerte stehen: 20 Fahrten, Standardabweichung 8 Minuten. Lies die Grenzen des Intervalls ab. Welche dieser Aussagen passen zu den Daten: „SmartRail schadet leicht“, „SmartRail spart 5 Minuten“?
+2. Erhöhe die Zahl der Fahrten Schritt für Schritt. Ab wie vielen Fahrten reicht das Intervall nicht mehr unter die Mindestwirkung von 1 Minute?
+3. Stelle 110 Fahrten ein und setze die Standardabweichung auf 15 Minuten. Was passiert mit dem Intervall? Wie viele Fahrten brauchst du jetzt, damit es wieder ganz über 1 Minute liegt?
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -33,74 +61,243 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 650
+#| viewerHeight: 480
 
 from shiny import App, render, ui
+import textwrap
 import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from matplotlib.layout_engine import ConstrainedLayoutEngine
+from matplotlib.patheffects import withStroke
+
+# ---------------------------------------------------------------
+# Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
+# ---------------------------------------------------------------
+# Farben des Hubs mit festen Rollen
+NAVY  = "#2A3F66"   # das Neue, die Hauptreihe (SmartRail)
+GRAU  = "#8A94A6"   # das Alte, die Vergleichsreihe
+CORAL = "#E27C5C"   # Hervorhebung: aktueller Wert, Schwelle
+TEAL  = "#4FA8A0"   # zweite Hervorhebung, Hilfslinien
+SAND  = "#E8C9A4"   # Flächen, Bereiche
+INK   = "#1B2436"   # Text, Achsen
+
+PLOT_H = "270px"    # feste Höhe jedes Plots, in jeder Fensterbreite
+
+plt.rcParams.update({
+    "font.size": 10.5,
+    "axes.labelsize": 10.5, "xtick.labelsize": 10, "ytick.labelsize": 10,
+    "legend.fontsize": 9.5, "legend.frameon": False,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": INK, "ytick.color": INK,
+})
+
+def de(x, n=1):
+    """Zahl mit Dezimalkomma: de(2.5) ergibt 2,5"""
+    return f"{x:.{n}f}".replace(".", ",")
+
+def de_ganz(x):
+    """Ganze Zahl mit Tausenderpunkt: de_ganz(5000) ergibt 5.000"""
+    return f"{x:,.0f}".replace(",", ".")
+
+def titel(fig, text, breite=26):
+    """Titel über die ganze Figur setzen und nach höchstens 26 Zeichen umbrechen.
+    So passt er auch auf ein Handy (Plot rund 290 px breit).
+    Ein eigener Zeilenumbruch im Text bleibt erhalten."""
+    zeilen = [textwrap.fill(z, breite) for z in text.split("\n")]
+    return fig.suptitle("\n".join(zeilen), fontsize=11, fontweight="bold")
+
+class _Layout(ConstrainedLayoutEngine):
+    # Shiny ersetzt layout="constrained" sonst stillschweigend durch "tight".
+    # Mit diesem Schalter bleibt Constrained Layout aktiv: Titel, Achsentexte
+    # und die Legende unter dem Plot bekommen ihren Platz, nichts wird abgeschnitten.
+    _adjust_compatible = True
+
+def figur(*args, **kw):
+    """Wie plt.subplots, aber mit Constrained Layout, das Shiny nicht überschreibt."""
+    fig, ax = plt.subplots(*args, **kw)
+    fig.set_layout_engine(_Layout())
+    return fig, ax
+
+def legende_unten(fig, ax, **kw):
+    """Legende unter den Plot setzen, außerhalb der Datenfläche.
+    Braucht eine Figur aus figur(), dann macht matplotlib selbst Platz dafür."""
+    griffe, namen = ax.get_legend_handles_labels()
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=1, **kw)
+
+APP_CSS = """
+@font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2"); }
+html, body { background: #fff; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; color: #1B2436; }
+.container-fluid { padding: 0; }
+.card { border: 0; border-radius: 0; box-shadow: none; margin: 0 !important; }
+.card-header { background: #2A3F66; color: #fff; font-weight: 700; border-radius: 0 !important; }
+.card-body { padding: .75rem 1rem; }
+h5 { font-size: 1rem; font-weight: 700; margin-bottom: .75rem; }
+.control-label { font-size: .92rem; }
+.irs--shiny .irs-bar { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-handle { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-single { background: #2A3F66; }
+.shiny-input-container { width: 100% !important; }
+.irs--shiny .irs-single, .irs--shiny .irs-min, .irs--shiny .irs-max { font-variant-numeric: tabular-nums; }
+.bslib-grid { margin-bottom: 0 !important; }
+.shiny-plot-output { margin-bottom: 0; }
+/* Infofeld: feste Zeilenzahl, jede Zeile einzeilig, Ziffern gleicher Breite.
+   So springt beim Verstellen nichts. */
+.ws-info { background: #F7F2EA; border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+.ws-zahl { font-variant-numeric: tabular-nums; }
+.ws-info p { margin: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ws-info .ws-klein { font-size: .82rem; color: #5b6577; margin-top: 8px; }
+.shiny-html-output.recalculating, .shiny-plot-output.recalculating { opacity: 1; }
+:focus-visible { outline: 3px solid #E27C5C; outline-offset: 2px; }
+"""
+# ---------------------------------------------------------------
+
+MESSWERT = 2.5        # gemessene Ersparnis in Minuten, in der App fest
+MINDEST = 1.0         # Mindestwirkung in Minuten, im Text begründet
+X_MIN, X_MAX = -11, 16   # deckt das breiteste Intervall (10 Fahrten, 15 Minuten) ab
+
+def grenzen(n, sd):
+    spanne = 1.96 * sd / np.sqrt(n)
+    # Auf zwei Stellen runden: So passen die angezeigten Zahlen
+    # und die Aussagen im Feld mit den Kennzahlen immer zusammen.
+    return round(MESSWERT - spanne, 2), round(MESSWERT + spanne, 2)
+
+def mz(x, n=2):
+    """Zahl mit Dezimalkomma und echtem Minuszeichen."""
+    t = de(x, n)
+    if float(t.replace(",", ".")) == 0:
+        t = t.lstrip("-")
+    return t.replace("-", "−")
 
 app_ui = ui.page_fluid(
+    ui.tags.style(APP_CSS),
     ui.card(
-        ui.card_header("SmartRail: Konfidenzintervall der Verspätungsreduktion"),
+        ui.card_header("SmartRail: Messwert mit Spanne"),
+        # Beide Beschriftungen bewusst zweizeilig: So stehen die Regler
+        # in jeder Fensterbreite auf gleicher Höhe.
         ui.layout_columns(
-            ui.div(
-                ui.h5("Parameter der Auswertung"),
-                ui.input_slider("n_trips", "Anzahl ausgewerteter ICE-Fahrten", 10, 500, 20, step=10),
-                ui.input_slider("sd_effect", "Natürliche Schwankung der Verspätung", 3, 15, 8, step=1),
-                ui.hr(),
-                ui.p("Die gemessene durchschnittliche Verspätungsreduktion liegt fest bei 2.5 Minuten. Wir quantifizieren lediglich die Unsicherheit beim Schätzen dieses Wertes."),
-            ),
-            ui.output_plot("ci_plot"),
-            col_widths=(4, 8)
-        )
-    )
+            ui.input_slider("n_trips", ui.HTML("Ausgewertete<br>Fahrten"),
+                            10, 500, 20, step=10),
+            ui.input_slider("sd_effect", ui.HTML("Standardabweichung<br>(Minuten)"),
+                            3, 15, 8, step=1),
+            ui.output_ui("kennzahlen"),
+            col_widths={"sm": (3, 3, 6)},
+        ),
+        ui.output_plot("ci_plot", height="270px"),
+    ),
 )
 
 def server(input, output, session):
+
     @render.plot
     def ci_plot():
-        n = input.n_trips()
-        sd = input.sd_effect()
+        unten, oben = grenzen(input.n_trips(), input.sd_effect())
 
-        effect = 2.5
+        fig, ax = figur()
+        ax.axvspan(X_MIN, MINDEST, color=SAND, alpha=0.45,
+                   label="Unter der Mindestwirkung (1 Minute)")
+        ax.axvline(0, color=GRAU, linestyle="dotted", linewidth=2,
+                   label="Keine Wirkung (0 Minuten)")
+        ax.plot([unten, oben], [1, 1], color=NAVY, linewidth=9, solid_capstyle="butt",
+                label="95-%-Konfidenzintervall")
+        # Schmaler Strich statt Punkt: Er verdeckt auch ein sehr kurzes Intervall nicht.
+        ax.plot([MESSWERT], [1], linestyle="none", marker="|", markersize=30,
+                markeredgewidth=3.5, color=CORAL, zorder=5)
+        # Eigener, kleiner Strich nur für die Legende
+        ax.plot([], [], linestyle="none", marker="|", markersize=12,
+                markeredgewidth=3.5, color=CORAL, label="Messwert: 2,5 Minuten")
+        # Zahlen außen neben den Enden: Sie können sich nie überlagern.
+        # Heller Rand um die Ziffern: lesbar, auch wo sie über einer Linie stehen.
+        rand = [withStroke(linewidth=3, foreground="white")]
+        ax.annotate(mz(unten), (unten, 1), xytext=(-6, 0), textcoords="offset points",
+                    ha="right", va="center", fontweight="bold", path_effects=rand)
+        ax.annotate(mz(oben), (oben, 1), xytext=(6, 0), textcoords="offset points",
+                    ha="left", va="center", fontweight="bold", path_effects=rand)
 
-        se = sd / np.sqrt(n)
-
-        margin_of_error = 1.96 * se
-        ci_lower = effect - margin_of_error
-        ci_upper = effect + margin_of_error
-
-        fig, ax = plt.subplots(figsize=(10, 6))
-
-        ax.axvline(0, color='#34495e', linestyle='dotted', linewidth=2, label='Kein Effekt (SmartRail wirkungslos)')
-
-        is_significant = ci_lower > 0
-        color = '#27ae60' if is_significant else '#7f8c8d'
-
-        ax.plot([ci_lower, ci_upper], [1, 1], color=color, linewidth=8, solid_capstyle='round')
-
-        ax.scatter([effect], [1], color='#2c3e50', s=200, zorder=5, label=f'Gemessener Effekt ({effect} Min)')
-
-        ax.text(ci_lower, 1.1, f'{ci_lower:.1f}', ha='center', color=color, fontweight='bold', fontsize=12)
-        ax.text(ci_upper, 1.1, f'{ci_upper:.1f}', ha='center', color=color, fontweight='bold', fontsize=12)
-
-        status = "SmartRail wirkt nachweislich" if is_significant else "Zu unsicher (Wirkung nicht gesichert)"
-        ax.set_title(f"Quantifizierte Unsicherheit: {status}", fontweight='bold', color=color)
-
-        ax.set_xlabel("Verspätungsreduktion in Minuten")
-        ax.set_yticks([])
-        ax.set_xlim(-8, 14)
+        ax.set_xlim(X_MIN, X_MAX)
         ax.set_ylim(0, 2)
-
-        ax.legend(loc="lower right")
-        ax.spines['top'].set_visible(False)
-        ax.spines['right'].set_visible(False)
-        ax.spines['left'].set_visible(False)
-
+        ax.set_xticks(range(-10, 16, 5))
+        ax.set_yticks([])
+        ax.spines["left"].set_visible(False)
+        ax.set_xlabel("Eingesparte Minuten je Fahrt")
+        titel(fig, "Was zu den Daten passt")
+        legende_unten(fig, ax)
         return fig
+
+    @render.ui
+    def kennzahlen():
+        unten, oben = grenzen(input.n_trips(), input.sd_effect())
+        return ui.div(
+            ui.tags.p(ui.tags.strong("95-%-KI: "),
+                      ui.tags.span(f"{mz(unten)} bis {mz(oben)}", class_="ws-zahl"),
+                      " Minuten"),
+            ui.tags.p("Reicht unter 0 Minuten: ",
+                      ui.tags.strong("ja" if unten < 0 else "nein")),
+            ui.tags.p("Reicht unter 1 Minute: ",
+                      ui.tags.strong("ja" if unten < MINDEST else "nein")),
+            ui.tags.p("Messwert fest bei 2,5 Minuten.", class_="ws-klein"),
+            class_="ws-info",
+        )
 
 app = App(app_ui, server)
 ```
+
+::: {.callout-note collapse="true" title="Auflösung"}
+**Schritt 1.** Das Intervall reicht von −1,01 bis 6,01 Minuten. Beide Aussagen passen zu den Daten. Nach 20 Fahrten ist fast alles offen.
+
+**Schritt 2.** Ab 110 Fahrten. Das Intervall reicht dann von 1,00 bis 4,00 Minuten. Das ist die Fahrtenzahl aus Kapitel 4: Dort verlangte der Vorstand 1,5 Minuten Genauigkeit, und 2,5 minus 1,5 ergibt 1.
+
+Das klappt so glatt nur, weil der Messwert in der App fest bei 2,5 Minuten liegt. In einer echten Studie mit 110 Fahrten kann er auch bei 1,8 Minuten landen. Dann reicht das Intervall wieder unter die Mindestwirkung.
+
+**Schritt 3.** Das Intervall wächst auf −0,30 bis 5,30 Minuten. Erst ab 390 Fahrten liegt es wieder ganz über 1 Minute. Die Planung aus Kapitel 4 hängt an der angenommenen Standardabweichung.
+
+**Was die App nicht tut.** Sie sagt nicht „wirkt“ oder „wirkt nicht“. Sie zeigt, welche Werte zu den Daten passen und wo sie zum Maßstab liegen. Die Entscheidung trifft ein Mensch, mit einem Maßstab, der vorher begründet wurde.
+:::
+
+## Prüfe dich
+
+::: {.ws-pruefe}
+**Frage 1.** Studie A misst 2,5 Minuten, das Intervall reicht von 2,0 bis 3,0. Studie B misst 4,0 Minuten, das Intervall reicht von −1,0 bis 9,0. Auf welche würdest du eine Entscheidung stützen?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Auf Studie A. Studie B hat den größeren Messwert, lässt aber fast alles offen: von „schadet“ bis „spart 9 Minuten“. Bei Studie A liegen alle Werte, die zu den Daten passen, über der Mindestwirkung von 1 Minute.
+:::
+
+**Frage 2.** Ein Intervall reicht von 0,2 bis 4,8 Minuten. Jemand sagt: „Null ist nicht drin, also lohnt sich SmartRail.“ Was entgegnest du?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Dass null nicht enthalten ist, heißt nur: „Gar keine Wirkung“ passt schlecht zu den Daten. Zu den Daten passen aber auch 0,2 oder 0,5 Minuten, und das liegt unter der Mindestwirkung von 1 Minute. Ob sich SmartRail lohnt, ist mit diesen Daten offen.
+:::
+
+**Frage 3.** Richtig oder falsch: „Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem einen Intervall.“
+
+::: {.callout-note collapse="true" title="Lösung"}
+Streng genommen falsch. Die 95 Prozent beschreiben das Verfahren: Von vielen so berechneten Intervallen enthalten etwa 95 von 100 den wahren Wert. Ob dieses eine dazugehört, weißt du nicht. Eine Wahrscheinlichkeit für den wahren Wert selbst liefert erst die bayesianische Statistik in Workshop 03.
+:::
+:::
+
+::: {.callout-tip title="Merksatz"}
+Eine Zahl ohne Spanne ist eine halbe Auskunft. Berichte, welche Werte zu deinen Daten passen, und miss sie an dem, was praktisch zählt.
+:::
+
+## Was du jetzt kannst
+
+Du hast SmartRail durch eine ganze Studie begleitet, von der Stichprobe bis zum Bericht. Du kannst jetzt:
+
+- erklären, warum kleine Studien stark schwanken und warum mehr Daten nur gegen den Zufall helfen (Kapitel 1),
+- bei jeder Studie fragen, wer oder was fehlt und warum (Kapitel 2),
+- p-Hacking erkennen und sagen, was davor schützt (Kapitel 3),
+- abschätzen, wie viele Messungen eine gewünschte Genauigkeit kostet (Kapitel 4),
+- ein Ergebnis mit seiner Spanne berichten und an einer Mindestwirkung messen (Kapitel 5).
+
+Alle Begriffe und Formeln findest du zum Nachschlagen unter [Begriffe und Formeln](begriffe.qmd).
+
+## Wie es weitergeht
+
+Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop 03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/).
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap4.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">4 · Schätzgenauigkeit und tolerierbarer Fehler</span></a>
