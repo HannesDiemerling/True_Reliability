@@ -12,7 +12,7 @@ browser. No installation is needed.
 |---|---|
 | 1 | Von der Stichprobe zur Population (from sample to population) |
 | 2 | Verzerrung durch Dropouts und Missings (bias from dropout and missing data) |
-| 3 | P Hacking und falsch positive Ergebnisse (p hacking and false positives) |
+| 3 | p-Hacking und falsch-positive Ergebnisse (p hacking and false positives) |
 | 4 | Schätzgenauigkeit und tolerierbarer Fehler (precision and tolerable error) |
 | 5 | Unsicherheit quantifizieren (quantifying uncertainty) |
 
@@ -22,7 +22,10 @@ browser. No installation is needed.
 - `chap1.qmd` to `chap5.qmd`: one chapter each; the app code sits in the
   `shinylive-python` block of the chapter
 - `_quarto.yml`: site configuration and sidebar
-- `styles.css`: navigation bar between chapters and workshops
+- `bp-workshop.scss`, `styles.css`, `assets/`: shared design of the three workshops
+  (identical in all three repositories except for the accent colour line in
+  `bp-workshop.scss`); `assets/` holds the logo, the Inter font and a small script
+- `begriffe.qmd`: glossary page
 - `.github/workflows/publish.yml`: build and deployment
 
 ## Build locally
@@ -44,7 +47,7 @@ Every push to `main` publishes the site to GitHub Pages.
 
 ## License
 
-Code: MIT (see `LICENSE`). This repository states no separate license for the workshop texts.
+Code: MIT (see `LICENSE`). Texts and figures: CC BY 4.0 (see `LICENSE-TEXTE.md`).
 
 ## Author
 
