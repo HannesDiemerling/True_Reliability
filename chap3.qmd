@@ -7,22 +7,63 @@ format: html
 [Dauer: 15 min]{.ws-pill}
 :::
 
-## Theorie: Die Manipulation der Wahrheit
-Wissenschaftliche Integrität erfordert, dass die Analysemethoden vor der Betrachtung der Daten feststehen. In der Praxis probieren Forscher jedoch oft unzählige Varianten der Datenauswertung aus, bis das Ergebnis endlich signifikant wird. Diese fragwürdige Praxis nennt man P Hacking.
+## Worum es geht
 
-Forscher nutzen verborgene Freiheitsgrade. Sie entfernen schrittweise unbequeme Ausreißer, testen Dutzende von Subgruppen oder fügen willkürlich Kontrollvariablen hinzu. Dieses Herumprobieren treibt den Alpha Fehler extrem in die Höhe. Die Wahrscheinlichkeit für ein falsch positives Ergebnis steigt durch solche Praktiken auf absurde 61 Prozent (Simmons et al., 2011, False Positive Psychology). Ein komplett nutzloses Konzept wird durch reine Datenmanipulation plötzlich als hochwirksam publiziert. Das untergräbt die wissenschaftliche Glaubwürdigkeit maßgeblich.
+Kapitel 1 und 2 haben zwei Wege gezeigt, wie eine Stichprobe täuscht: durch Zufall und durch eine einseitige Auswahl. Dieses Kapitel zeigt den dritten Weg. Das Team entscheidet selbst, welche Fahrten zählen, und zwar erst, nachdem es die Daten gesehen hat. Danach kannst du erklären, was p-Hacking ist, warum es ohne Betrugsabsicht passiert und was davor schützt.
 
-## Beispiel SmartRail: Der manipulierte Streckentest
-Die Deutsche Bahn testet SmartRail auf der Strecke Köln–Düsseldorf. Der wahre Effekt auf die Pünktlichkeit ist auf dieser kurzen Strecke exakt null. SmartRail bringt hier keinerlei Verbesserung.
+## Theorie: Viele Wege, ein Wunschergebnis
 
-Nach der ersten Auswertung von je 30 Fahrten mit dem alten und dem neuen System liegt der p Wert bei 0.35. Das Ergebnis ist nicht signifikant. Das Projektteam steht aber unter Druck, einen Erfolg zu melden. Es betrachtet die Rohdaten. Es beschließt nachträglich, besonders pünktliche Fahrten des alten Systems als Sonderfälle zu deklarieren und die verspätetsten SmartRail-Fahrten als Messfehler aus dem Datensatz zu löschen. Plötzlich fällt der p Wert auf 0.04. Das Team meldet einen signifikanten Durchbruch. Der Effekt wurde nicht entdeckt, er wurde durch selektives Löschen künstlich erzeugt.
+Dieses Kapitel braucht zwei Begriffe aus Workshop 01.
+
+::: {.callout-note title="Begriff: p-Wert und „signifikant“"}
+Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop 01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html).
+:::
+
+Bei jeder Auswertung fallen viele kleine Entscheidungen. Welche Fahrten gelten als Ausreißer? Zählen alle Tage oder nur Werktage? Alle Züge oder nur der Berufsverkehr? Jede Entscheidung lässt sich begründen, so oder so.
+
+Stell dir die Auswertung als Garten mit vielen Weggabelungen vor. An jeder Gabelung triffst du eine Entscheidung. Am Ende stehst du an einem von vielen möglichen Zielen, und jedes Ziel hat seinen eigenen p-Wert. **Wer so lange andere Pfade ausprobiert, bis der p-Wert unter 0.05 fällt, betreibt p-Hacking.**
+
+::: {.callout-note title="Begriff: p-Hacking"}
+p-Hacking heißt: so lange an der Auswertung drehen, bis das Ergebnis signifikant ist, und dann nur diesen einen Pfad berichten. Beispiel: Wer würfelt, bis eine Sechs fällt, und nur diesen Wurf erwähnt, hat nicht gelogen und trotzdem getäuscht.
+:::
+
+p-Hacking gehört zu den fragwürdigen Forschungspraktiken (QRPs).
+
+::: {.callout-note title="Begriff: Fragwürdige Forschungspraktiken (QRPs)"}
+Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug sind, aber Ergebnisse besser aussehen lassen, als die Daten hergeben. Die Abkürzung QRP kommt vom englischen „questionable research practices“. Beispiel: von fünf gemessenen Größen nur die eine berichten, bei der sich etwas zeigt.
+:::
+
+Warum ist das ein Problem? Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5 von 100 Studien ohne echten Effekt fälschlich einen Erfolg melden. Das gilt aber nur für eine einzige, vorher festgelegte Auswertung. **Mit jedem weiteren Pfad wächst die Chance auf einen Zufallstreffer.**
+
+::: {.callout-note title="Begriff: Falsch-positives Ergebnis und Alpha-Fehler"}
+Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Der Alpha-Fehler ist die Wahrscheinlichkeit dafür. Mit der Schwelle 0.05 soll sie bei 5 Prozent liegen. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt.
+:::
+
+Simmons et al. (2011) haben das in einer Simulation durchgerechnet: Wer vier solcher Entscheidungsfreiheiten kombiniert, erhält in rund 61 Prozent der Fälle ein signifikantes Ergebnis, obwohl es keinen Effekt gibt.
+
+Was schützt davor? Die Auswertung festlegen, bevor die Daten da sind.
+
+::: {.callout-note title="Begriff: Präregistrierung"}
+Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So kann später jeder sehen, was geplant war und was erst im Nachhinein dazukam.
+:::
+
+## Beispiel SmartRail: Der Streckentest Köln–Düsseldorf
+
+Für dieses Kapitel gilt ein eigenes Szenario. Die Bahn testet SmartRail nur auf der kurzen Strecke Köln–Düsseldorf. Dort bringt das System in Wahrheit nichts: Der wahre Effekt ist null. Anders als in den übrigen Kapiteln vergleicht das Team zwei Gruppen, 60 Fahrten mit dem alten System und 60 Fahrten mit SmartRail. Gemessen wird die Verspätung in Minuten.
+
+Die erste Auswertung ergibt p = 0.37. Kein Erfolg. Aber der Vorstand wartet auf gute Nachrichten, also schaut das Team genauer hin. „Regentage verfälschen das Bild, die nehmen wir raus.“ „Am Wochenende gilt ein anderer Fahrplan, wir nehmen nur Werktage.“ „Eigentlich zählt doch der Berufsverkehr.“
+
+Jede Entscheidung klingt vernünftig. Zusammen drücken sie den p-Wert auf 0.04. Das Team meldet einen signifikanten Erfolg. **Niemand hat eine Zahl gefälscht. Der „Effekt“ entstand allein dadurch, welche Fahrten am Ende zählten.**
+
+Nebenbei ist die Stichprobe geschrumpft: Von 120 Fahrten sind 21 übrig. Sie stehen nicht mehr für alle Fahrten auf der Strecke.
 
 ## Deine Aufgabe
-Die Applikation simuliert einen reinen Zufallsdatensatz ohne echten SmartRail-Effekt. Du triffst nacheinander vernünftig klingende Analyse-Entscheidungen.
 
-1. **Beobachten:** Mit der Standardauswertung (keine Optionen aktiv) liegen altes System und SmartRail praktisch gleichauf. Der p Wert ist groß, das Urteil lautet nicht signifikant.
-2. **Entscheidungen treffen:** Aktiviere einzelne, je für sich plausible Optionen – Ausreißer ausschließen, fürs Wetter kontrollieren, nur Werktage betrachten, eine Subgruppe wählen. Beobachte, wie jeder Pfad einen anderen p Wert liefert.
-3. **Den Garten sehen:** Die App zeigt dir, wie viele der durchprobierten Pfade bereits signifikant geworden sind und welcher der niedrigste p Wert über alle Kombinationen ist. Du erkennst: Ohne eine einzige bewusste Lüge erzwingt allein das Durchprobieren ein falsch positives Ergebnis.
+Die App enthält genau diesen Datensatz: 60 Fahrten je Gruppe, kein wahrer Unterschied. Du findest drei Schalter und eine Auswahl. „Ohne Ausreißer“ streicht in jeder Gruppe die Fahrt mit der größten Verspätung. Jede Kombination ist ein eigener Pfad durch den Garten. Zusammen sind es 24 Pfade.
+
+1. Lass alle Schalter aus. Notiere den p-Wert und die beiden Mittelwerte.
+2. Du willst einen „Erfolg“ melden. Suche eine Kombination mit einem p-Wert unter 0.05. Wie viele Fahrten sind dann noch in jeder Gruppe?
+3. Lies im Feld mit den Kennzahlen die Zeile „Alle 24 Pfade“. Sie ändert sich nicht, wenn du klickst, denn sie fasst alle Kombinationen zusammen. Überlege: Was stünde im Bericht des Teams, alle 24 Auswertungen oder eine?
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -30,182 +71,289 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 750
+#| viewerHeight: 545
 
 from shiny import App, render, ui, reactive
+import textwrap
 import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from matplotlib.layout_engine import ConstrainedLayoutEngine
 from scipy.stats import ttest_ind
 from itertools import product
 
+# ---------------------------------------------------------------
+# Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
+# ---------------------------------------------------------------
+# Farben des Hubs mit festen Rollen
+NAVY  = "#2A3F66"   # das Neue, die Hauptreihe (SmartRail)
+GRAU  = "#8A94A6"   # das Alte, die Vergleichsreihe
+CORAL = "#E27C5C"   # Hervorhebung: aktueller Wert, Schwelle
+TEAL  = "#4FA8A0"   # zweite Hervorhebung, Hilfslinien
+SAND  = "#E8C9A4"   # Flächen, Bereiche
+INK   = "#1B2436"   # Text, Achsen
+
+PLOT_H = "270px"    # feste Höhe jedes Plots, in jeder Fensterbreite
+
+plt.rcParams.update({
+    "font.size": 10.5,
+    "axes.labelsize": 10.5, "xtick.labelsize": 10, "ytick.labelsize": 10,
+    "legend.fontsize": 9.5, "legend.frameon": False,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": INK, "ytick.color": INK,
+})
+
+def de(x, n=1):
+    """Zahl mit Dezimalkomma: de(2.5) ergibt 2,5"""
+    return f"{x:.{n}f}".replace(".", ",")
+
+def de_ganz(x):
+    """Ganze Zahl mit Tausenderpunkt: de_ganz(5000) ergibt 5.000"""
+    return f"{x:,.0f}".replace(",", ".")
+
+def titel(fig, text, breite=26):
+    """Titel über die ganze Figur setzen und nach höchstens 26 Zeichen umbrechen.
+    So passt er auch auf ein Handy (Plot rund 290 px breit).
+    Ein eigener Zeilenumbruch im Text bleibt erhalten."""
+    zeilen = [textwrap.fill(z, breite) for z in text.split("\n")]
+    return fig.suptitle("\n".join(zeilen), fontsize=11, fontweight="bold")
+
+class _Layout(ConstrainedLayoutEngine):
+    # Shiny ersetzt layout="constrained" sonst stillschweigend durch "tight".
+    # Mit diesem Schalter bleibt Constrained Layout aktiv: Titel, Achsentexte
+    # und die Legende unter dem Plot bekommen ihren Platz, nichts wird abgeschnitten.
+    _adjust_compatible = True
+
+def figur(*args, **kw):
+    """Wie plt.subplots, aber mit Constrained Layout, das Shiny nicht überschreibt."""
+    fig, ax = plt.subplots(*args, **kw)
+    fig.set_layout_engine(_Layout())
+    return fig, ax
+
+def legende_unten(fig, ax, **kw):
+    """Legende unter den Plot setzen, außerhalb der Datenfläche.
+    Braucht eine Figur aus figur(), dann macht matplotlib selbst Platz dafür."""
+    griffe, namen = ax.get_legend_handles_labels()
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=1, **kw)
+
+APP_CSS = """
+@font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2"); }
+html, body { background: #fff; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; color: #1B2436; }
+.container-fluid { padding: 0; }
+.card { border: 0; border-radius: 0; box-shadow: none; margin: 0 !important; }
+.card-header { background: #2A3F66; color: #fff; font-weight: 700; border-radius: 0 !important; }
+.card-body { padding: .75rem 1rem; }
+h5 { font-size: 1rem; font-weight: 700; margin-bottom: .75rem; }
+.control-label { font-size: .92rem; }
+.irs--shiny .irs-bar { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-handle { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-single { background: #2A3F66; }
+.shiny-input-container { width: 100% !important; }
+.irs--shiny .irs-single, .irs--shiny .irs-min, .irs--shiny .irs-max { font-variant-numeric: tabular-nums; }
+.bslib-grid { margin-bottom: 0 !important; }
+.shiny-plot-output { margin-bottom: 0; }
+/* Infofeld: feste Zeilenzahl, jede Zeile einzeilig, Ziffern gleicher Breite.
+   So springt beim Verstellen nichts. */
+.ws-info { background: #F7F2EA; border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+.ws-zahl { font-variant-numeric: tabular-nums; }
+.ws-info p { margin: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ws-info .ws-klein { font-size: .82rem; color: #5b6577; margin-top: 8px; }
+.shiny-html-output.recalculating, .shiny-plot-output.recalculating { opacity: 1; }
+:focus-visible { outline: 3px solid #E27C5C; outline-offset: 2px; }
+"""
+# ---------------------------------------------------------------
+
+# Datensatz ohne echten Effekt, einmal gezogen: beide Gruppen aus derselben Verteilung.
+# Jede Fahrt trägt Merkmale, an denen die Auswahl ansetzt (reines Rauschen).
+N = 60
+RNG = np.random.default_rng(86)
+ALT = RNG.normal(12, 3.0, N)
+SR  = RNG.normal(12, 3.0, N)
+TROCKEN_ALT = RNG.random(N) > 0.4
+TROCKEN_SR  = RNG.random(N) > 0.4
+WERKTAG_ALT = RNG.random(N) > 0.3
+WERKTAG_SR  = RNG.random(N) > 0.3
+BERUF_ALT   = RNG.random(N) > 0.5
+BERUF_SR    = RNG.random(N) > 0.5
+ABEND_ALT   = RNG.random(N) > 0.5
+ABEND_SR    = RNG.random(N) > 0.5
+
+# Feste Lage jedes Punkts in der Breite, damit beim Klicken nichts springt.
+LAGE = np.random.default_rng(99)
+X_ALT = LAGE.normal(1, 0.06, N)
+X_SR  = LAGE.normal(2, 0.06, N)
+
+def auswahl(ohne_ausreisser, ohne_regen, nur_werktage, gruppe):
+    """Welche Fahrten bleiben auf diesem Pfad? Gibt zwei Masken zurück."""
+    m_alt = np.ones(N, dtype=bool)
+    m_sr  = np.ones(N, dtype=bool)
+    if ohne_regen:
+        m_alt &= TROCKEN_ALT
+        m_sr  &= TROCKEN_SR
+    if nur_werktage:
+        m_alt &= WERKTAG_ALT
+        m_sr  &= WERKTAG_SR
+    if gruppe == "morning":
+        m_alt &= BERUF_ALT
+        m_sr  &= BERUF_SR
+    elif gruppe == "long":
+        m_alt &= ABEND_ALT
+        m_sr  &= ABEND_SR
+    if ohne_ausreisser:
+        # größte Verspätung je Gruppe streichen
+        for werte, maske in ((ALT, m_alt), (SR, m_sr)):
+            if maske.sum() > 2:
+                maske[np.where(maske)[0][np.argmax(werte[maske])]] = False
+    return m_alt, m_sr
+
+def p_wert(m_alt, m_sr):
+    return float(ttest_ind(ALT[m_alt], SR[m_sr])[1])
+
+# Alle 24 Pfade einmal durchrechnen. Das Ergebnis hängt nicht von den Schaltern ab.
+ALLE_P = np.array([
+    p_wert(*auswahl(a, r, w, g))
+    for a, r, w, g in product([False, True], [False, True], [False, True],
+                              ["all", "morning", "long"])
+])
+N_UNTER = int(np.sum(ALLE_P < 0.05))
+
 app_ui = ui.page_fluid(
+    ui.tags.style(APP_CSS),
     ui.card(
         ui.card_header("SmartRail: Der Garten der sich verzweigenden Pfade"),
         ui.layout_columns(
-            ui.div(
-                ui.h5("Plausible Analyse-Entscheidungen"),
-                ui.input_checkbox("drop_outlier", "Auffällige Ausreißer ausschließen ('Defekte')", False),
-                ui.input_checkbox("control_weather", "Für Wetter kontrollieren (nur 'trockene' Tage)", False),
-                ui.input_checkbox("weekdays_only", "Nur Werktage betrachten", False),
-                ui.input_radio_buttons(
-                    "subgroup", "Subgruppe wählen",
-                    {"all": "Alle Fahrten", "morning": "Nur Berufsverkehr", "long": "Nur Langstrecken-Halte"},
-                    selected="all"
+            ui.layout_columns(
+                ui.div(
+                    ui.h5("Entscheidungen"),
+                    ui.input_checkbox("drop_outlier", "Ohne Ausreißer", False),
+                    ui.input_checkbox("control_weather", "Ohne Regentage", False),
+                    ui.input_checkbox("weekdays_only", "Nur Werktage", False),
                 ),
-                ui.hr(),
-                ui.p("Jede Option ist für sich begründbar. Doch jede Kombination ist ein eigener Analysepfad.", style="font-size: 0.9em; color: #555;"),
-                ui.output_ui("garden_status"),
+                ui.input_radio_buttons(
+                    "subgroup", "Welche Fahrten?",
+                    {"all": "Alle Fahrten", "morning": "Nur Berufsverkehr",
+                     "long": "Nur Abendfahrten"},
+                    selected="all",
+                ),
+                col_widths={"sm": (6, 6)},
             ),
-            ui.output_plot("hack_plot"),
-            col_widths=(4, 8)
-        )
-    )
+            ui.output_ui("kennzahlen"),
+            col_widths={"sm": (6, 6)},
+        ),
+        ui.output_plot("hack_plot", height="300px"),
+    ),
 )
 
 def server(input, output, session):
 
-    # Erzeugt einen reproduzierbaren Datensatz ohne echten Effekt.
-    # Jede Fahrt trägt Zusatzmerkmale, an denen die "plausiblen" Filter ansetzen.
     @reactive.calc
-    def base_data():
-        rng = np.random.default_rng(42)
-        n = 60
-        delay_old = rng.normal(12, 3.0, n)
-        delay_sr  = rng.normal(12, 3.0, n)   # kein Effekt: gleiche Verteilung
-
-        # Begleitmerkmale (reines Rauschen, unkorreliert mit echtem Effekt)
-        dry_old  = rng.random(n) > 0.4
-        dry_sr   = rng.random(n) > 0.4
-        wday_old = rng.random(n) > 0.3
-        wday_sr  = rng.random(n) > 0.3
-        morn_old = rng.random(n) > 0.5
-        morn_sr  = rng.random(n) > 0.5
-        long_old = rng.random(n) > 0.5
-        long_sr  = rng.random(n) > 0.5
-
-        return dict(
-            delay_old=delay_old, delay_sr=delay_sr,
-            dry_old=dry_old, dry_sr=dry_sr,
-            wday_old=wday_old, wday_sr=wday_sr,
-            morn_old=morn_old, morn_sr=morn_sr,
-            long_old=long_old, long_sr=long_sr,
-        )
-
-    # Wendet eine Kombination von Entscheidungen an und gibt die gefilterten Gruppen zurück.
-    def apply_path(d, drop_outlier, control_weather, weekdays_only, subgroup):
-        old = d["delay_old"].copy()
-        sr  = d["delay_sr"].copy()
-        mask_old = np.ones(len(old), dtype=bool)
-        mask_sr  = np.ones(len(sr), dtype=bool)
-
-        if control_weather:
-            mask_old &= d["dry_old"]
-            mask_sr  &= d["dry_sr"]
-        if weekdays_only:
-            mask_old &= d["wday_old"]
-            mask_sr  &= d["wday_sr"]
-        if subgroup == "morning":
-            mask_old &= d["morn_old"]
-            mask_sr  &= d["morn_sr"]
-        elif subgroup == "long":
-            mask_old &= d["long_old"]
-            mask_sr  &= d["long_sr"]
-
-        old = old[mask_old]
-        sr  = sr[mask_sr]
-
-        if drop_outlier:
-            # "Defekte" entfernen: oberste Verspätung je Gruppe streichen
-            if len(old) > 2:
-                old = np.sort(old)[:-1]
-            if len(sr) > 2:
-                sr = np.sort(sr)[:-1]
-
-        return old, sr
-
-    @reactive.calc
-    def current_path():
-        d = base_data()
-        return apply_path(
-            d,
-            input.drop_outlier(),
-            input.control_weather(),
-            input.weekdays_only(),
-            input.subgroup(),
-        )
-
-    # Durchläuft ALLE möglichen Pfade, um den Garten zu illustrieren.
-    @reactive.calc
-    def all_paths():
-        d = base_data()
-        results = []
-        for do, cw, wo, sg in product([False, True], [False, True], [False, True], ["all", "morning", "long"]):
-            old, sr = apply_path(d, do, cw, wo, sg)
-            if len(old) >= 3 and len(sr) >= 3:
-                _, p = ttest_ind(old, sr)
-                results.append(p)
-        return np.array(results)
-
-    @render.ui
-    def garden_status():
-        ps = all_paths()
-        n_sig = int(np.sum(ps < 0.05))
-        p_min = float(np.min(ps))
-        return ui.div(
-            ui.hr(),
-            ui.h5("Der Garten insgesamt"),
-            ui.p(f"Mögliche Analysepfade: {len(ps)}"),
-            ui.p(f"Davon bereits signifikant (p < 0.05): {n_sig}",
-                 style="color: #c0392b; font-weight: bold;" if n_sig > 0 else ""),
-            ui.p(f"Niedrigster p Wert über alle Pfade: {p_min:.3f}",
-                 style="color: #c0392b; font-weight: bold;" if p_min < 0.05 else ""),
-            ui.p("Obwohl der wahre Effekt null ist.", style="font-size: 0.85em; color: #555;"),
-        )
+    def pfad():
+        return auswahl(input.drop_outlier(), input.control_weather(),
+                       input.weekdays_only(), input.subgroup())
 
     @render.plot
     def hack_plot():
-        old_hacked, sr_hacked = current_path()
+        m_alt, m_sr = pfad()
 
-        t_stat, p_val = ttest_ind(old_hacked, sr_hacked)
+        fig, ax = figur()
+        ax.scatter(np.r_[X_ALT[~m_alt], X_SR[~m_sr]], np.r_[ALT[~m_alt], SR[~m_sr]],
+                   s=36, facecolor="none", edgecolor=SAND, linewidth=1.3,
+                   label="Fahrt ausgeschlossen")
+        ax.scatter(X_ALT[m_alt], ALT[m_alt], s=36, color=GRAU,
+                   label="Altes System, ausgewertet")
+        ax.scatter(X_SR[m_sr], SR[m_sr], s=36, color=NAVY,
+                   label="SmartRail, ausgewertet")
+        mittel_alt = ALT[m_alt].mean()
+        mittel_sr = SR[m_sr].mean()
+        ax.plot([0.7, 1.3], [mittel_alt, mittel_alt], color=CORAL, linewidth=3,
+                label="Mittelwert der ausgewerteten")
+        ax.plot([1.7, 2.3], [mittel_sr, mittel_sr], color=CORAL, linewidth=3)
 
-        fig, ax = plt.subplots(figsize=(10, 6))
-
-        jit = np.random.default_rng(99)
-        x_old = jit.normal(1, 0.05, len(old_hacked))
-        x_sr  = jit.normal(2, 0.05, len(sr_hacked))
-
-        ax.scatter(x_old, old_hacked, color='#95a5a6', s=80, alpha=0.7, label='Altes System')
-        ax.scatter(x_sr,  sr_hacked,  color='#3498db', s=80, alpha=0.7, label='SmartRail')
-
-        mean_old = np.mean(old_hacked)
-        mean_sr  = np.mean(sr_hacked)
-        ax.plot([0.8, 1.2], [mean_old, mean_old], color='#2c3e50', linewidth=3)
-        ax.plot([1.8, 2.2], [mean_sr,  mean_sr],  color='#2980b9', linewidth=3)
-
-        is_sig = p_val < 0.05
-        title_color = '#27ae60' if is_sig else '#c0392b'
-        status = "SIGNIFIKANT (SmartRail wirkt)" if is_sig else "NICHT SIGNIFIKANT"
-
-        ax.set_title(
-            f"Dieser Pfad: p = {p_val:.3f}  |  Urteil: {status}\n"
-            f"(n_alt = {len(old_hacked)}, n_SmartRail = {len(sr_hacked)})",
-            color=title_color, fontweight='bold', fontsize=13
-        )
-
-        ax.set_xlim(0.5, 2.5)
+        ax.set_xlim(0.4, 2.6)
         ax.set_ylim(2, 22)
         ax.set_xticks([1, 2])
-        ax.set_xticklabels(['Altes System', 'SmartRail'], fontsize=12)
-        ax.set_ylabel("Verspätung in Minuten")
-
-        ax.spines['top'].set_visible(False)
-        ax.spines['right'].set_visible(False)
-        ax.legend(loc="upper right")
-
+        ax.set_xticklabels(["Altes System", "SmartRail"])
+        ax.set_yticks([5, 10, 15, 20])
+        ax.set_ylabel("Verspätung (Minuten)")
+        titel(fig, "Verspätung je Fahrt")
+        legende_unten(fig, ax)
         return fig
+
+    @render.ui
+    def kennzahlen():
+        m_alt, m_sr = pfad()
+        p = p_wert(m_alt, m_sr)
+        mittel_alt = ALT[m_alt].mean()
+        mittel_sr = SR[m_sr].mean()
+        if p >= 0.05:
+            etikett = "„nicht signifikant“"
+        elif mittel_sr < mittel_alt:
+            etikett = "„signifikant“"
+        else:
+            # Richtung beachten: Auch ein Nachteil kann „signifikant“ sein.
+            etikett = "„signifikant“, aber schlechter"
+        return ui.div(
+            ui.tags.p(ui.tags.strong("Dieser Pfad: p = ",
+                      ui.tags.span(f"{p:.3f}", class_="ws-zahl"))),
+            ui.tags.p("Etikett: ", etikett),
+            ui.tags.p("Fahrten: ",
+                      ui.tags.span(f"{int(m_alt.sum()):2d}", class_="ws-zahl"), " alt, ",
+                      ui.tags.span(f"{int(m_sr.sum()):2d}", class_="ws-zahl"), " SmartRail"),
+            ui.tags.p("Mittel: ",
+                      ui.tags.span(de(mittel_alt), class_="ws-zahl"), " und ",
+                      ui.tags.span(de(mittel_sr), class_="ws-zahl"), " Minuten"),
+            ui.tags.p(f"Alle {len(ALLE_P)} Pfade: {N_UNTER} mit p unter 0.05",
+                      class_="ws-klein"),
+            class_="ws-info",
+        )
 
 app = App(app_ui, server)
 ```
+
+::: {.callout-note collapse="true" title="Auflösung"}
+**Schritt 1.** Ohne Schalter ist p = 0.369. Die Mittelwerte sind 12,3 und 11,8 Minuten. SmartRail liegt rein zufällig eine halbe Minute vorn.
+
+**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Nur Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12 Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11 Fahrten. Ein einzelner Klick genügt nicht. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
+
+**Schritt 3.** 2 der 24 Pfade liegen unter 0.05. Im Bericht stünde nur einer davon. Von den übrigen 22 Auswertungen würde niemand erfahren.
+
+**Ist dieser Datensatz ein Sonderfall?** Nein. Wir haben dieselbe Rechnung für 4.000 Zufallsdatensätze ohne Effekt wiederholt. In rund jedem dritten (32 Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5 Prozent.
+
+**Zum Etikett in der App.** Die App zeigt das Wort „signifikant“ nur, um vorzuführen, wie leicht es sich herbeiklicken lässt. Ein Urteil über SmartRail ist es nicht: Der wahre Effekt ist null.
+:::
+
+## Prüfe dich
+
+::: {.ws-pruefe}
+**Frage 1.** Richtig oder falsch: p-Hacking setzt voraus, dass jemand bewusst betrügt.
+
+::: {.callout-note collapse="true" title="Lösung"}
+Falsch. Es genügt, mehrere vernünftig wirkende Auswertungen zu probieren und die schönste zu berichten. Jede einzelne Entscheidung lässt sich begründen. Täuschend ist erst, dass die Wahl vom Ergebnis abhing.
+:::
+
+**Frage 2.** Ein Team berichtet: „An trockenen Werktagen senkt SmartRail die Verspätung im Berufsverkehr signifikant.“ Welche Fragen stellst du?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Stand diese Auswahl schon fest, bevor die Daten da waren? Was kam bei allen Fahrten heraus? Wie viele andere Auswertungen wurden probiert? Und wie viele Fahrten blieben am Ende übrig?
+:::
+
+**Frage 3.** Was hat p-Hacking mit Repräsentativität zu tun?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Jeder Filter verändert, wofür die Stichprobe steht. Nach drei Filtern beschreiben 21 Fahrten nur noch trockene Werktage im Berufsverkehr. Wie in Kapitel 2 fehlt ein Teil der Daten. Der Unterschied: Hier hat das gewünschte Ergebnis mitentschieden, welcher Teil fehlt.
+:::
+:::
+
+::: {.callout-tip title="Merksatz"}
+Wer viele Auswertungen durchprobiert, findet irgendwann einen Zufallstreffer. Glaubwürdig ist, was vor dem Blick in die Daten festgelegt war.
+:::
+
+## Wie es weitergeht
+
+Der beste Schutz ist Planung: vorher festlegen, wie ausgewertet wird und wie viele Fahrten nötig sind. Damit kehren wir zur Frage aus Kapitel 1 zurück: Wie viele Daten sind genug? Kapitel 4 rechnet es aus.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap2.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">2 · Verzerrung durch Dropouts und Missings</span></a>
