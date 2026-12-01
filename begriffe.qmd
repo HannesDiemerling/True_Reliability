@@ -2,7 +2,7 @@
 title: "Begriffe und Formeln"
 ---
 
-Hier findest du die Fachbegriffe und Formeln dieses Workshops zum Nachschlagen. Die Erklärungen sind dieselben wie in den Kapiteln. In Klammern steht, wo der Begriff zuerst vorkommt.
+Hier findest du die Fachbegriffe und Formeln dieses Workshops zum Nachschlagen. Die Erklärungen entsprechen denen in den Kapiteln. In Klammern steht, wo der Begriff zuerst vorkommt.
 
 ## Begriffe von A bis Z
 
@@ -15,7 +15,7 @@ Ein Dropout ist ein Fall, der im Lauf der Studie ganz ausscheidet. Missings sind
 :::
 
 ::: {.callout-note title="Begriff: Falsch-positives Ergebnis und Alpha-Fehler"}
-Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Der Alpha-Fehler ist die Wahrscheinlichkeit dafür. Mit der Schwelle 0.05 soll sie bei 5 Prozent liegen. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt. (Kapitel 3)
+Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Dieser Irrtum heißt auch Alpha-Fehler. Die Schwelle 0.05 soll dafür sorgen, dass er nur in etwa 5 von 100 Studien ohne echten Effekt vorkommt. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt. (Kapitel 3)
 :::
 
 ::: {.callout-note title="Begriff: Fragwürdige Forschungspraktiken (QRPs)"}
@@ -23,7 +23,7 @@ Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug s
 :::
 
 ::: {.callout-note title="Begriff: Glaubwürdigkeitsintervall"}
-Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Es sieht ähnlich aus, beantwortet aber eine andere Frage. Erklärt wird es in Workshop 03. (Kapitel 5)
+Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Bei ihm darfst du sagen: Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem Bereich. Wie es entsteht, zeigt Workshop 03. (Kapitel 5)
 :::
 
 ::: {.callout-note title="Begriff: Histogramm"}
@@ -31,7 +31,7 @@ Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden
 :::
 
 ::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
-Das 95-%-Konfidenzintervall reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten. (Kapitel 5)
+Das 95-%-Konfidenzintervall (kurz: 95-%-KI) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten. (Kapitel 5)
 :::
 
 ::: {.callout-note title="Begriff: Mindestwirkung"}
@@ -51,7 +51,7 @@ Die Population sind alle, über die du etwas wissen willst. Die Stichprobe ist d
 :::
 
 ::: {.callout-note title="Begriff: Präregistrierung"}
-Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So kann später jeder sehen, was geplant war und was erst im Nachhinein dazukam. (Kapitel 3)
+Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So können später alle sehen, was geplant war und was erst im Nachhinein dazukam. (Kapitel 3)
 :::
 
 ::: {.callout-note title="Begriff: Punktschätzer"}

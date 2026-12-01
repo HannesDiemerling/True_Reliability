@@ -49,7 +49,7 @@ Die Streckenkomplexität sagt, wie schwierig eine Fahrt war. Sie reicht von 1 (r
 
 Mit dem Regler legst du fest, bis zu welcher Komplexität die Messdaten vollständig sind. Alle schwierigeren Fahrten fallen aus der Auswertung. Damit du das Muster mit bloßem Auge siehst, streuen die Fahrten in dieser Testreihe weniger als in Kapitel 1.
 
-1. Der Regler „Daten vollständig bis Komplexität“ steht auf 10. Alle 100 Fahrten zählen. Notiere den Durchschnitt.
+1. Der Regler „Vollständig bis Komplexität“ steht auf 10. Alle 100 Fahrten zählen. Notiere den Durchschnitt.
 2. Stelle 7 ein, dann 4. Notiere jeweils: Wie viele Fahrten bleiben übrig? Was zeigt der Durchschnitt der ausgewerteten Fahrten?
 3. Um wie viele Minuten überschätzt das Team die Wirkung, wenn alle Fahrten über Komplexität 4 fehlen? Wurde dafür ein Messwert verändert?
 
@@ -177,7 +177,7 @@ app_ui = ui.page_fluid(
         ui.layout_columns(
             ui.div(
                 ui.h5("Fehlende Messdaten"),
-                ui.input_slider("dropout_threshold", "Daten vollständig bis Komplexität",
+                ui.input_slider("dropout_threshold", "Vollständig bis Komplexität",
                                 2, 10, 10, step=1),
             ),
             ui.output_ui("kennzahlen"),
