@@ -22,7 +22,7 @@ Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefe
 Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schätzfehler aus Kapitel 4, einmal nach unten und einmal nach oben abgetragen. So entsteht das Konfidenzintervall.
 
 ::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
-Das 95-%-Konfidenzintervall reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
+Das 95-%-Konfidenzintervall (kurz: 95-%-KI) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
 :::
 
 In diesem Kapitel nutzen wir das Konfidenzintervall. Sein bayesianisches Gegenstück, das Glaubwürdigkeitsintervall, lernst du in Workshop 03 kennen. Die beiden sehen ähnlich aus, beantworten aber nicht dieselbe Frage.
@@ -43,7 +43,7 @@ Die ersten 40 Fahrten der Pilotphase sind ausgewertet. Die Projektleiterin steht
 
 Erst die dritte Aussage zeigt dem Vorstand, woran er ist. **Nach 40 Fahrten ist von „bringt nichts“ bis „bringt doppelt so viel wie gedacht“ alles möglich.**
 
-Für die Entscheidung hat die Bahn vorab eine Mindestwirkung festgelegt. In unserem Beispiel gilt: Erst ab 1 Minute weniger Verspätung je Fahrt erreichen spürbar mehr Reisende ihren Anschluss. Darunter lohnt sich die Einführung nicht. Die Frage an das Intervall lautet deshalb: Liegt es ganz über 1 Minute, oder reicht es darunter?
+Für die Entscheidung hat die Bahn vorab eine Mindestwirkung festgelegt. Du kennst sie schon aus Kapitel 4. In unserem Beispiel gilt: Erst ab 1 Minute weniger Verspätung je Fahrt erreichen spürbar mehr Reisende ihren Anschluss. Darunter lohnt sich die Einführung nicht. Die Frage an das Intervall lautet deshalb: Liegt es ganz über 1 Minute, oder reicht es darunter?
 
 ## Deine Aufgabe
 
@@ -51,7 +51,7 @@ Die App zeigt den Messwert von 2,5 Minuten als senkrechten Strich und das 95-%-K
 
 Zur Vereinfachung bleibt der Messwert fest bei 2,5 Minuten. In echten Studien wandert auch er, wie du in Kapitel 1 gesehen hast.
 
-1. Lass die Startwerte stehen: 20 Fahrten, Standardabweichung 8 Minuten. Lies die Grenzen des Intervalls ab. Welche dieser Aussagen passen zu den Daten: „SmartRail schadet leicht“, „SmartRail spart 5 Minuten“?
+1. Die Startwerte sind der Stand aus dem Beispiel: 40 Fahrten, Standardabweichung 8 Minuten. Lies die Grenzen des Intervalls ab. Stelle dann 20 Fahrten ein. Welche dieser Aussagen passen jetzt zu den Daten: „SmartRail schadet leicht“, „SmartRail spart 5 Minuten“?
 2. Erhöhe die Zahl der Fahrten Schritt für Schritt. Ab wie vielen Fahrten reicht das Intervall nicht mehr unter die Mindestwirkung von 1 Minute?
 3. Stelle 110 Fahrten ein und setze die Standardabweichung auf 15 Minuten. Was passiert mit dem Intervall? Wie viele Fahrten brauchst du jetzt, damit es wieder ganz über 1 Minute liegt?
 
@@ -69,7 +69,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 from matplotlib.layout_engine import ConstrainedLayoutEngine
-from matplotlib.patheffects import withStroke
 
 # ---------------------------------------------------------------
 # Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
@@ -180,7 +179,7 @@ app_ui = ui.page_fluid(
         # in jeder Fensterbreite auf gleicher Höhe.
         ui.layout_columns(
             ui.input_slider("n_trips", ui.HTML("Ausgewertete<br>Fahrten"),
-                            10, 500, 20, step=10),
+                            10, 500, 40, step=10),
             ui.input_slider("sd_effect", ui.HTML("Standardabweichung<br>(Minuten)"),
                             3, 15, 8, step=1),
             ui.output_ui("kennzahlen"),
@@ -210,12 +209,12 @@ def server(input, output, session):
         ax.plot([], [], linestyle="none", marker="|", markersize=12,
                 markeredgewidth=3.5, color=CORAL, label="Messwert: 2,5 Minuten")
         # Zahlen außen neben den Enden: Sie können sich nie überlagern.
-        # Heller Rand um die Ziffern: lesbar, auch wo sie über einer Linie stehen.
-        rand = [withStroke(linewidth=3, foreground="white")]
+        # Weißes Feld hinter den Ziffern: lesbar, auch wo sie über einer Linie stehen.
+        feld = dict(facecolor="white", edgecolor="none", pad=1.5)
         ax.annotate(mz(unten), (unten, 1), xytext=(-6, 0), textcoords="offset points",
-                    ha="right", va="center", fontweight="bold", path_effects=rand)
+                    ha="right", va="center", fontweight="bold", bbox=feld)
         ax.annotate(mz(oben), (oben, 1), xytext=(6, 0), textcoords="offset points",
-                    ha="left", va="center", fontweight="bold", path_effects=rand)
+                    ha="left", va="center", fontweight="bold", bbox=feld)
 
         ax.set_xlim(X_MIN, X_MAX)
         ax.set_ylim(0, 2)
@@ -234,10 +233,10 @@ def server(input, output, session):
             ui.tags.p(ui.tags.strong("95-%-KI: "),
                       ui.tags.span(f"{mz(unten)} bis {mz(oben)}", class_="ws-zahl"),
                       " Minuten"),
-            ui.tags.p("Reicht unter 0 Minuten: ",
-                      ui.tags.strong("ja" if unten < 0 else "nein")),
             ui.tags.p("Reicht unter 1 Minute: ",
                       ui.tags.strong("ja" if unten < MINDEST else "nein")),
+            ui.tags.p("Reicht unter 0 Minuten: ",
+                      ui.tags.strong("ja" if unten < 0 else "nein")),
             ui.tags.p("Messwert fest bei 2,5 Minuten.", class_="ws-klein"),
             class_="ws-info",
         )
@@ -246,7 +245,7 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Das Intervall reicht von −1,01 bis 6,01 Minuten. Beide Aussagen passen zu den Daten. Nach 20 Fahrten ist fast alles offen.
+**Schritt 1.** Bei 40 Fahrten reicht das Intervall von 0,02 bis 4,98 Minuten, bei 20 Fahrten von −1,01 bis 6,01 Minuten. Bei 20 Fahrten passen beide Aussagen zu den Daten. Fast alles ist offen.
 
 **Schritt 2.** Ab 110 Fahrten. Das Intervall reicht dann von 1,00 bis 4,00 Minuten. Das ist die Fahrtenzahl aus Kapitel 4: Dort verlangte der Vorstand 1,5 Minuten Genauigkeit, und 2,5 minus 1,5 ergibt 1.
 
