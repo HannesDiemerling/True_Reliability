@@ -35,13 +35,19 @@ Das ist keine Obergrenze. In etwa 5 von 100 Studien liegt die Schätzung weiter 
 
 Weil $n$ unter der Wurzel steht, schrumpft der Fehler immer langsamer. **Wer den Fehler halbieren will, braucht viermal so viele Daten.**
 
+Stellst du die Formel nach $n$ um, erhältst du die nötige Zahl der Messungen für einen tolerierbaren Fehler $E$:
+
+$$n = \left(\frac{\text{1,96} \cdot s}{E}\right)^2$$
+
+Das Ergebnis wird aufgerundet. Beispiel: $s$ = 8 Minuten und $E$ = 1,5 Minuten ergeben 109,3, also 110 Fahrten.
+
 Die Rechnung hat eine Schwachstelle: Sie braucht die Standardabweichung. Vor der Erhebung kennst du sie nur ungefähr, etwa aus früheren Messungen. Streuen die Daten in Wahrheit stärker als angenommen, brauchst du mehr davon.
 
 ## Beispiel SmartRail: Wie viele Fahrten braucht die Pilotphase?
 
 Die Bahn plant die Pilotphase für SmartRail. Im Planungstreffen fragt die Projektleiterin: „Wie genau müssen wir es am Ende wissen?“ Der Vorstand antwortet: auf 1,5 Minuten genau.
 
-Die Zahl hat einen Grund. Erwartet wird eine Ersparnis von rund 2,5 Minuten je Fahrt. Unter 1 Minute würde sich die Einführung nicht lohnen. Die Schätzung soll diese beiden Fälle auseinanderhalten können, und zwischen ihnen liegen 1,5 Minuten.
+Die Zahl hat einen Grund. Erwartet wird eine Ersparnis von rund 2,5 Minuten je Fahrt. Unter 1 Minute würde sich die Einführung nach Einschätzung der Bahn nicht lohnen: Erst ab 1 Minute erreichen spürbar mehr Reisende ihren Anschluss. Kapitel 5 kommt darauf zurück. Die Schätzung soll diese beiden Fälle auseinanderhalten können, und zwischen ihnen liegen 1,5 Minuten.
 
 Das Team rechnet mit der Standardabweichung von 8 Minuten aus Kapitel 1. Misst es zu wenige Fahrten, bleibt die Schätzung zu ungenau. Misst es zu viele, kostet die Pilotphase unnötig Zeit und Geld.
 
@@ -166,7 +172,7 @@ KOMMA_JS = """
 $(document).on("shiny:sessioninitialized", function () {
   var regler = $("#max_error").data("ionRangeSlider");
   if (regler) {
-    regler.update({ prettify: function (z) { return String(z).replace(".", ","); } });
+    regler.update({ prettify: function (z) { return Number(z).toFixed(1).replace(".", ","); } });
   }
 });
 """
@@ -243,7 +249,7 @@ app = App(app_ui, server)
 ::: {.callout-note collapse="true" title="Auflösung"}
 **Schritt 1.** Für 1,5 Minuten braucht die Pilotphase 110 Fahrten.
 
-**Schritt 2.** Für 0,8 Minuten sind es 385 Fahrten, für 0,7 Minuten 502. Genau die doppelte Genauigkeit (0,75 Minuten) kostet nach der Formel 438 Fahrten. Das sind viermal so viele wie 110.
+**Schritt 2.** Für 0,8 Minuten sind es 385 Fahrten, für 0,7 Minuten 502. Genau die doppelte Genauigkeit (0,75 Minuten) kostet nach der umgestellten Formel 438 Fahrten. Das sind rund viermal so viele wie 110.
 
 **Schritt 3.** Für 3,0 Minuten genügen 28 Fahrten, also rund ein Viertel. Die Kurve fällt erst steil und wird dann flach: Von 10 auf 40 Fahrten halbiert sich der Fehler von 5,0 auf 2,5 Minuten. Von 400 auf 1.000 Fahrten sinkt er nur noch von 0,8 auf 0,5 Minuten.
 
@@ -253,16 +259,16 @@ app = App(app_ui, server)
 ## Prüfe dich
 
 ::: {.ws-pruefe}
-**Frage 1.** Mit 100 Fahrten liegt der Schätzfehler bei rund 1,6 Minuten. Wie viele Fahrten brauchst du für 0,8 Minuten?
+**Frage 1.** Mit 100 Fahrten liegt der Schätzfehler bei rund 1,6 Minuten. Wie viele Fahrten brauchst du, um ihn zu halbieren?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-400 Fahrten. Der Fehler soll sich halbieren, also braucht es viermal so viele Daten.
+400 Fahrten. Halber Fehler heißt viermal so viele Daten. Die App nennt für glatte 0,8 Minuten 385 Fahrten, weil der Fehler bei 100 Fahrten genau 1,57 Minuten beträgt und die Hälfte davon 0,78 Minuten ist.
 :::
 
 **Frage 2.** Die Planung ging von 8 Minuten Standardabweichung aus. In der Pilotphase zeigt sich: Es sind 12 Minuten. Was bedeutet das für die 110 geplanten Fahrten?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Der Schätzfehler liegt dann bei rund 2,2 Minuten statt 1,5 Minuten. Für 1,5 Minuten bräuchte das Team 246 Fahrten. Die Planung ist nur so gut wie die angenommene Standardabweichung.
+Der Schätzfehler liegt dann bei rund 2,2 Minuten statt 1,5 Minuten. Für 1,5 Minuten bräuchte das Team nach der umgestellten Formel 246 Fahrten. Die Planung ist nur so gut wie die angenommene Standardabweichung.
 :::
 
 **Frage 3.** Warum ist „so viele Fahrten wie möglich“ kein guter Plan?
