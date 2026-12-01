@@ -27,18 +27,9 @@ Die Applikation visualisiert die gemessene Verspätungsreduktion durch SmartRail
 2. **Präzision erzwingen:** Erhöhe die Anzahl der ausgewerteten ICE-Fahrten massiv. Der berechnete Effekt bleibt exakt bei 2.5 Minuten, aber das Konfidenzintervall schrumpft dramatisch zusammen.
 3. **Erkenntnis bewerten:** Das Intervall löst sich von der Nulllinie. Du bekommst einen Eindruck davon, wie viele Fahrten nötig sind, um den gesuchten Effekt mit einer bestimmten Präzision schätzen zu können.
 
-<div id="shiny-loading" style="background:#f0f4ff; border-left:4px solid #4a6fa5; border-radius:4px; padding:10px 14px; margin-bottom:10px; font-size:14px; color:#2c3e50;">
-  ⏳ Die Anwendung wird geladen, dies kann bis zu 30 Sekunden dauern.
-</div>
-<script>
-(function(){
-  var d = document.getElementById('shiny-loading');
-  if(!d) return;
-  function hide(){ d.style.transition='opacity 0.5s'; d.style.opacity='0'; setTimeout(function(){d.style.display='none';},500); }
-  window.addEventListener('message', function h(e){ hide(); window.removeEventListener('message',h); });
-  setTimeout(hide, 45000);
-})();
-</script>
+::: {.ws-loading}
+Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
+:::
 
 ```{shinylive-python}
 #| standalone: true
