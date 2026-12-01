@@ -221,7 +221,7 @@ def server(input, output, session):
         ax.set_yticks([0, 20, 40, 60])
         ax.set_xlabel("Eingesparte Minuten je Fahrt")
         ax.set_ylabel("Anzahl der Studien")
-        titel(fig, "Was 100 gleich große Studien messen", breite=40)
+        titel(fig, "Was 100 Studien messen")
         legende_unten(fig, ax)
         return fig
 
