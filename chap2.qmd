@@ -7,24 +7,51 @@ format: html
 [Dauer: 15 min]{.ws-pill}
 :::
 
-## Theorie: Die Gefahr der schrumpfenden Gruppe
-In der empirischen Forschung reicht es nicht aus, mit einer perfekten Stichprobe zu starten. Die Realität über einen längeren Zeitraum ist unordentlich. Teilnehmer brechen Studien ab, ziehen um oder verweigern Antworten. Diese fehlenden Datenpunkte bezeichnen wir als Dropouts oder Missings.
+## Worum es geht
 
-Ein massives Problem entsteht, wenn diese Personen nicht rein zufällig verschwinden. Wenn zum Beispiel vor allem Menschen eine Studie abbrechen, bei denen eine Maßnahme nicht funktioniert, entsteht eine systematische Auswahlverzerrung. Die verbleibende Gruppe repräsentiert nicht mehr die allgemeine Bevölkerung. Wertet man nun naiv nur die verbliebenen Daten aus, bläht sich der berechnete Effekt künstlich auf. Die Daten lügen nicht, aber sie zeigen nur noch die verzerrte halbe Wahrheit.
+In Kapitel 1 kamen alle Fahrten zufällig in die Stichprobe. Deshalb halfen mehr Daten. Jetzt fehlt ein Teil der Daten, und zwar nicht zufällig. Danach kannst du erklären, wie fehlende Werte ein Ergebnis schönen. Und du kennst die Frage, die du bei jeder Studie stellen solltest: Wer fehlt, und warum?
+
+## Theorie: Wenn die Stichprobe unterwegs schrumpft
+
+Eine Studie kann mit einer gut gemischten Stichprobe starten und trotzdem einseitig enden. Teilnehmende brechen ab, ziehen um oder lassen Fragen aus. Messgeräte fallen aus. Am Ende liegen nicht für alle Daten vor.
+
+::: {.callout-note title="Begriff: Dropout und Missings"}
+Ein Dropout ist ein Fall, der im Lauf der Studie ganz ausscheidet. Missings sind fehlende Werte: einzelne Messungen, die nicht vorliegen. Beispiel: Wer nach der zweiten Therapiesitzung nicht mehr kommt, ist ein Dropout. Wer im Fragebogen die Frage nach dem Einkommen überspringt, hinterlässt einen fehlenden Wert.
+:::
+
+Fehlen Daten rein zufällig, wird die Stichprobe nur kleiner. Das kostet etwas Genauigkeit, mehr nicht. **Kritisch wird es, wenn das Fehlen mit dem Ergebnis zusammenhängt.**
+
+Ein Beispiel aus der Psychologie: Brechen vor allem die Menschen eine Therapiestudie ab, denen die Therapie nicht hilft, bleiben die Zufriedenen übrig. Wer nur sie auswertet, hält die Therapie für wirksamer, als sie ist.
+
+::: {.callout-note title="Begriff: Auswahlverzerrung"}
+Ein Ergebnis ist verzerrt, wenn die ausgewertete Gruppe anders zusammengesetzt ist als die Population. Die Abweichung ist dann kein Zufall, sie hat eine Richtung. Beispiel: Eine Umfrage zur Mensa, die nur in der Mensa ausliegt, erreicht niemanden, der dort nicht mehr isst.
+:::
+
+Die Stichprobe ist dann nicht mehr repräsentativ. Im Bild aus Kapitel 1: Aus dem umgerührten Topf wurde nachträglich etwas herausgefischt. **Jeder einzelne Messwert stimmt, und trotzdem stimmt der Durchschnitt nicht.**
 
 ## Beispiel SmartRail: Die verschwundenen Problemfahrten
-Die Deutsche Bahn testet SmartRail auf 100 ICE-Fahrten quer durch das Netz. Jede Fahrt wird aufgezeichnet und die Verspätungsreduktion gegenüber dem alten System gemessen.
 
-Die Realität sieht so aus: Auf ruhigen Strecken bei gutem Wetter funktioniert SmartRail hervorragend und spart spürbar Verspätung. Auf Fahrten mit Baustellen, Weichenstörungen oder extremem Wetter bringt SmartRail jedoch kaum Verbesserung. Genau bei diesen problematischen Fahrten fallen die Sensoren häufiger aus, die Datenübertragung bricht ab und die Aufzeichnung ist unvollständig. Diese Fahrten verschwinden als Missings aus dem Datensatz.
+Die Bahn testet SmartRail auf 100 ICE-Fahrten quer durch das Netz. Über alle 100 Fahrten spart das System im Schnitt 2,5 Minuten, wie in Kapitel 1. Aber nicht überall gleich viel: Auf ruhigen Strecken spart es viel, auf schwierigen fast nichts.
 
-Das Analyseteam ignoriert die unvollständigen Datensätze. Es berechnet die durchschnittliche Verspätungsreduktion ausschließlich auf Basis der verbliebenen, vollständigen Fahrten. Das Ergebnis sieht fantastisch aus. Das Team meldet einen sensationellen Erfolg. Für den echten Betriebsalltag ist diese Analyse jedoch irreführend, da SmartRail unter schwierigen Bedingungen kaum wirkt und genau diese Fahrten systematisch fehlen.
+Sturmtief über Norddeutschland. Ein ICE steht vor Hannover, eine Weiche ist vereist. In solchen Momenten bricht oft auch die Funkverbindung der Messbox ab. Die Fahrt landet als lückenhafter Datensatz im System, und die Auswertung sortiert sie später aus. Übrig bleiben die Fahrten bei Sonnenschein.
+
+Das Team wertet nur die vollständigen Fahrten aus und meldet einen großen Erfolg. Im Alltag hilft dieses Ergebnis wenig. **Denn gerade die Fahrten, bei denen SmartRail kaum wirkt, fehlen in der Rechnung.**
 
 ## Deine Aufgabe
-Die Applikation zeigt dir die echten Daten aller 100 ICE-Fahrten als Streudiagramm. Jeder Punkt ist eine Fahrt. Die horizontale Achse zeigt die Streckenkomplexität (Baustellen, Weichen, Wetter), die vertikale Achse die gemessene Verspätungsreduktion durch SmartRail.
 
-1. **Beobachten:** Du siehst alle 100 Fahrten. Einige zeigen eine starke Verspätungsreduktion (Punkte über null), andere zeigen kaum Verbesserung oder sogar leichte Verschlechterung. Der wahre Durchschnittseffekt über alle Fahrten liegt nahe null.
-2. **Problemfahrten entfernen:** Simuliere den Dropout Effekt. Verschiebe den Regler nach links, um Fahrten mit hoher Streckenkomplexität aus dem Datensatz zu werfen, da deren Sensordaten unvollständig sind.
-3. **Die Verzerrung erkennen:** Je mehr komplexe Fahrten du entfernst (sie werden grau), desto stärker verschiebt sich die dicke rote Linie des gemessenen Durchschnitts nach oben. Du erzeugst visuell einen großen SmartRail-Erfolg, indem du die unbequemen Datenpunkte systematisch ausblendest.
+Die App zeigt die 100 Fahrten als Streudiagramm.
+
+::: {.callout-note title="Begriff: Streudiagramm"}
+Ein Streudiagramm zeigt jeden Fall als Punkt. Seine Lage ergibt sich aus zwei Messwerten, einem waagerecht und einem senkrecht. Beispiel: In der App dieses Kapitels ist jeder Punkt eine Fahrt, waagerecht steht ihre Streckenkomplexität, senkrecht stehen die eingesparten Minuten.
+:::
+
+Die Streckenkomplexität sagt, wie schwierig eine Fahrt war. Sie reicht von 1 (ruhige Fahrt) bis 10 (Baustellen, Störungen, Unwetter).
+
+Mit dem Regler legst du fest, bis zu welcher Komplexität die Messdaten vollständig sind. Alle schwierigeren Fahrten fallen aus der Auswertung. Damit du das Muster mit bloßem Auge siehst, streuen die Fahrten in dieser Testreihe weniger als in Kapitel 1.
+
+1. Der Regler „Daten vollständig bis Komplexität“ steht auf 10. Alle 100 Fahrten zählen. Notiere den Durchschnitt.
+2. Stelle 7 ein, dann 4. Notiere jeweils: Wie viele Fahrten bleiben übrig? Was zeigt der Durchschnitt der ausgewerteten Fahrten?
+3. Um wie viele Minuten überschätzt das Team die Wirkung, wenn alle Fahrten über Komplexität 4 fehlen? Wurde dafür ein Messwert verändert?
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -32,70 +59,223 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 650
+#| viewerHeight: 550
 
 from shiny import App, render, ui
+import textwrap
 import numpy as np
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from matplotlib.layout_engine import ConstrainedLayoutEngine
+
+# ---------------------------------------------------------------
+# Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
+# ---------------------------------------------------------------
+# Farben des Hubs mit festen Rollen
+NAVY  = "#2A3F66"   # das Neue, die Hauptreihe (SmartRail)
+GRAU  = "#8A94A6"   # das Alte, die Vergleichsreihe
+CORAL = "#E27C5C"   # Hervorhebung: aktueller Wert, Schwelle
+TEAL  = "#4FA8A0"   # zweite Hervorhebung, Hilfslinien
+SAND  = "#E8C9A4"   # Flächen, Bereiche
+INK   = "#1B2436"   # Text, Achsen
+
+PLOT_H = "270px"    # feste Höhe jedes Plots, in jeder Fensterbreite
+
+plt.rcParams.update({
+    "font.size": 10.5,
+    "axes.labelsize": 10.5, "xtick.labelsize": 10, "ytick.labelsize": 10,
+    "legend.fontsize": 9.5, "legend.frameon": False,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": INK, "ytick.color": INK,
+})
+
+def de(x, n=1):
+    """Zahl mit Dezimalkomma: de(2.5) ergibt 2,5"""
+    return f"{x:.{n}f}".replace(".", ",")
+
+def de_ganz(x):
+    """Ganze Zahl mit Tausenderpunkt: de_ganz(5000) ergibt 5.000"""
+    return f"{x:,.0f}".replace(",", ".")
+
+def titel(fig, text, breite=26):
+    """Titel über die ganze Figur setzen und nach höchstens 26 Zeichen umbrechen.
+    So passt er auch auf ein Handy (Plot rund 290 px breit).
+    Ein eigener Zeilenumbruch im Text bleibt erhalten."""
+    zeilen = [textwrap.fill(z, breite) for z in text.split("\n")]
+    return fig.suptitle("\n".join(zeilen), fontsize=11, fontweight="bold")
+
+class _Layout(ConstrainedLayoutEngine):
+    # Shiny ersetzt layout="constrained" sonst stillschweigend durch "tight".
+    # Mit diesem Schalter bleibt Constrained Layout aktiv: Titel, Achsentexte
+    # und die Legende unter dem Plot bekommen ihren Platz, nichts wird abgeschnitten.
+    _adjust_compatible = True
+
+def figur(*args, **kw):
+    """Wie plt.subplots, aber mit Constrained Layout, das Shiny nicht überschreibt."""
+    fig, ax = plt.subplots(*args, **kw)
+    fig.set_layout_engine(_Layout())
+    return fig, ax
+
+def legende_unten(fig, ax, **kw):
+    """Legende unter den Plot setzen, außerhalb der Datenfläche.
+    Braucht eine Figur aus figur(), dann macht matplotlib selbst Platz dafür."""
+    griffe, namen = ax.get_legend_handles_labels()
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=1, **kw)
+
+APP_CSS = """
+@font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2"); }
+html, body { background: #fff; }
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; color: #1B2436; }
+.container-fluid { padding: 0; }
+.card { border: 0; border-radius: 0; box-shadow: none; margin: 0 !important; }
+.card-header { background: #2A3F66; color: #fff; font-weight: 700; border-radius: 0 !important; }
+.card-body { padding: .75rem 1rem; }
+h5 { font-size: 1rem; font-weight: 700; margin-bottom: .75rem; }
+.control-label { font-size: .92rem; }
+.irs--shiny .irs-bar { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-handle { background: #2A3F66; border-color: #2A3F66; }
+.irs--shiny .irs-single { background: #2A3F66; }
+.shiny-input-container { width: 100% !important; }
+.irs--shiny .irs-single, .irs--shiny .irs-min, .irs--shiny .irs-max { font-variant-numeric: tabular-nums; }
+.bslib-grid { margin-bottom: 0 !important; }
+.shiny-plot-output { margin-bottom: 0; }
+/* Infofeld: feste Zeilenzahl, jede Zeile einzeilig, Ziffern gleicher Breite.
+   So springt beim Verstellen nichts. */
+.ws-info { background: #F7F2EA; border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+.ws-zahl { font-variant-numeric: tabular-nums; }
+.ws-info p { margin: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ws-info .ws-klein { font-size: .82rem; color: #5b6577; margin-top: 8px; }
+.shiny-html-output.recalculating, .shiny-plot-output.recalculating { opacity: 1; }
+:focus-visible { outline: 3px solid #E27C5C; outline-offset: 2px; }
+"""
+# ---------------------------------------------------------------
+
+# 100 Fahrten, einmal gezogen (Seed der App beibehalten).
+WAHR = 2.5      # Durchschnitt aller 100 Fahrten, wie im ganzen Workshop
+N_FAHRTEN = 100
+np.random.seed(42)
+# Streckenkomplexität: 1 (ruhig) bis 10 (sehr schwierig)
+KOMPLEX = np.random.uniform(1, 10, N_FAHRTEN)
+# Je schwieriger die Fahrt, desto weniger spart SmartRail.
+ROH = 5.25 - 0.5 * KOMPLEX + np.random.normal(0, 1.5, N_FAHRTEN)
+# So verschieben, dass der Durchschnitt der 100 Fahrten genau 2,5 Minuten ist.
+ERSPARNIS = ROH - ROH.mean() + WAHR
+
+def mz(x, n=1):
+    """Zahl mit Dezimalkomma und echtem Minuszeichen."""
+    t = de(x, n)
+    if float(t.replace(",", ".")) == 0:
+        t = t.lstrip("-")
+    return t.replace("-", "−")
 
 app_ui = ui.page_fluid(
+    ui.tags.style(APP_CSS),
     ui.card(
-        ui.card_header("SmartRail: Verzerrung durch fehlende Fahrtdaten"),
+        ui.card_header("SmartRail: Wenn die schwierigen Fahrten fehlen"),
         ui.layout_columns(
             ui.div(
-                ui.h5("Fahrten filtern"),
-                ui.input_slider("dropout_threshold", "Maximale Streckenkomplexität", 1, 10, 10, step=1),
-                ui.hr(),
-                ui.p("Fahrten mit einer Komplexität oberhalb der Schwelle haben unvollständige Sensordaten und fallen aus der Analyse. Beobachte die rote Durchschnittslinie."),
+                ui.h5("Fehlende Messdaten"),
+                ui.input_slider("dropout_threshold", "Daten vollständig bis Komplexität",
+                                2, 10, 10, step=1),
             ),
-            ui.output_plot("scatter_plot"),
-            col_widths=(4, 8)
-        )
-    )
+            ui.output_ui("kennzahlen"),
+            col_widths={"sm": (5, 7)},
+        ),
+        ui.output_plot("scatter_plot", height="340px"),
+    ),
 )
 
 def server(input, output, session):
 
-    np.random.seed(42)
-    n_trips = 100
-    # Streckenkomplexität: 1 (einfach) bis 10 (extrem komplex)
-    complexity = np.random.uniform(1, 10, n_trips)
-    # Verspätungsreduktion sinkt mit steigender Komplexität
-    delay_reduction = 4.0 - 0.5 * complexity + np.random.normal(0, 1.5, n_trips)
-
     @render.plot
     def scatter_plot():
-        threshold = input.dropout_threshold()
+        grenze = input.dropout_threshold()
+        bleibt = KOMPLEX <= grenze
+        mittel = ERSPARNIS[bleibt].mean()
 
-        mask_stay = complexity <= threshold
-        mask_drop = complexity > threshold
+        fig, ax = figur()
+        ax.axhline(0, color=INK, linewidth=0.8, alpha=0.4)
+        ax.scatter(KOMPLEX[~bleibt], ERSPARNIS[~bleibt], s=42, facecolor="none",
+                   edgecolor=GRAU, linewidth=1.2, label="Fahrt fehlt in der Auswertung")
+        ax.scatter(KOMPLEX[bleibt], ERSPARNIS[bleibt], s=42, color=NAVY,
+                   label="Fahrt wird ausgewertet")
+        ax.axhline(WAHR, color=TEAL, linestyle="dashed", linewidth=2,
+                   label="Durchschnitt aller 100 Fahrten")
+        ax.axhline(mittel, color=CORAL, linewidth=2.5,
+                   label="Durchschnitt der ausgewerteten")
 
-        fig, ax = plt.subplots(figsize=(10, 6))
-
-        ax.scatter(complexity[mask_drop], delay_reduction[mask_drop], color='#bdc3c7', s=60, alpha=0.5, label='Ausgefallene Fahrten (Missings)')
-        ax.scatter(complexity[mask_stay], delay_reduction[mask_stay], color='#3498db', s=80, alpha=0.9, label='Ausgewertete Fahrten')
-
-        true_mean = np.mean(delay_reduction)
-        ax.axhline(true_mean, color='#7f8c8d', linestyle='dotted', linewidth=2, label=f'Wahrer Durchschnitt ({true_mean:.1f} Min)')
-
-        biased_mean = np.mean(delay_reduction[mask_stay]) if np.sum(mask_stay) > 0 else 0
-        ax.axhline(biased_mean, color='#e74c3c', linestyle='solid', linewidth=3, label=f'Verzerrter Durchschnitt ({biased_mean:.1f} Min)')
-
-        ax.axhline(0, color='#34495e', linestyle='solid', linewidth=1, alpha=0.3)
-
-        ax.set_title("Künstlich aufgeblähter SmartRail-Effekt durch fehlende Problemfahrten")
-        ax.set_xlabel("Streckenkomplexität (Baustellen, Wetter, Weichen)")
-        ax.set_ylabel("Verspätungsreduktion in Minuten")
-        ax.set_ylim(-6, 8)
-
-        ax.legend(loc="lower left")
-        ax.spines['top'].set_visible(False)
-        ax.spines['right'].set_visible(False)
-
+        ax.set_xlim(0.5, 10.5)
+        ax.set_ylim(-4, 9)
+        ax.set_xticks(range(1, 11))
+        ax.set_yticks([-4, -2, 0, 2, 4, 6, 8])
+        ax.set_xlabel("Streckenkomplexität (1 bis 10)")
+        ax.set_ylabel("Eingesparte Minuten")
+        titel(fig, "100 Fahrten: Welche werden ausgewertet?", breite=40)
+        legende_unten(fig, ax)
         return fig
+
+    @render.ui
+    def kennzahlen():
+        grenze = input.dropout_threshold()
+        bleibt = KOMPLEX <= grenze
+        mittel = ERSPARNIS[bleibt].mean()
+        return ui.div(
+            ui.tags.p(ui.tags.strong("Ausgewertet: "),
+                      ui.tags.span(f"{int(bleibt.sum())}", class_="ws-zahl"),
+                      " von 100 Fahrten"),
+            ui.tags.p(ui.tags.strong("Durchschnitt daraus: "),
+                      ui.tags.span(mz(mittel), class_="ws-zahl"), " Minuten"),
+            ui.tags.p("Durchschnitt aller 100: 2,5 Minuten"),
+            ui.tags.p("Abstand: ",
+                      ui.tags.span(mz(round(mittel, 1) - WAHR), class_="ws-zahl"),
+                      " Minuten", class_="ws-klein"),
+            class_="ws-info",
+        )
 
 app = App(app_ui, server)
 ```
+
+::: {.callout-note collapse="true" title="Auflösung"}
+**Schritt 1.** Alle 100 Fahrten zusammen ergeben 2,5 Minuten. Beide Linien liegen aufeinander.
+
+**Schritt 2.** Bei 7 bleiben 69 Fahrten, ihr Durchschnitt ist 3,2 Minuten. Bei 4 bleiben 41 Fahrten, ihr Durchschnitt ist 4,2 Minuten.
+
+**Schritt 3.** Das Team überschätzt die Wirkung um 1,7 Minuten. Es meldet 4,2 statt 2,5 Minuten, also gut zwei Drittel zu viel. Kein Messwert wurde verändert: Jeder Punkt steht, wo er vorher stand. Verzerrt ist allein die Auswahl.
+
+**Und mit mehr Fahrten?** Das würde nicht helfen. Mit 1.000 statt 100 Fahrten läge der Durchschnitt der vollständigen Fahrten nur genauer bei rund 4 Minuten. Mehr Daten machen den Fehler genauer, nicht kleiner.
+:::
+
+## Prüfe dich
+
+::: {.ws-pruefe}
+**Frage 1.** Eine App gegen Schlafprobleme wird acht Wochen getestet. Von 200 Personen füllen 90 den Abschlussfragebogen aus. Bei ihnen hat sich der Schlaf klar verbessert. Was musst du wissen, bevor du dem Ergebnis traust?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Wer ausgestiegen ist und warum. Hören vor allem Menschen auf, denen die App nicht hilft, ist das Ergebnis geschönt. Die 90 stehen dann nicht mehr für alle 200.
+:::
+
+**Frage 2.** Eine Kollegin sagt: „Uns fehlen 30 der 100 Fahrten. Aber 70 Fahrten sind immer noch viele.“ Was antwortest du?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Die Menge ist nicht das Problem. Entscheidend ist, warum die 30 fehlen. Fehlen sie zufällig, wird die Schätzung nur etwas ungenauer. Fehlen sie, weil die Fahrt schwierig war, ist das Ergebnis geschönt, egal wie viele Fahrten übrig bleiben.
+:::
+
+**Frage 3.** Stelle den Regler auf 9. Es fehlen nur 10 Fahrten, und trotzdem steigt der Durchschnitt von 2,5 auf 2,8 Minuten. Warum genügen so wenige?
+
+::: {.callout-note collapse="true" title="Lösung"}
+Weil genau die Fahrten fehlen, die am wenigsten sparen. Zehn zufällig fehlende Fahrten hätten den Durchschnitt kaum bewegt. Es kommt nicht darauf an, wie viele fehlen, sondern welche.
+:::
+:::
+
+::: {.callout-tip title="Merksatz"}
+Gegen eine einseitige Auswahl helfen mehr Daten nicht. Frag bei jeder Studie: Wer oder was fehlt, und warum?
+:::
+
+## Wie es weitergeht
+
+Hier gingen Daten ohne Absicht verloren. Im nächsten Kapitel entscheidet das Team selbst, welche Daten zählen, und schaut dabei auf das Ergebnis.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap1.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">1 · Von der Stichprobe zur Population</span></a>
