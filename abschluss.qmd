@@ -1,0 +1,136 @@
+---
+title: "Abschluss: Alles zusammen"
+# Kein nummeriertes Kapitel: Kapitelzahl und Gesamtdauer auf der Startseite und im Hub
+# bleiben unverändert. Inhalte als Markup, das Skript assets/abschluss.js baut daraus
+# die Sortieraufgabe; ohne JavaScript und im Druck bleibt die Liste stehen.
+# Schreibweise: Hub-Repo, Feedback/Workshop-Geruest.md, Abschnitt „Abschlussaufgabe“.
+toc: false
+---
+
+::: {.ws-meta}
+[Dauer: etwa 5&nbsp;min]{.ws-pill} [Der ganze Workshop noch einmal, mit neuen Beispielen. Ohne Punkte, ohne Zeit.]{.wsa-meta-text}
+:::
+
+:::: {.ws-abschluss data-art="sortieren" data-titel="Abschlussaufgabe: Karten einsortieren" data-anleitung="Wohin gehört die Situation? Ziehe die Karte in eines der vier Felder oder tippe auf das Feld." data-geschafft="Alle Karten liegen" data-weiter="https://hannesdiemerling.github.io/Thinking_Bayesian/" data-weiter-text="Weiter zu Workshop 03"}
+
+::: {.wsa-ohne-js}
+Hier stehen die vier Felder und alle Situationen, jeweils mit Einordnung und Erklärung. Mit JavaScript wird daraus eine Sortieraufgabe.
+:::
+
+::: {.wsa-feld data-feld="zufall" data-bild="wuerfel"}
+**Zufallsschwankung:** Mehr Daten helfen. [Frag dich: Wäre das Problem mit mehr Daten derselben Art gelöst?]{.wsa-tipp}
+:::
+
+::: {.wsa-feld data-feld="einseitig" data-bild="trichter"}
+**Einseitige Stichprobe:** Mehr Daten helfen nicht. [Frag dich: Wer fehlt hier, und würden mehr Daten derselben Art daran etwas ändern?]{.wsa-tipp}
+:::
+
+::: {.wsa-feld data-feld="fragwuerdig" data-bild="gabel"}
+**Fragwürdige Auswertung:** Das Wunschergebnis lenkt die Auswertung. [Frag dich: Wurde hier etwas entschieden, als das Ergebnis schon bekannt war?]{.wsa-tipp}
+:::
+
+::: {.wsa-feld data-feld="gut" data-bild="plan"}
+**Gute Praxis:** So wird die Studie verlässlich. [Frag dich: Ist das ein Problem, oder schützt es vor einem?]{.wsa-tipp}
+:::
+
+::: {.wsa-fall data-ziel="zufall" data-kapitel="4" data-bild="stichprobe"}
+Statt 200 wurden nur 20 zufällig gewählte Fahrten gemessen. Die Schätzung ist deshalb sehr ungenau.
+
+[Zufallsschwankung.]{.wsa-einordnung} Bei 20&nbsp;Fahrten liegt der Schätzfehler an der [95-%-Grenze]{.text-nowrap} bei rund 3,5&nbsp;Minuten, bei 200&nbsp;Fahrten bei rund 1,1. Gegen Zufall helfen mehr Daten. [Kapitel&nbsp;4]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="zufall" data-kapitel="1" data-bild="wuerfel"}
+Zwei Zufallsauswahlen von je 30 Studierenden schätzen die mittlere Schlafdauer und kommen auf verschiedene Werte.
+
+[Zufallsschwankung.]{.wsa-einordnung} Jede zufällige Auswahl fällt etwas anders aus. Mit mehr Befragten rücken die Ergebnisse zusammen. [Kapitel&nbsp;1]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="zufall" data-kapitel="4" data-bild="kurve"}
+Die Fahrten streuen stärker als geplant, 10 statt 8&nbsp;Minuten. Mit den geplanten 110&nbsp;Fahrten wird die Schätzung ungenauer als gewünscht.
+
+[Zufallsschwankung.]{.wsa-einordnung} Mehr Streuung heißt mehr Zufallsfehler, und mehr Fahrten gleichen das aus. Für 1,5&nbsp;Minuten Genauigkeit braucht es jetzt 171 statt 110&nbsp;Fahrten. [Kapitel&nbsp;4]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="zufall" data-kapitel="5" data-bild="intervall"}
+Nach nur 20&nbsp;Fahrten ist das Intervall so breit (−1 bis 6&nbsp;Minuten), dass offen bleibt, ob SmartRail schadet oder viel bringt.
+
+[Zufallsschwankung.]{.wsa-einordnung} So breit wird das Intervall, weil 20&nbsp;Fahrten wenig sind. Mit 110&nbsp;Fahrten reichte es in Kapitel&nbsp;5 nur noch von 1,0 bis 4,0&nbsp;Minuten. [Kapitel&nbsp;5]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="einseitig" data-kapitel="2" data-bild="trichter"}
+30&nbsp;% der Fahrten fehlen in der Auswertung, vor allem auf schwierigen Strecken, auf denen SmartRail wenig bringt.
+
+[Einseitige Stichprobe.]{.wsa-einordnung} Fehlen gerade die Fahrten mit wenig Wirkung, sieht das Ergebnis zu gut aus. Mehr Fahrten derselben Art ändern daran nichts. [Kapitel&nbsp;2]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="einseitig" data-kapitel="1" data-bild="zug"}
+Eine Umfrage zur Zufriedenheit mit der Bahn liegt nur in der Lounge für Vielfahrende aus. 8.000 Antworten kommen zusammen.
+
+[Einseitige Stichprobe.]{.wsa-einordnung} Wer die Lounge nutzt, steht nicht für alle Reisenden. Auch 8.000 Antworten bleiben einseitig. [Kapitel&nbsp;1]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="einseitig" data-kapitel="2" data-bild="trichter"}
+Bei einem Lernprogramm für Statistik steigen vor allem die aus, die mit dem Stoff kämpfen. Ausgewertet wird, wer bis zum Ende dabei ist.
+
+[Einseitige Stichprobe.]{.wsa-einordnung} Übrig bleiben vor allem die, bei denen es gut läuft. Das Programm wirkt dadurch besser, als es ist. [Kapitel&nbsp;2]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="fragwuerdig" data-kapitel="3" data-bild="gabel"}
+Das Team probiert so lange verschiedene Auswertungen, bis p unter 0.05 liegt, und berichtet nur diese eine.
+
+[Fragwürdige Auswertung.]{.wsa-einordnung} Das ist p-Hacking. Mit jedem weiteren Pfad steigt die Chance auf einen Zufallstreffer, auch ohne echten Effekt. [Kapitel&nbsp;3]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="fragwuerdig" data-kapitel="3" data-bild="pwert"}
+Nachdem die Ergebnisse vorliegen, berichtet das Team den Median statt des Mittelwerts, weil er besser aussieht.
+
+[Fragwürdige Auswertung.]{.wsa-einordnung} Welche Kennzahl berichtet wird, hing hier vom Ergebnis ab. So entsteht ein Wunschergebnis, obwohl jede einzelne Zahl richtig gerechnet ist. [Kapitel&nbsp;3]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="fragwuerdig" data-kapitel="3" data-bild="gabel"}
+Eine Studie zu einer Lern-App misst Noten, Motivation und Lernzeit. Im Bericht steht nur die Lernzeit, weil sich nur dort etwas zeigt.
+
+[Fragwürdige Auswertung.]{.wsa-einordnung} Drei Größen sind drei Chancen auf einen Zufallstreffer. Wer nur die eine berichtet, verschweigt die zwei anderen Versuche. [Kapitel&nbsp;3]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="gut" data-kapitel="3" data-bild="plan"}
+Das Team hinterlegt seinen Auswertungsplan öffentlich, bevor die erste Fahrt gemessen wird.
+
+[Gute Praxis.]{.wsa-einordnung} Das ist eine Präregistrierung. Später kann jede Person sehen, was geplant war und was erst nach dem Blick in die Daten dazukam. [Kapitel&nbsp;3]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="gut" data-kapitel="4" data-bild="plan"}
+Vor der Erhebung legt das Team fest, auf wie viele Minuten genau es die Ersparnis kennen muss, und rechnet daraus die Zahl der Fahrten aus.
+
+[Gute Praxis.]{.wsa-einordnung} So folgt die Stichprobengröße aus dem tolerierbaren Fehler. Für 1,5&nbsp;Minuten bei einer Standardabweichung von 8&nbsp;Minuten waren das 110&nbsp;Fahrten. [Kapitel&nbsp;4]{.wsa-kap}
+:::
+
+::: {.wsa-fall data-ziel="gut" data-kapitel="5" data-bild="intervall"}
+Der Bericht nennt 2,5&nbsp;Minuten Ersparnis mit dem Intervall von 1,0 bis 4,0&nbsp;Minuten und vergleicht es mit der vorab festgelegten Mindestwirkung von 1&nbsp;Minute.
+
+[Gute Praxis.]{.wsa-einordnung} Eine Zahl mit Spanne, gemessen an einem Maßstab aus der Sache: So sieht jede Person, welche Werte zu den Daten passen und was sie praktisch bedeuten. [Kapitel&nbsp;5]{.wsa-kap}
+:::
+
+::: {.wsa-mitnehmen}
+**Das nimmst du mit**
+
+- Mehr Daten machen eine Schätzung ruhiger, aber nur gegen den Zufall.
+- Gegen eine einseitige Stichprobe helfen mehr Daten nicht. Frag bei jeder Studie: Wer fehlt, und warum?
+- Glaubwürdig ist, was vor dem Blick in die Daten festgelegt war.
+- Doppelte Genauigkeit kostet vierfache Daten. Plane die Zahl der Messungen, bevor du misst.
+- Berichte eine Zahl mit Spanne und miss sie an dem, was praktisch zählt.
+:::
+
+::::
+
+<script src="assets/abschluss.js"></script>
+
+## Wie es weitergeht
+
+Wie du direkt fragst, wie plausibel welcher Wert ist, zeigt Workshop&nbsp;03.
+
+<nav class="workshop-nav" aria-label="Kapitelnavigation">
+  <a class="wnav-prev" href="chap5.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">5&nbsp;·&nbsp;Unsicherheit quantifizieren</span></a>
+  <a class="wnav-hub" href="index.html#die-kapitel"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Kapitelübersicht</span></a>
+  <a class="wnav-next" href="https://hannesdiemerling.github.io/Thinking_Bayesian/"><span class="wnav-dir">Weiter</span><span class="wnav-sub">Workshop&nbsp;03&nbsp;·&nbsp;Denke Bayesianisch</span></a>
+</nav>
