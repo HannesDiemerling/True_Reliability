@@ -248,7 +248,7 @@ app = App(app_ui, server)
 
 **Schritt 3.** Das Team überschätzt die Wirkung um 1,7 Minuten. Es meldet 4,2 statt 2,5 Minuten, also gut zwei Drittel zu viel. Kein Messwert wurde verändert: Jeder Punkt steht, wo er vorher stand. Verzerrt ist allein die Auswahl.
 
-**Und mit mehr Fahrten?** Das würde nicht helfen. Mit 1.000 statt 100 Fahrten läge der Durchschnitt der vollständigen Fahrten nur genauer bei rund 4 Minuten. Mehr Daten machen den Fehler genauer, nicht kleiner.
+**Und mit mehr Fahrten?** Das würde nicht helfen. Mit 1.000 statt 100 Fahrten läge der Durchschnitt der vollständigen Fahrten nur genauer bei rund 4 Minuten. Mehr Daten verringern den Zufallsfehler, die Verzerrung bleibt.
 :::
 
 ## Prüfe dich

@@ -23,7 +23,7 @@ Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug s
 :::
 
 ::: {.callout-note title="Begriff: Glaubwürdigkeitsintervall"}
-Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Bei ihm darfst du sagen: Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem Bereich. Wie es entsteht, zeigt Workshop 03. (Kapitel 5)
+Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Bei ihm darfst du sagen: Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem Bereich, wenn das Modell und das eingebrachte Vorwissen (der Prior) stimmen. Wie es entsteht, zeigt Workshop 03. (Kapitel 5)
 :::
 
 ::: {.callout-note title="Begriff: Histogramm"}
@@ -69,7 +69,7 @@ So weit liegt der Durchschnitt einer Studie in etwa 95 von 100 Fällen höchsten
 :::
 
 ::: {.callout-note title="Begriff: SmartRail"}
-SmartRail ist ein fiktives Pilot-System der Deutschen Bahn. Es soll ICE-Züge pünktlicher machen und dient in allen Workshops als durchgehendes Beispiel. In diesem Workshop gilt: SmartRail spart im Schnitt 2,5 Minuten Verspätung je Fahrt, bei einer Standardabweichung von 8 Minuten. Kapitel 3 nutzt ein eigenes Szenario ohne Wirkung. (Kapitel 1)
+SmartRail ist ein fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient. Es soll Verspätungen von ICE-Zügen verringern. In diesem Workshop gilt: SmartRail spart im Schnitt 2,5 Minuten Verspätung je Fahrt, bei einer Standardabweichung von 8 Minuten. Kapitel 3 nutzt ein eigenes Szenario ohne Wirkung. (Kapitel 1)
 :::
 
 ::: {.callout-note title="Begriff: Standardabweichung"}

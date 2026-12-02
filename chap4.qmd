@@ -264,7 +264,7 @@ app = App(app_ui, server)
 **Frage 1.** Mit 100 Fahrten liegt der Schätzfehler bei rund 1,6 Minuten. Wie viele Fahrten brauchst du, um ihn zu halbieren?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-400 Fahrten. Halber Fehler heißt viermal so viele Daten. Die App nennt für glatte 0,8 Minuten 385 Fahrten, weil der Fehler bei 100 Fahrten genau 1,57 Minuten beträgt und die Hälfte davon 0,78 Minuten ist.
+400 Fahrten. Halber Fehler heißt viermal so viele Daten. Die App nennt für glatte 0,8 Minuten 385 Fahrten. Der Fehler bei 100 Fahrten beträgt nämlich nicht ganz 1,6, sondern rund 1,57 Minuten, die Hälfte davon ist 0,78 Minuten.
 :::
 
 **Frage 2.** Die Planung ging von 8 Minuten Standardabweichung aus. In der Pilotphase zeigt sich: Es sind 12 Minuten. Was bedeutet das für die 110 geplanten Fahrten?

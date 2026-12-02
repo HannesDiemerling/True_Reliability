@@ -27,7 +27,7 @@ Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten.
 :::
 
-**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann nur dasselbe schiefe Ergebnis, bloß mit weniger Schwanken. Darum geht es in Kapitel 2.
+**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann dasselbe schiefe Ergebnis, nur mit weniger Schwanken. Darum geht es in Kapitel 2.
 
 Aber auch eine gut gemischte Stichprobe trifft den wahren Wert nicht genau. Jede zufällige Auswahl fällt etwas anders aus, und mit ihr das Ergebnis. Dieses Schwanken heißt Zufallsfehler. **Je mehr du misst, desto kleiner wird er.** Das probierst du in diesem Kapitel aus.
 
@@ -37,7 +37,7 @@ Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und 
 
 ## Beispiel SmartRail: Zwei Teams, zwei Ergebnisse
 
-SmartRail ist ein fiktives Pilot-System der Deutschen Bahn. Es soll ICE-Züge pünktlicher machen. Für jede Fahrt vergleicht die Bahn die tatsächliche Verspätung mit der Prognose für dieselbe Fahrt ohne SmartRail. Der Unterschied sind die eingesparten Minuten dieser Fahrt.
+SmartRail ist ein fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient. Es soll Verspätungen von ICE-Zügen verringern. Für jede Fahrt vergleicht die Bahn die tatsächliche Verspätung mit der Prognose für dieselbe Fahrt ohne SmartRail. Der Unterschied sind die eingesparten Minuten dieser Fahrt.
 
 Für unser Beispiel legen wir fest, was in Wirklichkeit niemand kennt: Über alle ICE-Fahrten spart SmartRail im Schnitt **2,5 Minuten** je Fahrt. Die einzelnen Fahrten streuen stark um diesen Wert, mit einer Standardabweichung von 8 Minuten. Diese beiden Zahlen begleiten dich durch den Workshop. Wo ein Kapitel davon abweicht, steht es dabei.
 
