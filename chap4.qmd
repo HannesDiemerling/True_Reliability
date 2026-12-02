@@ -265,22 +265,43 @@ app = App(app_ui, server)
 ## Prüfe dich
 
 ::: {.ws-pruefe}
+::: {.ws-frage}
 **Frage 1.** Mit 100&nbsp;Fahrten liegt der Schätzfehler bei rund 1,6&nbsp;Minuten. Wie viele Fahrten brauchst du, um ihn zu halbieren?
 
-::: {.callout-note collapse="true" title="Lösung"}
-400&nbsp;Fahrten. Halber Fehler heißt viermal so viele Daten. Die App nennt für glatte 0,8&nbsp;Minuten 385&nbsp;Fahrten. Der Fehler bei 100&nbsp;Fahrten beträgt nämlich nicht ganz 1,6, sondern rund 1,57&nbsp;Minuten, die Hälfte davon ist 0,78&nbsp;Minuten.
+- [ ] Rund 200&nbsp;Fahrten
+  - Naheliegend, weil halber Fehler nach doppelt so vielen Daten klingt. Die Zahl der Fahrten steht in der Formel aber unter der Wurzel. Doppelt so viele Fahrten senken den Fehler nur auf rund 1,1&nbsp;Minuten.
+- [x] Rund 400&nbsp;Fahrten
+  - Genau. Halber Fehler heißt viermal so viele Daten. Die Wurzel aus 400 ist 20, also 1,96&nbsp;·&nbsp;8&nbsp;÷&nbsp;20&nbsp;≈&nbsp;0,78&nbsp;Minuten. Die App nennt für glatte 0,8&nbsp;Minuten 385&nbsp;Fahrten. Der Fehler bei 100&nbsp;Fahrten beträgt nämlich nicht ganz 1,6, sondern rund 1,57&nbsp;Minuten, die Hälfte davon ist 0,78&nbsp;Minuten.
+- [ ] Rund 140&nbsp;Fahrten
+  - Fast. Hier wurde aus dem Faktor&nbsp;2 die Wurzel gezogen. Weil $n$ in der Formel unter der Wurzel steht, musst du andersherum rechnen. Mit 140&nbsp;Fahrten sinkt der Fehler erst auf rund 1,3&nbsp;Minuten.
+- [ ] Rund 1.600&nbsp;Fahrten
+  - Fast. Hier wurde einmal zu oft quadriert. 1.600&nbsp;Fahrten würden den Fehler auf ein Viertel senken, auf rund 0,4&nbsp;Minuten.
 :::
 
-**Frage 2.** Die Planung ging von 8&nbsp;Minuten Standardabweichung aus. In der Pilotphase zeigt sich: Es sind 12&nbsp;Minuten. Was bedeutet das für die 110 geplanten Fahrten?
+::: {.ws-frage}
+**Frage 2.** Die Planung ging von 8&nbsp;Minuten Standardabweichung aus und kam für 1,5&nbsp;Minuten Schätzfehler auf 110&nbsp;Fahrten. In der Pilotphase zeigt sich: Die Standardabweichung beträgt 12&nbsp;Minuten. Wie groß ist der Schätzfehler bei 110&nbsp;Fahrten jetzt?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Der Schätzfehler liegt dann bei rund 2,2&nbsp;Minuten statt 1,5&nbsp;Minuten. Für 1,5&nbsp;Minuten bräuchte das Team nach der umgestellten Formel 246&nbsp;Fahrten. Die Planung ist nur so gut wie die angenommene Standardabweichung.
+- [ ] Weiter rund 1,5&nbsp;Minuten
+  - Das denken viele, weil die Zahl der Fahrten gleich bleibt. Der Schätzfehler hängt aber auch an der Standardabweichung. Streuen die Fahrten stärker, wird die Schätzung ungenauer.
+- [ ] Rund 1,8&nbsp;Minuten
+  - Fast. Hier wurde aus dem Verhältnis 12 zu 8 die Wurzel gezogen. Die Wurzel gehört aber nur zur Zahl der Fahrten. Die Standardabweichung steht ohne Wurzel in der Formel.
+- [ ] Rund 3,4&nbsp;Minuten
+  - Fast. Hier wurde das Verhältnis 12 zu 8 quadriert. Das Quadrat gehört in die umgestellte Formel für die nötigen Fahrten. Den Schätzfehler rechnest du ohne Quadrat aus.
+- [x] Rund 2,2&nbsp;Minuten
+  - Genau. Die Wurzel aus 110 ist rund 10,49, also 1,96&nbsp;·&nbsp;12&nbsp;÷&nbsp;10,49&nbsp;≈&nbsp;2,2&nbsp;Minuten statt 1,5. Für 1,5&nbsp;Minuten bräuchte das Team nach der umgestellten Formel 246&nbsp;Fahrten. Die Planung ist nur so gut wie die angenommene Standardabweichung.
 :::
 
-**Frage 3.** Warum ist „so viele Fahrten wie möglich“ kein guter Plan?
+::: {.ws-frage}
+**Frage 3.** Jemand im Team schlägt vor: „Wir messen einfach so viele Fahrten wie möglich.“ Welcher Einwand trifft zu?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Ab einigen hundert Fahrten bringt jede weitere fast nichts mehr, kostet aber Zeit und Geld. Und gegen eine einseitige Auswahl wie in Kapitel&nbsp;2 hilft die Menge gar nicht.
+- [ ] Ab einigen hundert Fahrten sinkt der Schätzfehler gar nicht mehr, weitere Fahrten bringen also nichts.
+  - Fast. Die Kurve in der App wird flach, sie sinkt aber weiter. Weitere Fahrten bringen etwas, nur immer weniger je Fahrt.
+- [ ] Ab einigen hundert Fahrten steigt der Schätzfehler wieder, weil sich kleine Messfehler aufsummieren.
+  - Naheliegend, aber in der Formel steht $n$ nur im Nenner. Der Schätzfehler sinkt mit jeder Fahrt, die Kurve in der App steigt nirgends wieder an.
+- [x] Ab einigen hundert Fahrten sinkt der Schätzfehler nur noch wenig, jede weitere Fahrt kostet aber Zeit und Geld.
+  - Genau. In der App sinkt der Fehler von 400 auf 1.000&nbsp;Fahrten nur noch von 0,8 auf 0,5&nbsp;Minuten. Und gegen eine einseitige Auswahl wie in Kapitel&nbsp;2 hilft die Menge gar nicht.
+- [ ] Ab einigen hundert Fahrten wird eine einseitige Auswahl immer schlimmer, weil sich die Verzerrung aufaddiert.
+  - Das denken viele. Der Haken: Die Verzerrung wächst mit mehr Fahrten nicht, sie bleibt gleich. Mehr Fahrten derselben Art machen ein schiefes Ergebnis nur ruhiger, wie in Kapitel&nbsp;2.
 :::
 :::
 

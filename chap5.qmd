@@ -264,22 +264,41 @@ Das klappt so glatt nur, weil der Messwert in der App fest bei 2,5&nbsp;Minuten 
 ## Prüfe dich
 
 ::: {.ws-pruefe}
-**Frage 1.** Studie A misst 2,5&nbsp;Minuten, das Intervall reicht von 2,0 bis 3,0. Studie B misst 4,0&nbsp;Minuten, das Intervall reicht von −1,0 bis 9,0. Auf welche würdest du eine Entscheidung stützen?
+::: {.ws-frage}
+**Frage 1.** Studie A misst 2,5&nbsp;Minuten, ihr Intervall reicht von 2,0 bis 3,0. Studie B misst 4,0&nbsp;Minuten, ihr Intervall reicht von −1,0 bis 9,0. Die Mindestwirkung ist 1&nbsp;Minute. Auf welche Studie kannst du eine Entscheidung eher stützen?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Auf Studie A. Studie B hat den größeren Messwert, lässt aber fast alles offen: von „schadet“ bis „spart 9&nbsp;Minuten“. Bei Studie A liegen alle Werte, die zu den Daten passen, über der Mindestwirkung von 1&nbsp;Minute.
+- [ ] Auf Studie B, denn ihr Messwert liegt mit 4,0&nbsp;Minuten deutlich höher.
+  - Naheliegend, weil 4,0 mehr ist als 2,5. Der Messwert allein ist aber nur eine halbe Auskunft. Zu den Daten von Studie B passen Werte von „schadet“ bis „spart 9&nbsp;Minuten“.
+- [ ] Auf beide gleich, denn beide Messwerte liegen über der Mindestwirkung.
+  - Fast. Die Messwerte liegen darüber, die Intervalle aber nicht beide. Bei Studie B passen auch Werte unter 1&nbsp;Minute und sogar unter null zu den Daten.
+- [x] Auf Studie A, denn ihr ganzes Intervall liegt über der Mindestwirkung.
+  - Genau. Bei Studie A liegen alle Werte, die zu den Daten passen, über 1&nbsp;Minute. Studie B hat den größeren Messwert, lässt aber fast alles offen: von „schadet“ bis „spart 9&nbsp;Minuten“.
+- [ ] Auf Studie B, denn ihr Intervall reicht bis zu großen Ersparnissen.
+  - Eine verständliche Hoffnung. Das Intervall reicht aber genauso weit nach unten, bis unter null. Ein so breites Intervall heißt: Die Daten lassen noch fast alles offen.
 :::
 
+::: {.ws-frage}
 **Frage 2.** Ein Intervall reicht von 0,2 bis 4,8&nbsp;Minuten. Jemand sagt: „Null ist nicht drin, also lohnt sich SmartRail.“ Was entgegnest du?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Dass null nicht enthalten ist, heißt nur: „Gar keine Wirkung“ passt schlecht zu den Daten. Zu den Daten passen aber auch 0,2 oder 0,5&nbsp;Minuten, und das liegt unter der Mindestwirkung von 1&nbsp;Minute. Ob sich SmartRail lohnt, ist mit diesen Daten offen.
+- [ ] „Stimmt. Ohne null im Intervall ist die Wirkung auch praktisch bedeutsam.“
+  - Das denken viele. Der Haken: „Null ist nicht drin“ ist das Ja-Nein-Urteil aus Workshop&nbsp;01 in anderer Verpackung. Ob eine Wirkung praktisch zählt, zeigt erst der Vergleich mit der Mindestwirkung.
+- [x] „Zu den Daten passen auch Werte unter 1&nbsp;Minute. Ob es sich lohnt, ist offen.“
+  - Genau. Dass null nicht enthalten ist, heißt nur: „Gar keine Wirkung“ passt schlecht zu den Daten. Zu den Daten passen aber auch 0,2 oder 0,5&nbsp;Minuten, und das liegt unter der Mindestwirkung von 1&nbsp;Minute.
+- [ ] „Stimmt. Der Messwert von 2,5&nbsp;Minuten liegt ja klar über der Mindestwirkung.“
+  - Naheliegend, aber der Messwert ist nur die Mitte des Intervalls. Das Intervall reicht bis 0,2&nbsp;Minuten hinunter, also unter die Mindestwirkung.
+- [ ] „Das Intervall ist so breit. SmartRail wirkt also wohl gar nicht.“
+  - Verständlich, denn das Intervall ist wirklich breit. Breit heißt aber nicht „keine Wirkung“, sondern „noch unsicher“. Werte von 0,2 bis 4,8&nbsp;Minuten passen alle zu den Daten, auch große Ersparnisse.
 :::
 
-**Frage 3.** Richtig oder falsch: „Der wahre Wert liegt mit 95&nbsp;Prozent Wahrscheinlichkeit in diesem einen Intervall.“
+::: {.ws-frage}
+**Frage 3.** Bei 110&nbsp;Fahrten zeigt die App das [95-%-Konfidenzintervall]{.text-nowrap} von 1,00 bis 4,00&nbsp;Minuten. Was bedeuten die 95&nbsp;Prozent?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Streng genommen falsch. Die 95&nbsp;Prozent beschreiben das Verfahren: Von vielen so berechneten Intervallen enthalten etwa 95 von 100 den wahren Wert. Ob dieses eine dazugehört, weißt du nicht. Eine Wahrscheinlichkeit für den wahren Wert selbst liefert erst die bayesianische Statistik in Workshop&nbsp;03.
+- [x] Bei vielen Wiederholungen enthalten etwa 95 von 100 so berechneten Intervallen den wahren Wert.
+  - Genau. Die 95&nbsp;Prozent sind eine Eigenschaft des Verfahrens. Ob dieses eine Intervall zu den 95 gehört, weißt du nicht. Eine Wahrscheinlichkeit für den wahren Wert selbst liefert erst die bayesianische Statistik in Workshop&nbsp;03.
+- [ ] Mit einer Wahrscheinlichkeit von 95&nbsp;Prozent liegt der wahre Wert zwischen 1,00 und 4,00&nbsp;Minuten.
+  - Das denken viele, und es klingt sehr ähnlich. Streng genommen beschreiben die 95&nbsp;Prozent aber das Verfahren, nicht dieses eine Intervall. Ob es den wahren Wert enthält, weißt du nicht.
+- [ ] Von 100 einzelnen Fahrten sparen etwa 95 zwischen 1,00 und 4,00&nbsp;Minuten.
+  - Naheliegend, aber das Intervall beschreibt die mittlere Ersparnis, nicht die einzelnen Fahrten. Einzelne Fahrten streuen mit 8&nbsp;Minuten Standardabweichung viel stärker.
 :::
 :::
 

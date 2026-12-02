@@ -260,22 +260,37 @@ app = App(app_ui, server)
 ## Prüfe dich
 
 ::: {.ws-pruefe}
-**Frage 1.** Zwei Umfragen kommen zum gleichen Mittelwert. Eine hat 50 Befragte, die andere 5.000. Welcher vertraust du mehr? Und woran könnte auch die große scheitern?
+::: {.ws-frage}
+**Frage 1.** Zwei Umfragen kommen zum gleichen Mittelwert. Eine hat 50&nbsp;Befragte, die andere 5.000. Welche Aussage stimmt?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Der großen, denn ihr Ergebnis schwankt weniger durch Zufall. Scheitern kann sie trotzdem, wenn die Befragten einseitig ausgewählt sind. Dann ist sie groß, aber nicht repräsentativ.
+- [ ] Der großen Umfrage kannst du in jedem Fall trauen, denn bei 5.000&nbsp;Befragten gleicht sich alles aus.
+  - Das denken viele. Der Haken: Viele Befragte gleichen nur den Zufall aus. Sind sie einseitig ausgewählt, bleibt auch die große Umfrage einseitig, wie die Kelle aus dem nicht umgerührten Topf.
+- [ ] Beiden Umfragen kannst du gleich viel trauen, denn sie kommen zum selben Mittelwert.
+  - Naheliegend, weil das Ergebnis gleich ist. Bei 50&nbsp;Befragten schwankt der Mittelwert aber viel stärker, wie bei den kleinen Studien in der App. Dass er hier gleich ausfällt, kann Zufall sein.
+- [x] Der großen Umfrage kannst du eher trauen, solange ihre Befragten nicht einseitig ausgewählt sind.
+  - Genau. Ihr Ergebnis schwankt weniger durch Zufall. Scheitern kann sie trotzdem, wenn die Befragten einseitig ausgewählt sind. Dann ist sie groß, aber nicht repräsentativ.
 :::
 
-**Frage 2.** Ein Team wertet 5.000 SmartRail-Fahrten aus. Alle stammen von einer einzigen Strecke und aus einem Sommermonat. Stell dir das Histogramm vieler solcher Studien vor: Wie breit wäre es, und wo läge seine Mitte?
+::: {.ws-frage}
+**Frage 2.** Ein Team wertet 5.000 SmartRail-Fahrten aus. Alle stammen von einer einzigen Strecke und aus einem Sommermonat. Stell dir das Histogramm vieler solcher Studien vor. Wie sähe es aus?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Es wäre sehr schmal, denn bei 5.000&nbsp;Fahrten ist der Zufallsfehler winzig. Seine Mitte läge aber beim Durchschnitt dieser einen Strecke im Sommer, nicht unbedingt bei 2,5&nbsp;Minuten. Die Stichprobe ist groß, aber nicht repräsentativ für alle ICE-Fahrten. Mehr Fahrten derselben Art ändern daran nichts. Das ist der Löffel aus dem nicht umgerührten Topf.
+- [x] Sehr schmal, und seine Mitte läge beim Durchschnitt dieser einen Strecke im Sommer.
+  - Genau. Bei 5.000&nbsp;Fahrten ist der Zufallsfehler winzig. Die Stichprobe ist aber nicht repräsentativ für alle ICE-Fahrten, deshalb liegt die Mitte nicht unbedingt bei 2,5&nbsp;Minuten. Mehr Fahrten derselben Art ändern daran nichts. Das ist die große Kelle aus dem nicht umgerührten Topf.
+- [ ] Sehr schmal, und bei so vielen Fahrten läge seine Mitte sicher beim wahren Wert von 2,5&nbsp;Minuten.
+  - Das denken viele. Der Haken: Viele Fahrten derselben Art machen das Histogramm nur schmal. Seine Mitte bleibt beim Durchschnitt dieser einen Strecke im Sommer, und der kann von 2,5&nbsp;Minuten abweichen.
+- [ ] Sehr breit, denn eine einzige Strecke im Sommer steht nicht für alle ICE-Fahrten.
+  - Naheliegend, aber eine einseitige Auswahl macht das Histogramm nicht breiter, sie verschiebt es. Breit wird es bei wenigen Fahrten, und 5.000 sind sehr viele.
 :::
 
-**Frage 3.** Eine Studie mit 20&nbsp;Fahrten meldet: „SmartRail spart 6&nbsp;Minuten.“ Was kannst du daraus über den wahren Wert schließen?
+::: {.ws-frage}
+**Frage 3.** Eine einzelne Studie mit 20&nbsp;Fahrten meldet: „SmartRail spart 6&nbsp;Minuten.“ Wie viel verrät dir das über den wahren Wert?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Wenig. In der App lagen bei 20&nbsp;Fahrten die Ergebnisse zwischen −2,7 und 6,7&nbsp;Minuten, obwohl der wahre Wert 2,5&nbsp;Minuten war. Ein Ergebnis von 6&nbsp;Minuten passt also auch zu einem viel kleineren wahren Wert.
+- [ ] Viel. Schon bei 20&nbsp;Fahrten gleicht sich der Zufall aus, der wahre Wert liegt also nahe bei 6&nbsp;Minuten.
+  - Das denken viele. Der Haken: 20&nbsp;Fahrten sind zu wenige, damit sich der Zufall ausgleicht. In der App streuen die 100&nbsp;Studien bei 20&nbsp;Fahrten über mehr als 9&nbsp;Minuten.
+- [ ] Nichts. Eine Studie mit nur 20&nbsp;Fahrten ist wertlos, ihr Ergebnis sagt gar nichts über den wahren Wert.
+  - Fast. Wenig ist aber nicht nichts. Auch 20&nbsp;Fahrten grenzen den wahren Wert ein, nur grob. Mit mehr Fahrten wird die Eingrenzung schärfer.
+- [x] Wenig. Bei 20&nbsp;Fahrten passt ein Ergebnis von 6&nbsp;Minuten auch zu einem viel kleineren wahren Wert.
+  - Genau. In der App lagen bei 20&nbsp;Fahrten die Ergebnisse zwischen −2,7 und 6,7&nbsp;Minuten, obwohl der wahre Wert 2,5&nbsp;Minuten war. Eine einzelne kleine Studie kann also weit danebenliegen.
 :::
 :::
 

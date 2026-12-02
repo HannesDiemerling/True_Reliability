@@ -254,22 +254,39 @@ app = App(app_ui, server)
 ## Prüfe dich
 
 ::: {.ws-pruefe}
-**Frage 1.** Eine App gegen Schlafprobleme wird acht Wochen getestet. Von 200 Personen füllen 90 den Abschlussfragebogen aus. Bei ihnen hat sich der Schlaf klar verbessert. Was musst du wissen, bevor du dem Ergebnis traust?
+::: {.ws-frage}
+**Frage 1.** Eine App gegen Schlafprobleme wird acht Wochen getestet. Von 200&nbsp;Personen füllen 90 den Abschlussfragebogen aus. Bei ihnen hat sich der Schlaf klar verbessert. Welche Aussage über die 90 stimmt?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Wer ausgestiegen ist und warum. Hören vor allem Menschen auf, denen die App nicht hilft, ist das Ergebnis geschönt. Die 90 stehen dann nicht mehr für alle 200.
+- [ ] Sie stehen sicher für alle 200, denn zu Beginn wurden alle Teilnehmenden zufällig ausgewählt.
+  - Naheliegend, aber eine gut gemischte Stichprobe kann unterwegs einseitig werden. Entscheidend ist, wer am Ende noch dabei ist.
+- [x] Sie stehen nur dann für alle 200, wenn das Aussteigen nichts mit dem Schlaf zu tun hat.
+  - Genau. Deshalb musst du wissen, wer ausgestiegen ist und warum. Hören vor allem Menschen auf, denen die App nicht hilft, ist das Ergebnis geschönt. Die 90 stehen dann nicht mehr für alle 200.
+- [ ] Sie stehen sicher nicht für alle 200, denn weniger als die Hälfte hat den Fragebogen ausgefüllt.
+  - Naheliegend, weil so viel fehlt. Entscheidend ist aber nicht der Anteil, sondern der Grund. Fehlen die übrigen 110 rein zufällig, stehen die 90 weiter für alle, nur mit mehr Zufallsfehler.
+- [ ] Sie stehen für alle 200, denn jede einzelne Angabe im Fragebogen wurde sauber erfasst.
+  - Saubere Messwerte sind wichtig, sie retten aber keine einseitige Auswahl. Wie in der App gilt: Jeder einzelne Wert stimmt, und trotzdem stimmt der Durchschnitt nicht.
 :::
 
+::: {.ws-frage}
 **Frage 2.** Eine Kollegin sagt: „Uns fehlen 30 der 100&nbsp;Fahrten. Aber 70&nbsp;Fahrten sind immer noch viele.“ Was antwortest du?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Die Menge ist nicht das Problem. Entscheidend ist, warum die 30 fehlen. Fehlen sie zufällig, wird die Schätzung nur etwas ungenauer. Fehlen sie, weil die Fahrt schwierig war, ist das Ergebnis geschönt, egal wie viele Fahrten übrig bleiben.
+- [ ] „Stimmt. Mit 70&nbsp;Fahrten ist der Zufallsfehler klein, also passt auch der Durchschnitt.“
+  - Das denken viele. Der Haken: 70&nbsp;Fahrten schützen nur vor dem Zufall. In der App bleiben bei Regler&nbsp;7 noch 69&nbsp;Fahrten, und ihr Durchschnitt liegt bei 3,2 statt 2,5&nbsp;Minuten.
+- [x] „Die Menge ist nicht das Problem. Entscheidend ist, warum die 30&nbsp;Fahrten fehlen.“
+  - Genau. Fehlen sie zufällig, wird die Schätzung nur etwas ungenauer. Fehlen sie, weil die Fahrt schwierig war, ist das Ergebnis geschönt, egal wie viele Fahrten übrig bleiben.
+- [ ] „Stimmt nicht. Ab 30&nbsp;Prozent fehlender Daten ist jede Auswertung unbrauchbar.“
+  - Naheliegend, aber eine feste Grenze gibt es nicht. 30 zufällig fehlende Fahrten kosten nur etwas Genauigkeit. Und schon 10 fehlende Fahrten können schaden, wenn es die schwierigen sind.
 :::
 
+::: {.ws-frage}
 **Frage 3.** Stelle den Regler auf 9. Es fehlen nur 10&nbsp;Fahrten, und trotzdem steigt der Durchschnitt von 2,5 auf 2,8&nbsp;Minuten. Warum genügen so wenige?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Weil genau die Fahrten fehlen, die am wenigsten sparen. Zehn zufällig fehlende Fahrten hätten den Durchschnitt kaum bewegt. Es kommt nicht darauf an, wie viele fehlen, sondern welche.
+- [ ] Mit 90 statt 100&nbsp;Fahrten schwankt der Durchschnitt stärker, und hier schwankt er nach oben.
+  - Naheliegend, aber 10&nbsp;Fahrten weniger ändern den Zufallsfehler kaum. Zehn zufällig gestrichene Fahrten hätten den Durchschnitt fast nicht bewegt.
+- [ ] Beim Ausfiltern werden die übrigen Fahrten neu berechnet und fallen dadurch höher aus.
+  - Das denken viele. Der Haken: Kein Messwert ändert sich. Jeder Punkt in der App bleibt, wo er war, nur die Auswahl ist eine andere.
+- [x] Es fehlen die schwierigsten Fahrten, und gerade bei ihnen spart SmartRail nur wenig.
+  - Genau. Die zehn fehlenden Fahrten sparen im Schnitt nur 0,1&nbsp;Minuten. Zehn zufällig fehlende Fahrten hätten den Durchschnitt kaum bewegt. Es kommt nicht darauf an, wie viele fehlen, sondern welche.
 :::
 :::
 

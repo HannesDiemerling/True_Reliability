@@ -353,22 +353,41 @@ Die 32&nbsp;Prozent liegen unter den 61&nbsp;Prozent von Simmons et al., weil do
 ## Prüfe dich
 
 ::: {.ws-pruefe}
-**Frage 1.** Richtig oder falsch: p-Hacking setzt voraus, dass jemand bewusst betrügt.
+::: {.ws-frage}
+**Frage 1.** Welche Aussage über p-Hacking stimmt?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Falsch. Es genügt, mehrere vernünftig wirkende Auswertungen zu probieren und die schönste zu berichten. Jede einzelne Entscheidung lässt sich begründen. Täuschend ist erst, dass die Wahl vom Ergebnis abhing.
+- [ ] Es setzt voraus, dass jemand Messwerte fälscht oder nachträglich verändert.
+  - Naheliegend, aber im Beispiel hat niemand eine Zahl gefälscht. Der „Effekt“ entstand allein dadurch, welche Fahrten am Ende zählten.
+- [ ] Es setzt voraus, dass jemand bewusst täuschen will. Ohne Absicht bleibt es harmlos.
+  - Das denken viele. Der Haken: Auch ohne Absicht wächst mit jedem probierten Pfad die Chance auf einen Zufallstreffer. In der App führen 2 von 24&nbsp;Pfaden unter 0.05, obwohl der wahre Effekt null ist.
+- [x] Es genügt, mehrere vertretbare Auswertungen zu probieren und nur die schönste zu berichten.
+  - Genau. Jede einzelne Entscheidung lässt sich begründen. Täuschend ist erst, dass die Wahl vom Ergebnis abhing.
+- [ ] Es kommt nur bei kleinen Datensätzen vor. Bei vielen Daten verhindert die Menge Zufallstreffer.
+  - Eine verständliche Hoffnung. Die Schwelle 0.05 lässt aber bei jeder Stichprobengröße etwa 5 von 100 Auswertungen ohne echten Effekt durch. Wer viele Pfade probiert, kann also auch in großen Datensätzen einen Zufallstreffer finden.
 :::
 
-**Frage 2.** Ein Team berichtet: „An trockenen Werktagen senkt SmartRail die Verspätung im Berufsverkehr signifikant.“ Welche Fragen stellst du?
+::: {.ws-frage}
+**Frage 2.** Ein Team berichtet: „An trockenen Werktagen senkt SmartRail die Verspätung im Berufsverkehr signifikant.“ Welche Nachfrage zeigt dir am ehesten, ob hier p-Hacking im Spiel sein könnte?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Stand diese Auswahl schon fest, bevor die Daten da waren? Was kam bei allen Fahrten heraus? Wie viele andere Auswertungen wurden probiert? Und wie viele Fahrten blieben am Ende übrig?
+- [ ] Liegt der p-Wert deutlich unter 0.05 oder nur knapp darunter?
+  - Naheliegend, aber auch ein sehr kleiner p-Wert kann ein Zufallstreffer sein. In der App führt ein Pfad sogar zu p&nbsp;=&nbsp;0.016, obwohl SmartRail auf dieser Strecke nichts bringt.
+- [x] Stand diese Auswahl der Fahrten fest, bevor die Daten da waren?
+  - Genau. Wurde sie erst nach dem Blick in die Daten getroffen, kann das Ergebnis sie bestimmt haben. Frag auch: Was kam bei allen Fahrten heraus? Wie viele andere Auswertungen wurden probiert? Und wie viele Fahrten blieben am Ende übrig?
+- [ ] Wurden die Verspätungen mit genauen, geeichten Geräten gemessen?
+  - Genaue Messungen sind wichtig, gegen p-Hacking schützen sie aber nicht. Im Beispiel stimmte jeder Messwert, und trotzdem entstand ein „Effekt“.
 :::
 
-**Frage 3.** Was hat p-Hacking mit Repräsentativität zu tun?
+::: {.ws-frage}
+**Frage 3.** Nach drei Filtern sind im Beispiel von 120&nbsp;Fahrten noch 21 übrig. Was folgt daraus für die Repräsentativität?
 
-::: {.callout-note collapse="true" title="Lösung"}
-Jeder Filter verändert, wofür die Stichprobe steht. Nach drei Filtern beschreiben 21&nbsp;Fahrten nur noch trockene Werktage im Berufsverkehr. Wie in Kapitel&nbsp;2 fehlt ein Teil der Daten. Der Unterschied: Hier hat das gewünschte Ergebnis mitentschieden, welcher Teil fehlt.
+- [ ] Nichts, denn die Fahrten kamen zu Beginn zufällig in die Studie, und das bleibt so.
+  - Naheliegend, aber wie in Kapitel&nbsp;2 kann eine gut gemischte Stichprobe unterwegs einseitig werden. Jeder Filter verändert, wofür die übrigen Fahrten stehen.
+- [x] Die 21 stehen nur noch für einen Ausschnitt, den das Wunschergebnis mit ausgewählt hat.
+  - Genau. Nach drei Filtern beschreiben die 21&nbsp;Fahrten nur noch trockene Werktage im Berufsverkehr. Wie in Kapitel&nbsp;2 fehlt ein Teil der Daten. Der Unterschied: Hier hat das gewünschte Ergebnis mitentschieden, welcher Teil fehlt.
+- [ ] Die 21 stehen weiter für alle Fahrten, sie liefern nur ein ungenaueres Ergebnis.
+  - Fast. Ungenauer wird es auch. Vor allem aber beschreiben 21&nbsp;Fahrten nach drei Filtern nur noch trockene Werktage im Berufsverkehr, nicht mehr alle Fahrten auf der Strecke.
+- [ ] Die Filter machen die Stichprobe repräsentativer, weil störende Fahrten herausfallen.
+  - Das denken viele. Der Haken: Auch Regentage und Wochenenden gehören zu den Fahrten auf der Strecke. Wer sie herausnimmt, beschreibt einen kleineren Ausschnitt, nicht das Ganze genauer.
 :::
 :::
 
