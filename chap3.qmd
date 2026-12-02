@@ -374,7 +374,7 @@ Die 32&nbsp;Prozent liegen unter den 61&nbsp;Prozent von Simmons et al., weil do
 - [x] Stand diese Auswahl der Fahrten fest, bevor die Daten da waren?
   - Genau. Wurde sie erst nach dem Blick in die Daten getroffen, kann das Ergebnis sie bestimmt haben. Frag auch: Was kam bei allen Fahrten heraus? Wie viele andere Auswertungen wurden probiert? Und wie viele Fahrten blieben am Ende übrig?
 - [ ] Wurden die Verspätungen mit genauen, geeichten Geräten gemessen?
-  - Genaue Messungen sind wichtig, gegen p-Hacking schützen sie aber nicht. Im Beispiel stimmte jeder Messwert, und trotzdem entstand ein „Effekt“.
+  - Naheliegend, denn genaue Messungen sind wichtig. Gegen p-Hacking schützen sie aber nicht. Im Beispiel stimmte jeder Messwert, und trotzdem entstand ein „Effekt“.
 :::
 
 ::: {.ws-frage}

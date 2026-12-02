@@ -280,11 +280,11 @@ Das klappt so glatt nur, weil der Messwert in der App fest bei 2,5&nbsp;Minuten 
 ::: {.ws-frage}
 **Frage 2.** Ein Intervall reicht von 0,2 bis 4,8&nbsp;Minuten. Jemand sagt: „Null ist nicht drin, also lohnt sich SmartRail.“ Was entgegnest du?
 
-- [ ] „Stimmt. Ohne null im Intervall ist die Wirkung auch praktisch bedeutsam.“
+- [ ] „Ja. Ohne null im Intervall ist die Wirkung auch praktisch bedeutsam.“
   - Das denken viele. Der Haken: „Null ist nicht drin“ ist das Ja-Nein-Urteil aus Workshop&nbsp;01 in anderer Verpackung. Ob eine Wirkung praktisch zählt, zeigt erst der Vergleich mit der Mindestwirkung.
 - [x] „Zu den Daten passen auch Werte unter 1&nbsp;Minute. Ob es sich lohnt, ist offen.“
   - Genau. Dass null nicht enthalten ist, heißt nur: „Gar keine Wirkung“ passt schlecht zu den Daten. Zu den Daten passen aber auch 0,2 oder 0,5&nbsp;Minuten, und das liegt unter der Mindestwirkung von 1&nbsp;Minute.
-- [ ] „Stimmt. Der Messwert von 2,5&nbsp;Minuten liegt ja klar über der Mindestwirkung.“
+- [ ] „Einverstanden. Der Messwert von 2,5&nbsp;Minuten liegt klar über der Mindestwirkung.“
   - Naheliegend, aber der Messwert ist nur die Mitte des Intervalls. Das Intervall reicht bis 0,2&nbsp;Minuten hinunter, also unter die Mindestwirkung.
 - [ ] „Das Intervall ist so breit. SmartRail wirkt also wohl gar nicht.“
   - Verständlich, denn das Intervall ist wirklich breit. Breit heißt aber nicht „keine Wirkung“, sondern „noch unsicher“. Werte von 0,2 bis 4,8&nbsp;Minuten passen alle zu den Daten, auch große Ersparnisse.

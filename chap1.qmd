@@ -263,16 +263,16 @@ app = App(app_ui, server)
 ::: {.ws-frage}
 **Frage 1.** Zwei Umfragen kommen zum gleichen Mittelwert. Eine hat 50&nbsp;Befragte, die andere 5.000. Welche Aussage stimmt?
 
-- [ ] Der großen Umfrage kannst du in jedem Fall trauen, denn bei 5.000&nbsp;Befragten gleicht sich alles aus.
+- [ ] Der großen Umfrage kannst du eher trauen, solange sie mindestens 1.000&nbsp;Befragte hat, denn dann gleicht sich alles aus.
   - Das denken viele. Der Haken: Viele Befragte gleichen nur den Zufall aus. Sind sie einseitig ausgewählt, bleibt auch die große Umfrage einseitig, wie die Kelle aus dem nicht umgerührten Topf.
-- [ ] Beiden Umfragen kannst du gleich viel trauen, denn sie kommen zum selben Mittelwert.
+- [ ] Beiden Umfragen kannst du gleich viel trauen, solange beide zufällig ausgewählt sind, denn der Mittelwert ist derselbe.
   - Naheliegend, weil das Ergebnis gleich ist. Bei 50&nbsp;Befragten schwankt der Mittelwert aber viel stärker, wie bei den kleinen Studien in der App. Dass er hier gleich ausfällt, kann Zufall sein.
 - [x] Der großen Umfrage kannst du eher trauen, solange ihre Befragten nicht einseitig ausgewählt sind.
   - Genau. Ihr Ergebnis schwankt weniger durch Zufall. Scheitern kann sie trotzdem, wenn die Befragten einseitig ausgewählt sind. Dann ist sie groß, aber nicht repräsentativ.
 :::
 
 ::: {.ws-frage}
-**Frage 2.** Ein Team wertet 5.000 SmartRail-Fahrten aus. Alle stammen von einer einzigen Strecke und aus einem Sommermonat. Stell dir das Histogramm vieler solcher Studien vor. Wie sähe es aus?
+**Frage 2.** Ein Team wertet 5.000 SmartRail-Fahrten aus. Alle stammen von derselben Strecke und aus demselben Sommermonat. Stell dir vor, viele Teams wiederholen genau diese Studie, jedes mit anderen 5.000&nbsp;Fahrten dieser Strecke in diesem Monat. Wie sähe das Histogramm ihrer Ergebnisse aus?
 
 - [x] Sehr schmal, und seine Mitte läge beim Durchschnitt dieser einen Strecke im Sommer.
   - Genau. Bei 5.000&nbsp;Fahrten ist der Zufallsfehler winzig. Die Stichprobe ist aber nicht repräsentativ für alle ICE-Fahrten, deshalb liegt die Mitte nicht unbedingt bei 2,5&nbsp;Minuten. Mehr Fahrten derselben Art ändern daran nichts. Das ist die große Kelle aus dem nicht umgerührten Topf.
