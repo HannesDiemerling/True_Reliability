@@ -26,6 +26,8 @@ Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schä
 Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5&nbsp;Minuten plus und minus 1,5&nbsp;Minuten ergibt das Intervall von 1,0 bis 4,0&nbsp;Minuten.
 :::
 
+Die App in diesem Kapitel rechnet immer mit dem Faktor 1,96. Bei wenigen Fahrten wäre der genaue Faktor etwas größer (bei 10&nbsp;Fahrten 2,26) und das Intervall etwas breiter, an der Aussage des Kapitels ändert das nichts.
+
 In diesem Kapitel nutzen wir das Konfidenzintervall. Sein bayesianisches Gegenstück, das Glaubwürdigkeitsintervall, lernst du in Workshop&nbsp;03 kennen. Die beiden sehen ähnlich aus, beantworten aber nicht dieselbe Frage.
 
 Wie liest du ein Intervall? Nicht mit der Frage „Ist null enthalten?“. Das wäre wieder das Ja-Nein-Urteil aus Workshop&nbsp;01, nur in anderer Verpackung. **Frag stattdessen: Welche Werte passen zu den Daten, und was würde jeder davon praktisch bedeuten?** Dafür brauchst du einen Maßstab aus der Sache: die kleinste Wirkung, die sich lohnt.
