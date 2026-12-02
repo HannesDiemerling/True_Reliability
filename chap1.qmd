@@ -289,6 +289,6 @@ Im nächsten Kapitel siehst du, wie eine Stichprobe einseitig wird, obwohl sie g
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="https://hannesdiemerling.github.io/Beyond_Significance/"><span class="wnav-dir">Zurück</span><span class="wnav-sub">Workshop&nbsp;01&nbsp;·&nbsp;Beyond Significance</span></a>
-  <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Alle Workshops</span></a>
+  <a class="wnav-hub" href="index.html#die-kapitel"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Kapitelübersicht</span></a>
   <a class="wnav-next" href="chap2.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">2&nbsp;·&nbsp;Verzerrung durch Dropouts und Missings</span></a>
 </nav>

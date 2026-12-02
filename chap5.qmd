@@ -305,6 +305,6 @@ Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei viel
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap4.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">4&nbsp;·&nbsp;Schätzgenauigkeit und tolerierbarer Fehler</span></a>
-  <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Alle Workshops</span></a>
+  <a class="wnav-hub" href="index.html#die-kapitel"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Kapitelübersicht</span></a>
   <a class="wnav-next" href="https://hannesdiemerling.github.io/Thinking_Bayesian/"><span class="wnav-dir">Weiter</span><span class="wnav-sub">Workshop&nbsp;03&nbsp;·&nbsp;Denke Bayesianisch</span></a>
 </nav>
