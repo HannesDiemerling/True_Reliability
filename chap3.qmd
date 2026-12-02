@@ -280,7 +280,7 @@ def server(input, output, session):
         mittel_alt = ALT[m_alt].mean()
         mittel_sr = SR[m_sr].mean()
         ax.plot([0.7, 1.3], [mittel_alt, mittel_alt], color=CORAL, linewidth=3,
-                label="Mittelwert der ausgewerteten")
+                label="Mittelwert der ausgewerteten Fahrten")
         ax.plot([1.7, 2.3], [mittel_sr, mittel_sr], color=CORAL, linewidth=3)
 
         ax.set_xlim(0.4, 2.6)

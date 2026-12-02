@@ -203,10 +203,12 @@ def server(input, output, session):
                    edgecolor=GRAU, linewidth=1.2, label="Fahrt fehlt in der Auswertung")
         ax.scatter(KOMPLEX[bleibt], ERSPARNIS[bleibt], s=42, color=NAVY,
                    label="Fahrt wird ausgewertet")
-        ax.axhline(WAHR, color=TEAL, linestyle="dashed", linewidth=2,
+        # Die Korallenlinie liegt unten, die gestrichelte Teal-Linie mit weiten
+        # Lücken darüber. So sind im Startzustand (beide bei 2,5) beide zu sehen.
+        ax.axhline(WAHR, color=TEAL, linestyle=(0, (4, 3)), linewidth=2, zorder=3,
                    label="Durchschnitt aller 100 Fahrten")
-        ax.axhline(mittel, color=CORAL, linewidth=2.5,
-                   label="Durchschnitt der ausgewerteten")
+        ax.axhline(mittel, color=CORAL, linewidth=3, zorder=2,
+                   label="Durchschnitt der ausgewerteten Fahrten")
 
         ax.set_xlim(0.5, 10.5)
         ax.set_ylim(-4, 9)
@@ -240,7 +242,7 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Alle 100 Fahrten zusammen ergeben 2,5 Minuten. Beide Linien liegen aufeinander.
+**Schritt 1.** Alle 100 Fahrten zusammen ergeben 2,5 Minuten. Beide Linien liegen aufeinander: Die gestrichelte liegt genau auf der durchgezogenen.
 
 **Schritt 2.** Bei 7 bleiben 69 Fahrten, ihr Durchschnitt ist 3,2 Minuten. Bei 4 bleiben 41 Fahrten, ihr Durchschnitt ist 4,2 Minuten.
 
