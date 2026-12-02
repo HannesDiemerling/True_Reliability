@@ -39,7 +39,7 @@ Warum ist das ein Problem? Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5
 Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Dieser Irrtum heißt auch Alpha-Fehler. Die Schwelle 0.05 soll dafür sorgen, dass er nur in etwa 5 von 100 Studien ohne echten Effekt vorkommt. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt.
 :::
 
-Simmons et al. (2011) haben simuliert, was passiert, wenn vier übliche Freiheiten der Auswertung zusammenkommen: Die Rate falsch-positiver Ergebnisse stieg von den vorgesehenen 5 Prozent auf rund 61 Prozent. Die vollständige Quelle steht in der [Literaturliste von Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/literatur/).
+Simmons et al. (2011) haben simuliert, was passiert, wenn vier übliche Freiheiten der Auswertung zusammenkommen: Die Rate falsch-positiver Ergebnisse stieg von den vorgesehenen 5 Prozent auf rund 61 Prozent. Die vollständige Quelle steht in der [Literaturliste von [Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/literatur/).
 
 Was schützt davor? Die Auswertung festlegen, bevor die Daten da sind.
 

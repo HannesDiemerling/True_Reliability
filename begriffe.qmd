@@ -30,7 +30,8 @@ Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzin
 Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App von Kapitel 1 zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten. (Kapitel 1)
 :::
 
-::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
+::: {.callout-note}
+## Begriff: [95-%-Konfidenzintervall]{.text-nowrap}
 Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten. (Kapitel 5)
 :::
 
@@ -62,7 +63,8 @@ Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefe
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten. (Kapitel 1)
 :::
 
-::: {.callout-note title="Begriff: Schätzfehler an der 95-%-Grenze"}
+::: {.callout-note}
+## Begriff: Schätzfehler an der [95-%-Grenze]{.text-nowrap}
 So weit liegt der Durchschnitt einer Studie in etwa 95 von 100 Fällen höchstens neben dem wahren Wert: 1,96 Standardfehler. Das ist keine Obergrenze. In etwa 5 von 100 Studien liegt die Schätzung weiter daneben. Beispiel: Bei 110 Fahrten und einer Standardabweichung von 8 Minuten sind es 1,5 Minuten. (Kapitel 4)
 :::
 
@@ -102,16 +104,16 @@ Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und 
 | $\bar{x}$ | Mittelwert | Durchschnitt der gemessenen Werte, hier die im Schnitt eingesparten Minuten. | 1, 5 |
 | $s$ | Standardabweichung | Wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. | 1, 4, 5 |
 | $SE = \frac{s}{\sqrt{n}}$ | Standardfehler | Wie stark ein Durchschnitt von Studie zu Studie schwankt. | 4, 5 |
-| $\text{1,96} \cdot \frac{s}{\sqrt{n}}$ | Schätzfehler an der 95-%-Grenze | So weit liegt der Durchschnitt in etwa 95 von 100 Studien höchstens neben dem wahren Wert. | 4 |
+| $\text{1,96} \cdot \frac{s}{\sqrt{n}}$ | Schätzfehler an der [95-%-Grenze]{.text-nowrap} | So weit liegt der Durchschnitt in etwa 95 von 100 Studien höchstens neben dem wahren Wert. | 4 |
 | $n = \left(\frac{\text{1,96} \cdot s}{E}\right)^2$ | Nötige Stichprobengröße | Dieselbe Formel, nach $n$ umgestellt: so viele Messungen braucht der tolerierbare Fehler $E$. Das Ergebnis wird aufgerundet. | 4 |
-| $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$ | 95-%-Konfidenzintervall | Messwert mit Spanne: die Werte, die zu den Daten passen. | 5 |
+| $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$ | [95-%-Konfidenzintervall]{.text-nowrap} | Messwert mit Spanne: die Werte, die zu den Daten passen. | 5 |
 | $p$ | p-Wert | Wie wahrscheinlich ein mindestens so großer Unterschied wäre, wenn es keinen Effekt gäbe. | 3 |
 
 Zur Schreibweise: p-Werte stehen in diesem Workshop nach der Fachkonvention mit Punkt (p = 0.041). Alle anderen Zahlen stehen mit Komma (2,5 Minuten).
 
 ## Mehr Begriffe
 
-Weitere Begriffe aus allen drei Workshops erklärt das [Glossar von Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/).
+Weitere Begriffe aus allen drei Workshops erklärt das [Glossar von [Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/).
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="index.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">Start</span></a>

@@ -21,7 +21,8 @@ Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefe
 
 Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schätzfehler aus Kapitel 4, einmal nach unten und einmal nach oben abgetragen. So entsteht das Konfidenzintervall.
 
-::: {.callout-note title="Begriff: 95-%-Konfidenzintervall"}
+::: {.callout-note}
+## Begriff: [95-%-Konfidenzintervall]{.text-nowrap}
 Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
 :::
 
@@ -298,7 +299,7 @@ Alle Begriffe und Formeln findest du zum Nachschlagen unter [Begriffe und Formel
 
 ## Wie es weitergeht
 
-Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop 03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/).
+Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop 03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [[Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/).
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap4.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">4 · Schätzgenauigkeit und tolerierbarer Fehler</span></a>
