@@ -3,7 +3,7 @@ pagetitle: "Start"
 ---
 
 ::: {.ws-hero}
-[Workshop 02 · Methodik]{.ws-eyebrow}
+[Workshop&nbsp;02&nbsp;·&nbsp;Methodik]{.ws-eyebrow}
 
 # Repräsentativität & Stichprobengröße
 
@@ -24,25 +24,25 @@ Du kannst nicht alle Fahrten messen. Also misst du einige und schließt von ihne
 
 Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich das Ergebnis einer Studie ist und wann es auch für alle gilt, die nicht untersucht wurden. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn in einer begleiteten Veranstaltung, stimmt die Kursleitung das Vorgehen mit dir ab.
 
-Vorwissen brauchst du kaum. Kapitel 3 nutzt den p-Wert und das Wort „signifikant“. Beides erklärt [Workshop 01](https://hannesdiemerling.github.io/Beyond_Significance/), eine Kurzfassung steht im Kapitel selbst. Alle Fachbegriffe findest du außerdem unter [Begriffe und Formeln](begriffe.qmd).
+Vorwissen brauchst du kaum. Kapitel 3 nutzt den p-Wert und das Wort „signifikant“. Beides erklärt [Workshop&nbsp;01](https://hannesdiemerling.github.io/Beyond_Significance/), eine Kurzfassung steht im Kapitel selbst. Alle Fachbegriffe findest du außerdem unter [Begriffe und Formeln](begriffe.qmd).
 
 ## So funktioniert der Workshop
 
 ::: {.ws-steps}
 ::: {}
-**1 · Lesen**
+**1&nbsp;·&nbsp;Lesen**
 
 Jedes Kapitel beginnt mit einer kurzen Erklärung und einem Beispiel. Fachbegriffe stehen in kleinen Kästen.
 :::
 
 ::: {}
-**2 · Ausprobieren**
+**2&nbsp;·&nbsp;Ausprobieren**
 
 In einer App im Browser wendest du das Gelesene sofort an.
 :::
 
 ::: {}
-**3 · Prüfen**
+**3&nbsp;·&nbsp;Prüfen**
 
 Danach vergleichst du deine Beobachtung mit der Auflösung und beantwortest zwei bis drei Fragen.
 :::
@@ -75,13 +75,13 @@ Deine Rückmeldung hilft, diesen Workshop zu verbessern. Bei Fragen oder Anregun
 ## Die anderen Workshops
 
 ::: {.ws-more}
-- [Workshop 01 · Beyond Significance](https://hannesdiemerling.github.io/Beyond_Significance/) Effekte verstehen statt p-Werte ablesen
-- [Workshop 03 · Denke Bayesianisch](https://hannesdiemerling.github.io/Thinking_Bayesian/) Bayesianische Intuition aufbauen
+- [Workshop&nbsp;01&nbsp;·&nbsp;Beyond Significance](https://hannesdiemerling.github.io/Beyond_Significance/) Effekte verstehen statt p-Werte ablesen
+- [Workshop&nbsp;03&nbsp;·&nbsp;Denke Bayesianisch](https://hannesdiemerling.github.io/Thinking_Bayesian/) Bayesianische Intuition aufbauen
 - [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/) Alle Workshops, Methoden und Ressourcen im Überblick
 :::
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <span class="wnav-prev wnav-spacer"></span>
   <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Alle Workshops</span></a>
-  <a class="wnav-next" href="chap1.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">1 · Von der Stichprobe zur Population</span></a>
+  <a class="wnav-next" href="chap1.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">1&nbsp;·&nbsp;Von der Stichprobe zur Population</span></a>
 </nav>

@@ -289,7 +289,7 @@ Doppelte Genauigkeit kostet vierfache Daten. Deshalb legst du vor der Erhebung f
 Bisher hast du geplant. Im letzten Kapitel liegt das Ergebnis vor, und du lernst, es zusammen mit seiner Unsicherheit zu berichten.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
-  <a class="wnav-prev" href="chap3.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">3 · p-Hacking und falsch-positive Ergebnisse</span></a>
+  <a class="wnav-prev" href="chap3.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">3&nbsp;·&nbsp;p-Hacking und falsch-positive Ergebnisse</span></a>
   <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Alle Workshops</span></a>
-  <a class="wnav-next" href="chap5.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">5 · Unsicherheit quantifizieren</span></a>
+  <a class="wnav-next" href="chap5.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">5&nbsp;·&nbsp;Unsicherheit quantifizieren</span></a>
 </nav>

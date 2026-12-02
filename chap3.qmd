@@ -13,10 +13,10 @@ Kapitel 1 und 2 haben zwei Wege gezeigt, wie eine Stichprobe täuscht: durch Zuf
 
 ## Theorie: Viele Wege, ein Wunschergebnis
 
-Dieses Kapitel braucht zwei Begriffe aus Workshop 01.
+Dieses Kapitel braucht zwei Begriffe aus Workshop&nbsp;01.
 
 ::: {.callout-note title="Begriff: p-Wert und „signifikant“"}
-Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop 01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html).
+Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop&nbsp;01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html).
 :::
 
 Bei jeder Auswertung fallen viele kleine Entscheidungen. Welche Fahrten gelten als Ausreißer? Zählen alle Tage oder nur Werktage? Alle Züge oder nur der Berufsverkehr? Jede Entscheidung lässt sich begründen, so oder so.
@@ -369,7 +369,7 @@ Wer viele Auswertungen durchprobiert, findet irgendwann einen Zufallstreffer. Gl
 Der beste Schutz ist Planung: vorher festlegen, wie ausgewertet wird und wie viele Fahrten nötig sind. Damit kehren wir zur Frage aus Kapitel 1 zurück: Wie viele Daten sind genug? Kapitel 4 rechnet es aus.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
-  <a class="wnav-prev" href="chap2.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">2 · Verzerrung durch Dropouts und Missings</span></a>
+  <a class="wnav-prev" href="chap2.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">2&nbsp;·&nbsp;Verzerrung durch Dropouts und Missings</span></a>
   <a class="wnav-hub" href="https://hannesdiemerling.github.io/Frequent-Reformation/workshops/"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Alle Workshops</span></a>
-  <a class="wnav-next" href="chap4.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">4 · Schätzgenauigkeit und tolerierbarer Fehler</span></a>
+  <a class="wnav-next" href="chap4.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">4&nbsp;·&nbsp;Schätzgenauigkeit und tolerierbarer Fehler</span></a>
 </nav>

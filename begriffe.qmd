@@ -23,7 +23,7 @@ Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug s
 :::
 
 ::: {.callout-note title="Begriff: Glaubwürdigkeitsintervall"}
-Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Bei ihm darfst du sagen: Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem Bereich, wenn das Modell und das eingebrachte Vorwissen (der Prior) stimmen. Wie es entsteht, zeigt Workshop 03. (Kapitel 5)
+Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Bei ihm darfst du sagen: Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem Bereich, wenn das Modell und das eingebrachte Vorwissen (der Prior) stimmen. Wie es entsteht, zeigt Workshop&nbsp;03. (Kapitel 5)
 :::
 
 ::: {.callout-note title="Begriff: Histogramm"}
@@ -44,7 +44,7 @@ p-Hacking heißt: so lange an der Auswertung drehen, bis das Ergebnis signifikan
 :::
 
 ::: {.callout-note title="Begriff: p-Wert und „signifikant“"}
-Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop 01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html). (Kapitel 3)
+Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop&nbsp;01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html). (Kapitel 3)
 :::
 
 ::: {.callout-note title="Begriff: Population und Stichprobe"}
