@@ -26,25 +26,30 @@ website:
         href: https://hannesdiemerling.github.io/Frequent-Reformation/workshops/
   sidebar:
     style: "docked"
+    # Zwischen Nummer, Punkt und Titel stehen geschützte Leerzeichen (U+00A0),
+    # damit die Nummer nie allein am Zeilenende steht.
     contents:
       - text: "Start"
         href: index.qmd
-      - text: "1 · Von der Stichprobe zur Population"
+      - text: "1 · Von der Stichprobe zur Population"
         href: chap1.qmd
-      - text: "2 · Verzerrung durch Dropouts und Missings"
+      - text: "2 · Verzerrung durch Dropouts und Missings"
         href: chap2.qmd
-      - text: "3 · p-Hacking und falsch-positive Ergebnisse"
+      - text: "3 · p-Hacking und falsch-positive Ergebnisse"
         href: chap3.qmd
-      - text: "4 · Schätzgenauigkeit und tolerierbarer Fehler"
+      - text: "4 · Schätzgenauigkeit und tolerierbarer Fehler"
         href: chap4.qmd
-      - text: "5 · Unsicherheit quantifizieren"
+      - text: "5 · Unsicherheit quantifizieren"
         href: chap5.qmd
       - text: "Begriffe und Formeln"
         href: begriffe.qmd
   page-footer:
+    # Drei feste Zeilen. Jeder Trennpunkt ist mit &nbsp; an beide Nachbarn gebunden,
+    # so hängt er in keiner Breite allein am Zeilenende oder -anfang.
     center: |
-      Beyond p-values · in Trägerschaft der HMU Health and Medical University Erfurt · gefördert durch die VolkswagenStiftung<br>
-      [Impressum](https://hannesdiemerling.github.io/Frequent-Reformation/rechtliches/impressum/) · [Datenschutz](https://hannesdiemerling.github.io/Frequent-Reformation/rechtliches/datenschutz/) · Texte [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), Code MIT
+      [Beyond p-values]{.ws-nobr}&nbsp;·&nbsp;in Trägerschaft der HMU Health and Medical University Erfurt<br>
+      gefördert durch die VolkswagenStiftung<br>
+      [Impressum](https://hannesdiemerling.github.io/Frequent-Reformation/rechtliches/impressum/)&nbsp;·&nbsp;[Datenschutz](https://hannesdiemerling.github.io/Frequent-Reformation/rechtliches/datenschutz/)&nbsp;·&nbsp;Texte [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), Code MIT
 
 execute:
   enabled: false
