@@ -1,79 +1,117 @@
 ---
 title: "Begriffe und Formeln"
+# Die Seite erklärt die Begriffe selbst: keine Glossar-Tooltips (assets/glossar.js)
+body-classes: bp-ohne-tips
 ---
 
 Hier findest du die Fachbegriffe und Formeln dieses Workshops zum Nachschlagen. Die Erklärungen entsprechen denen in den Kapiteln. In Klammern steht, wo der Begriff zuerst vorkommt.
+
+**Alle Begriffe der drei Workshops** stehen im [Glossar von [Beyond p-values]{.text-nowrap} ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/){target="_blank" rel="noopener"} (öffnet in neuem Tab). Dieselben Erklärungen erscheinen in den Kapiteln, wenn du auf einen gepunktet unterstrichenen Begriff zeigst oder tippst. Jeder Kasten unten verweist auf seinen Eintrag dort.
 
 ## Begriffe von A bis Z
 
 ::: {.callout-note title="Begriff: Auswahlverzerrung"}
 Ein Ergebnis ist verzerrt, wenn die ausgewertete Gruppe anders zusammengesetzt ist als die Population. Die Abweichung ist dann kein Zufall, sie hat eine Richtung. Beispiel: Eine Umfrage zur Mensa, die nur in der Mensa ausliegt, erreicht niemanden, der dort nicht mehr isst. (Kapitel&nbsp;2)
+
+Im Glossar: [Auswahlverzerrung ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#auswahlverzerrung){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Dropout und Missings"}
 Ein Dropout ist ein Fall, der im Lauf der Studie ganz ausscheidet. Missings sind fehlende Werte: einzelne Messungen, die nicht vorliegen. Beispiel: Wer nach der zweiten Therapiesitzung nicht mehr kommt, ist ein Dropout. Wer im Fragebogen die Frage nach dem Einkommen überspringt, hinterlässt einen fehlenden Wert. (Kapitel&nbsp;2)
+
+Im Glossar: [Drop-out ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#drop-out){target="_blank" rel="noopener"}, [Missings ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#missings){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Falsch-positives Ergebnis und Alpha-Fehler"}
 Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Dieser Irrtum heißt auch Alpha-Fehler. Die Schwelle 0.05 soll dafür sorgen, dass er nur in etwa 5 von 100 Studien ohne echten Effekt vorkommt. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt. (Kapitel&nbsp;3)
+
+Im Glossar: [Falsch-positiv ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#falsch-positiv){target="_blank" rel="noopener"}, [Alpha-Fehler ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#alpha-fehler){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Fragwürdige Forschungspraktiken (QRPs)"}
 Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug sind, aber Ergebnisse besser aussehen lassen, als die Daten hergeben. Die Abkürzung QRP kommt vom englischen „questionable research practices“. Beispiel: von fünf gemessenen Größen nur die eine berichten, bei der sich etwas zeigt. (Kapitel&nbsp;3)
+
+Im Glossar: [QRP ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#qrp){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Glaubwürdigkeitsintervall"}
 Das Glaubwürdigkeitsintervall ist das bayesianische Gegenstück zum Konfidenzintervall. Bei ihm darfst du sagen: Der wahre Wert liegt mit 95&nbsp;Prozent Wahrscheinlichkeit in diesem Bereich, wenn das Modell und das eingebrachte Vorwissen (der Prior) stimmen. Wie es entsteht, zeigt Workshop&nbsp;03. (Kapitel&nbsp;5)
+
+Im Glossar: [Glaubwürdigkeitsintervall ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#glaubwuerdigkeitsintervall){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Histogramm"}
 Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App von Kapitel&nbsp;1 zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten. (Kapitel&nbsp;1)
+
+Im Glossar: [Histogramm ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#histogramm){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note}
 ## Begriff: [95-%-Konfidenzintervall]{.text-nowrap}
 Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5&nbsp;Minuten plus und minus 1,5&nbsp;Minuten ergibt das Intervall von 1,0 bis 4,0&nbsp;Minuten. Der Faktor 1,96 ist eine Vereinfachung: Bei wenigen Messungen wäre der genaue Faktor etwas größer (bei 10&nbsp;Messungen 2,26) und das Intervall etwas breiter. (Kapitel&nbsp;5)
+
+Im Glossar: [Konfidenzintervall ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#konfidenzintervall){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Mindestwirkung"}
 Die Mindestwirkung ist die kleinste Wirkung, die praktisch noch etwas bringt. Sie wird inhaltlich begründet und vor der Auswertung festgelegt, nicht aus den Daten abgelesen. Beispiel: Ein Mittel, das Kopfschmerzen zwei Minuten früher beendet, wirkt. Kaufen würde es deshalb niemand. (Kapitel&nbsp;5)
+
+Im Glossar: [Relevanzschwelle ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#relevanzschwelle){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: p-Hacking"}
 p-Hacking heißt: so lange an der Auswertung drehen, bis das Ergebnis signifikant ist, und dann nur diesen einen Pfad berichten. Beispiel: Wer würfelt, bis eine Sechs fällt, und nur diesen Wurf erwähnt, hat nicht gelogen und trotzdem getäuscht. (Kapitel&nbsp;3)
+
+Im Glossar: [p-Hacking ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#p-hacking){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: p-Wert und „signifikant“"}
 Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop&nbsp;01, Kapitel&nbsp;1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html). (Kapitel&nbsp;3)
+
+Im Glossar: [p-Wert ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#p-wert){target="_blank" rel="noopener"}, [Signifikanz ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#signifikanz){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Population und Stichprobe"}
 Die Population sind alle, über die du etwas wissen willst. Die Stichprobe ist der Teil davon, den du wirklich misst. Beispiel: Du willst wissen, wie lange Studierende in Deutschland schlafen (Population), und befragst 200 von ihnen (Stichprobe). (Kapitel&nbsp;1)
+
+Im Glossar: [Population ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#population){target="_blank" rel="noopener"}, [Stichprobe ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#stichprobe){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Präregistrierung"}
 Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sind, und hinterlegst diesen Plan öffentlich. So können später alle sehen, was geplant war und was erst im Nachhinein dazukam. (Kapitel&nbsp;3)
+
+Im Glossar: [Präregistrierung ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#praeregistrierung){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Punktschätzer"}
 Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefert, zum Beispiel ein Mittelwert. Beispiel: Die Wettervorhersage sagt „morgen 21 Grad“. Wie sicher das ist, sagt die Zahl allein nicht. (Kapitel&nbsp;5)
+
+Im Glossar: [Punktschätzer ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#punktschaetzer){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Repräsentativität"}
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten. (Kapitel&nbsp;1)
+
+Im Glossar: [Repräsentativität ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#repraesentativitaet){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note}
 ## Begriff: Schätzfehler an der [95-%-Grenze]{.text-nowrap}
 So weit liegt der Durchschnitt einer Studie in etwa 95 von 100 Fällen höchstens neben dem wahren Wert: 1,96 Standardfehler. Das ist keine Obergrenze. In etwa 5 von 100 Studien liegt die Schätzung weiter daneben. Beispiel: Bei 110&nbsp;Fahrten und einer Standardabweichung von 8&nbsp;Minuten sind es 1,5&nbsp;Minuten. (Kapitel&nbsp;4)
+
+Im Glossar: [Schätzfehler ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#schaetzfehler){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: SmartRail"}
 SmartRail ist ein fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient. Es soll Verspätungen von ICE-Zügen verringern. In diesem Workshop gilt: SmartRail spart im Schnitt 2,5&nbsp;Minuten Verspätung je Fahrt, bei einer Standardabweichung von 8&nbsp;Minuten. Kapitel&nbsp;3 nutzt ein eigenes Szenario ohne Wirkung. (Kapitel&nbsp;1)
+
+Im Glossar: [SmartRail ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#smartrail){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Standardabweichung"}
 Die Standardabweichung sagt, wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. Beispiel: Bei einem Durchschnitt von 2,5&nbsp;Minuten und einer Standardabweichung von 8&nbsp;Minuten spart manche Fahrt 10&nbsp;Minuten, und manche kommt 5&nbsp;Minuten später an als ohne SmartRail. (Kapitel&nbsp;1)
+
+Im Glossar: [Standardabweichung ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#standardabweichung){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Standardfehler"}
@@ -82,22 +120,32 @@ Der Standardfehler sagt, wie stark ein Durchschnitt von Studie zu Studie schwank
 $$SE = \frac{s}{\sqrt{n}}$$
 
 Beispiel: Bei einer Standardabweichung von 8&nbsp;Minuten und 100&nbsp;Fahrten ist der Standardfehler 8 geteilt durch 10, also 0,8&nbsp;Minuten. (Kapitel&nbsp;4)
+
+Im Glossar: [Standardfehler ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#standardfehler){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Streudiagramm"}
 Ein Streudiagramm zeigt jeden Fall als Punkt. Seine Lage ergibt sich aus zwei Messwerten, einem waagerecht und einem senkrecht. Beispiel: In der App von Kapitel&nbsp;2 ist jeder Punkt eine Fahrt, waagerecht steht ihre Streckenkomplexität, senkrecht stehen die eingesparten Minuten. (Kapitel&nbsp;2)
+
+Im Glossar: [Streudiagramm ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#streudiagramm){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Tolerierbarer Fehler"}
 Der tolerierbare Fehler ist die größte Abweichung zwischen Schätzung und wahrem Wert, mit der du noch arbeiten kannst. Beispiel: Eine Küchenwaage darf beim Backen 5 Gramm danebenliegen, eine Apothekenwaage nicht. (Kapitel&nbsp;4)
+
+Im Glossar: [tolerierbarer Fehler ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#tolerierbarer-fehler){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Zufallsauswahl"}
 Bei einer Zufallsauswahl hat jeder Fall der Population die gleiche Chance, in die Stichprobe zu kommen. Beispiel: Aus der Liste aller ICE-Fahrten eines Jahres werden 500 ausgelost. (Kapitel&nbsp;1)
+
+Im Glossar: [Zufallsauswahl ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#zufallsauswahl){target="_blank" rel="noopener"}.
 :::
 
 ::: {.callout-note title="Begriff: Zufallsfehler"}
 Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt selten genau fünfmal Kopf. (Kapitel&nbsp;1)
+
+Im Glossar: [Zufallsfehler ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#zufallsfehler){target="_blank" rel="noopener"}.
 :::
 
 ## Formeln und Zeichen
