@@ -18,15 +18,15 @@ Hier stehen die vier Felder und alle Situationen, jeweils mit Einordnung und Erk
 :::
 
 ::: {.wsa-feld data-feld="zufall" data-bild="wuerfel"}
-**Zufallsschwankung:** Mehr Daten helfen. [Frag dich: Wäre das Problem mit mehr Daten derselben Art gelöst?]{.wsa-tipp}
+**Zufalls&shy;schwankung:** Mehr Daten helfen. [Frag dich: Wäre das Problem mit mehr Daten derselben Art gelöst?]{.wsa-tipp}
 :::
 
 ::: {.wsa-feld data-feld="einseitig" data-bild="trichter"}
-**Einseitige Stichprobe:** Mehr Daten helfen nicht. [Frag dich: Wer fehlt hier, und würden mehr Daten derselben Art daran etwas ändern?]{.wsa-tipp}
+**Einseitige Stich&shy;probe:** Mehr Daten helfen nicht. [Frag dich: Wer fehlt hier, und würden mehr Daten derselben Art daran etwas ändern?]{.wsa-tipp}
 :::
 
 ::: {.wsa-feld data-feld="fragwuerdig" data-bild="gabel"}
-**Fragwürdige Auswertung:** Das Wunschergebnis lenkt die Auswertung. [Frag dich: Wurde hier etwas entschieden, als das Ergebnis schon bekannt war?]{.wsa-tipp}
+**Frag&shy;würdige Aus&shy;wertung:** Das Wunschergebnis lenkt die Auswertung. [Frag dich: Wurde hier etwas entschieden, als das Ergebnis schon bekannt war?]{.wsa-tipp}
 :::
 
 ::: {.wsa-feld data-feld="gut" data-bild="plan"}
