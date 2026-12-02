@@ -1,4 +1,4 @@
-# True Reliability: Repräsentativität und Stichprobengröße
+# Repräsentativität & Stichprobengröße
 
 Interactive, self-paced workshop on representativeness and sample size, in German.
 Workshop 02 of the [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/) series.
