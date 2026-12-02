@@ -24,7 +24,11 @@ Der tolerierbare Fehler ist die größte Abweichung zwischen Schätzung und wahr
 Wie stark ein Durchschnitt von Studie zu Studie schwankt, hast du in Kapitel&nbsp;1 am Histogramm gesehen. Die Kennzahl dafür ist der Standardfehler.
 
 ::: {.callout-note title="Begriff: Standardfehler"}
-Der Standardfehler sagt, wie stark ein Durchschnitt von Studie zu Studie schwankt. Du teilst die Standardabweichung $s$ durch die Wurzel aus der Zahl der Messungen $n$: $SE = \frac{s}{\sqrt{n}}$. Beispiel: Bei einer Standardabweichung von 8&nbsp;Minuten und 100&nbsp;Fahrten ist der Standardfehler 8 geteilt durch 10, also 0,8&nbsp;Minuten.
+Der Standardfehler sagt, wie stark ein Durchschnitt von Studie zu Studie schwankt. Du teilst die Standardabweichung $s$ durch die Wurzel aus der Zahl der Messungen $n$:
+
+$$SE = \frac{s}{\sqrt{n}}$$
+
+Beispiel: Bei einer Standardabweichung von 8&nbsp;Minuten und 100&nbsp;Fahrten ist der Standardfehler 8 geteilt durch 10, also 0,8&nbsp;Minuten.
 :::
 
 In etwa 95 von 100 Studien liegt der Durchschnitt höchstens 1,96 Standardfehler neben dem wahren Wert. Diese Spanne nennen wir hier den Schätzfehler an der [95-%-Grenze]{.text-nowrap}:
