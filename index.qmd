@@ -16,7 +16,7 @@ Finde heraus, wie verlässlich ein Effekt ist und wann du von einer Stichprobe a
 
 ## Worum es geht
 
-Stell dir vor, du arbeitest im Projektteam der Deutschen Bahn. Ein neues Assistenzsystem namens SmartRail soll ICE-Züge pünktlicher machen. SmartRail ist erfunden und begleitet dich als Beispiel durch alle Kapitel. Der Vorstand will von dir eine Zahl: Wie viele Minuten Verspätung spart das System?
+SmartRail ist ein fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient. Es soll Verspätungen von ICE-Zügen verringern. Stell dir vor, du arbeitest im Projektteam. Der Vorstand will von dir eine Zahl: Wie viele Minuten Verspätung spart das System?
 
 Du kannst nicht alle Fahrten messen. Also misst du einige und schließt von ihnen auf alle. **Dieser Workshop zeigt dir, wann dieser Schluss gelingt und wann nicht.** Zwei Dinge entscheiden darüber: ob deine Stichprobe so zusammengesetzt ist wie das Ganze (Repräsentativität) und wie groß sie ist (Stichprobengröße).
 
