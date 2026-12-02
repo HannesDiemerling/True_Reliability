@@ -320,10 +320,10 @@ Alle Begriffe und Formeln findest du zum Nachschlagen unter [Begriffe und Formel
 
 ## Wie es weitergeht
 
-Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop&nbsp;03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [[Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/).
+Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop&nbsp;03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [[Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/). Vorher kannst du im [Abschluss](abschluss.qmd) den ganzen Workshop noch einmal durchspielen, mit neuen Beispielen und in etwa fünf Minuten.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap4.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">4&nbsp;·&nbsp;Schätzgenauigkeit und tolerierbarer Fehler</span></a>
   <a class="wnav-hub" href="index.html#die-kapitel"><span class="wnav-dir">Übersicht</span><span class="wnav-sub">Kapitelübersicht</span></a>
-  <a class="wnav-next" href="https://hannesdiemerling.github.io/Thinking_Bayesian/"><span class="wnav-dir">Weiter</span><span class="wnav-sub">Workshop&nbsp;03&nbsp;·&nbsp;Denke Bayesianisch</span></a>
+  <a class="wnav-next" href="abschluss.html"><span class="wnav-dir">Weiter</span><span class="wnav-sub">Abschluss: Alles zusammen</span></a>
 </nav>
