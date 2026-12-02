@@ -9,9 +9,9 @@ pagetitle: "Start"
 
 Finde heraus, wie verlässlich ein Effekt ist und wann du von einer Stichprobe auf die ganze Population schließen darfst.
 
-[5 Kapitel]{.ws-pill} [ca. 75 min]{.ws-pill} [im eigenen Tempo]{.ws-pill}
+[5 Kapitel]{.ws-pill} [ca. 75&nbsp;min]{.ws-pill} [im eigenen Tempo]{.ws-pill}
 
-[Kapitel 1 starten](chap1.qmd){.ws-btn}
+[Kapitel&nbsp;1 starten](chap1.qmd){.ws-btn}
 :::
 
 ## Worum es geht
@@ -24,7 +24,7 @@ Du kannst nicht alle Fahrten messen. Also misst du einige und schließt von ihne
 
 Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich das Ergebnis einer Studie ist und wann es auch für alle gilt, die nicht untersucht wurden. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn in einer begleiteten Veranstaltung, stimmt die Kursleitung das Vorgehen mit dir ab.
 
-Vorwissen brauchst du kaum. Kapitel 3 nutzt den p-Wert und das Wort „signifikant“. Beides erklärt [Workshop&nbsp;01](https://hannesdiemerling.github.io/Beyond_Significance/), eine Kurzfassung steht im Kapitel selbst. Alle Fachbegriffe findest du außerdem unter [Begriffe und Formeln](begriffe.qmd).
+Vorwissen brauchst du kaum. Kapitel&nbsp;3 nutzt den p-Wert und das Wort „signifikant“. Beides erklärt [Workshop&nbsp;01](https://hannesdiemerling.github.io/Beyond_Significance/), eine Kurzfassung steht im Kapitel selbst. Alle Fachbegriffe findest du außerdem unter [Begriffe und Formeln](begriffe.qmd).
 
 ## So funktioniert der Workshop
 
@@ -52,7 +52,7 @@ Die Apps laufen direkt in deinem Browser. Du musst nichts installieren, und alle
 
 ## Die Kapitel
 
-Der ganze Workshop dauert etwa 75 Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Die Kapitel bauen aufeinander auf, halte deshalb am besten die Reihenfolge ein. Jedes Kapitel beantwortet eine Frage:
+Der ganze Workshop dauert etwa 75&nbsp;Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Die Kapitel bauen aufeinander auf, halte deshalb am besten die Reihenfolge ein. Jedes Kapitel beantwortet eine Frage:
 
 1. Wie stark schwankt ein Ergebnis, wenn ich nur wenige Fahrten messe?
 2. Was passiert, wenn ausgerechnet die schwierigen Fahrten fehlen?
@@ -61,11 +61,11 @@ Der ganze Workshop dauert etwa 75 Minuten. Bei jedem Kapitel steht, wie lange es
 5. Wie berichte ich ehrlich, wie unsicher mein Ergebnis ist?
 
 ::: {.ws-chapters}
-1. [Von der Stichprobe zur Population](chap1.qmd) [15 min]{.ws-pill}
-2. [Verzerrung durch Dropouts und Missings](chap2.qmd) [15 min]{.ws-pill}
-3. [p-Hacking und falsch-positive Ergebnisse](chap3.qmd) [15 min]{.ws-pill}
-4. [Schätzgenauigkeit und tolerierbarer Fehler](chap4.qmd) [15 min]{.ws-pill}
-5. [Unsicherheit quantifizieren](chap5.qmd) [15 min]{.ws-pill}
+1. [Von der Stichprobe zur Population](chap1.qmd) [15&nbsp;min]{.ws-pill}
+2. [Verzerrung durch Dropouts und Missings](chap2.qmd) [15&nbsp;min]{.ws-pill}
+3. [p-Hacking und falsch-positive Ergebnisse](chap3.qmd) [15&nbsp;min]{.ws-pill}
+4. [Schätzgenauigkeit und tolerierbarer Fehler](chap4.qmd) [15&nbsp;min]{.ws-pill}
+5. [Unsicherheit quantifizieren](chap5.qmd) [15&nbsp;min]{.ws-pill}
 :::
 
 ## Fragen und Rückmeldungen
@@ -77,7 +77,7 @@ Deine Rückmeldung hilft, diesen Workshop zu verbessern. Bei Fragen oder Anregun
 ::: {.ws-more}
 - [Workshop&nbsp;01&nbsp;·&nbsp;Beyond Significance](https://hannesdiemerling.github.io/Beyond_Significance/) Effekte verstehen statt p-Werte ablesen
 - [Workshop&nbsp;03&nbsp;·&nbsp;Denke Bayesianisch](https://hannesdiemerling.github.io/Thinking_Bayesian/) Bayesianische Intuition aufbauen
-- [Beyond p-values](https://hannesdiemerling.github.io/Frequent-Reformation/) Alle Workshops, Methoden und Ressourcen im Überblick
+- [[Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/) Alle Workshops, Methoden und Ressourcen im Überblick
 :::
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">

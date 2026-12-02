@@ -4,19 +4,19 @@ format: html
 ---
 
 ::: {.ws-meta}
-[Dauer: 15 min]{.ws-pill}
+[Dauer: 15&nbsp;min]{.ws-pill}
 :::
 
 ## Worum es geht
 
-Kapitel 1 und 2 haben zwei Wege gezeigt, wie eine Stichprobe täuscht: durch Zufall und durch eine einseitige Auswahl. Dieses Kapitel zeigt den dritten Weg. Das Team entscheidet selbst, welche Fahrten zählen, und zwar erst, nachdem es die Daten gesehen hat. Danach kannst du erklären, was p-Hacking ist, warum es ohne Betrugsabsicht passiert und was davor schützt.
+Kapitel&nbsp;1 und 2 haben zwei Wege gezeigt, wie eine Stichprobe täuscht: durch Zufall und durch eine einseitige Auswahl. Dieses Kapitel zeigt den dritten Weg. Das Team entscheidet selbst, welche Fahrten zählen, und zwar erst, nachdem es die Daten gesehen hat. Danach kannst du erklären, was p-Hacking ist, warum es ohne Betrugsabsicht passiert und was davor schützt.
 
 ## Theorie: Viele Wege, ein Wunschergebnis
 
 Dieses Kapitel braucht zwei Begriffe aus Workshop&nbsp;01.
 
 ::: {.callout-note title="Begriff: p-Wert und „signifikant“"}
-Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop&nbsp;01, Kapitel 1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html).
+Der p-Wert sagt, wie wahrscheinlich ein mindestens so großer Unterschied wie der gemessene wäre, wenn es in Wahrheit keinen Effekt gäbe. Liegt er unter 0.05, nennt man das Ergebnis nach verbreiteter Übereinkunft „signifikant“. Mehr dazu in [Workshop&nbsp;01, Kapitel&nbsp;1](https://hannesdiemerling.github.io/Beyond_Significance/chap1.html).
 :::
 
 Bei jeder Auswertung fallen viele kleine Entscheidungen. Welche Fahrten gelten als Ausreißer? Zählen alle Tage oder nur Werktage? Alle Züge oder nur der Berufsverkehr? Jede Entscheidung lässt sich begründen, so oder so.
@@ -39,7 +39,7 @@ Warum ist das ein Problem? Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5
 Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Dieser Irrtum heißt auch Alpha-Fehler. Die Schwelle 0.05 soll dafür sorgen, dass er nur in etwa 5 von 100 Studien ohne echten Effekt vorkommt. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt.
 :::
 
-Simmons et al. (2011) haben simuliert, was passiert, wenn vier übliche Freiheiten der Auswertung zusammenkommen: Die Rate falsch-positiver Ergebnisse stieg von den vorgesehenen 5 Prozent auf rund 61 Prozent. Die vollständige Quelle steht in der [Literaturliste von [Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/literatur/).
+Simmons et al. (2011) haben simuliert, was passiert, wenn vier übliche Freiheiten der Auswertung zusammenkommen: Die Rate falsch-positiver Ergebnisse stieg von den vorgesehenen 5&nbsp;Prozent auf rund 61&nbsp;Prozent. Die vollständige Quelle steht in der [Literaturliste von [Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/ressourcen/literatur/).
 
 Was schützt davor? Die Auswertung festlegen, bevor die Daten da sind.
 
@@ -49,17 +49,17 @@ Bei einer Präregistrierung legst du die Auswertung fest, bevor die Daten da sin
 
 ## Beispiel SmartRail: Der Streckentest bei Köln
 
-Für dieses Kapitel gilt ein eigenes Szenario. Die Bahn testet SmartRail nur auf der kurzen Strecke zwischen Köln und Düsseldorf. Dort bringt das System in Wahrheit nichts: Der wahre Effekt ist null. Anders als in den übrigen Kapiteln vergleicht das Team zwei Gruppen, 60 Fahrten mit dem alten System und 60 Fahrten mit SmartRail. Gemessen wird die Verspätung in Minuten.
+Für dieses Kapitel gilt ein eigenes Szenario. Die Bahn testet SmartRail nur auf der kurzen Strecke zwischen Köln und Düsseldorf. Dort bringt das System in Wahrheit nichts: Der wahre Effekt ist null. Anders als in den übrigen Kapiteln vergleicht das Team zwei Gruppen, 60&nbsp;Fahrten mit dem alten System und 60&nbsp;Fahrten mit SmartRail. Gemessen wird die Verspätung in Minuten.
 
 Die erste Auswertung ergibt p = 0.37. Kein Erfolg. Aber der Vorstand wartet auf gute Nachrichten, also schaut das Team genauer hin. „Regentage verfälschen das Bild, die nehmen wir raus.“ „Am Wochenende gilt ein anderer Fahrplan, wir nehmen nur Werktage.“ „Eigentlich zählt doch der Berufsverkehr.“
 
 Jede Entscheidung klingt vernünftig. Zusammen drücken sie den p-Wert auf 0.04. Das Team meldet einen signifikanten Erfolg. **Niemand hat eine Zahl gefälscht. Der „Effekt“ entstand allein dadurch, welche Fahrten am Ende zählten.**
 
-Nebenbei ist die Stichprobe geschrumpft: Von 120 Fahrten sind 21 übrig. Sie stehen nicht mehr für alle Fahrten auf der Strecke.
+Nebenbei ist die Stichprobe geschrumpft: Von 120&nbsp;Fahrten sind 21 übrig. Sie stehen nicht mehr für alle Fahrten auf der Strecke.
 
 ## Deine Aufgabe
 
-Die App enthält genau diesen Datensatz: 60 Fahrten je Gruppe, kein wahrer Unterschied. Du findest drei Schalter und eine Auswahl. „Ohne Ausreißer“ streicht in jeder Gruppe die Fahrt mit der größten Verspätung. Jede Kombination ist ein eigener Pfad durch den Garten. Zusammen sind es 24 Pfade.
+Die App enthält genau diesen Datensatz: 60&nbsp;Fahrten je Gruppe, kein wahrer Unterschied. Du findest drei Schalter und eine Auswahl. „Ohne Ausreißer“ streicht in jeder Gruppe die Fahrt mit der größten Verspätung. Jede Kombination ist ein eigener Pfad durch den Garten. Zusammen sind es 24 Pfade.
 
 1. Lass alle Schalter aus. Notiere den p-Wert und die beiden Mittelwerte.
 2. Vollziehe den Weg des Teams nach: ohne Regentage, nur Werktage, nur Berufsverkehr. Prüfe p-Wert und Fahrtenzahl. Gibt es einen zweiten Pfad unter 0.05? Setze danach alles zurück: Bringt ein einzelner Schalter allein den p-Wert unter 0.05?
@@ -325,15 +325,15 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Ohne Schalter ist p = 0.369. Die Mittelwerte sind 12,3 Minuten (altes System) und 11,8 Minuten (SmartRail). SmartRail liegt rein zufällig eine halbe Minute vorn.
+**Schritt 1.** Ohne Schalter ist p = 0.369. Die Mittelwerte sind 12,3&nbsp;Minuten (altes System) und 11,8&nbsp;Minuten (SmartRail). SmartRail liegt rein zufällig eine halbe Minute vorn.
 
-**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12 Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11 Fahrten. Ein einzelner Schalter allein genügt nicht: Aus der Startstellung bleibt jeder einzelne Klick über 0.05, der kleinste Wert ist p = 0.127. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
+**Schritt 2.** Zwei Pfade führen unter 0.05. „Ohne Regentage“, „Nur Werktage“ und „Berufsverkehr“ zusammen ergeben p = 0.041, mit 9 und 12&nbsp;Fahrten. Kommt „Ohne Ausreißer“ dazu, sinkt p auf 0.016, mit 8 und 11&nbsp;Fahrten. Ein einzelner Schalter allein genügt nicht: Aus der Startstellung bleibt jeder einzelne Klick über 0.05, der kleinste Wert ist p = 0.127. Erst mehrere harmlos wirkende Entscheidungen zusammen ergeben den „Erfolg“.
 
 **Schritt 3.** 2 der 24 Pfade liegen unter 0.05. Im Bericht stünde nur einer davon. Von den übrigen 22 Auswertungen würde niemand erfahren.
 
-**Ist dieser Datensatz ein Sonderfall?** Nein. Für diesen Workshop haben wir eine eigene Simulation mit dem Code dieser App gerechnet: 4.000 Zufallsdatensätze ohne Effekt. In rund jedem dritten (32 Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5 Prozent. Und nur in etwa der Hälfte der Treffer lag SmartRail vorn, in den übrigen sah es „signifikant“ schlechter aus.
+**Ist dieser Datensatz ein Sonderfall?** Nein. Für diesen Workshop haben wir eine eigene Simulation mit dem Code dieser App gerechnet: 4.000 Zufallsdatensätze ohne Effekt. In rund jedem dritten (32&nbsp;Prozent) fand sich mindestens ein Pfad mit einem p-Wert unter 0.05. Bei einer einzigen, vorher festgelegten Auswertung wären es etwa 5&nbsp;Prozent. Und nur in etwa der Hälfte der Treffer lag SmartRail vorn, in den übrigen sah es „signifikant“ schlechter aus.
 
-Die 32 Prozent liegen unter den 61 Prozent von Simmons et al., weil dort andere Freiheiten kombiniert wurden als in dieser App. Die Richtung ist dieselbe: weit mehr Zufallstreffer als die vorgesehenen 5 Prozent.
+Die 32&nbsp;Prozent liegen unter den 61&nbsp;Prozent von Simmons et al., weil dort andere Freiheiten kombiniert wurden als in dieser App. Die Richtung ist dieselbe: weit mehr Zufallstreffer als die vorgesehenen 5&nbsp;Prozent.
 
 **Zum Etikett in der App.** Die App zeigt das Wort „signifikant“ nur, um vorzuführen, wie leicht es sich herbeiklicken lässt. Ein Urteil über SmartRail ist es nicht: Der wahre Effekt ist null.
 :::
@@ -356,7 +356,7 @@ Stand diese Auswahl schon fest, bevor die Daten da waren? Was kam bei allen Fahr
 **Frage 3.** Was hat p-Hacking mit Repräsentativität zu tun?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Jeder Filter verändert, wofür die Stichprobe steht. Nach drei Filtern beschreiben 21 Fahrten nur noch trockene Werktage im Berufsverkehr. Wie in Kapitel 2 fehlt ein Teil der Daten. Der Unterschied: Hier hat das gewünschte Ergebnis mitentschieden, welcher Teil fehlt.
+Jeder Filter verändert, wofür die Stichprobe steht. Nach drei Filtern beschreiben 21&nbsp;Fahrten nur noch trockene Werktage im Berufsverkehr. Wie in Kapitel&nbsp;2 fehlt ein Teil der Daten. Der Unterschied: Hier hat das gewünschte Ergebnis mitentschieden, welcher Teil fehlt.
 :::
 :::
 
@@ -366,7 +366,7 @@ Wer viele Auswertungen durchprobiert, findet irgendwann einen Zufallstreffer. Gl
 
 ## Wie es weitergeht
 
-Der beste Schutz ist Planung: vorher festlegen, wie ausgewertet wird und wie viele Fahrten nötig sind. Damit kehren wir zur Frage aus Kapitel 1 zurück: Wie viele Daten sind genug? Kapitel 4 rechnet es aus.
+Der beste Schutz ist Planung: vorher festlegen, wie ausgewertet wird und wie viele Fahrten nötig sind. Damit kehren wir zur Frage aus Kapitel&nbsp;1 zurück: Wie viele Daten sind genug? Kapitel&nbsp;4 rechnet es aus.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap2.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">2&nbsp;·&nbsp;Verzerrung durch Dropouts und Missings</span></a>

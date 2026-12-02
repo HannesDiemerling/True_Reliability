@@ -4,7 +4,7 @@ format: html
 ---
 
 ::: {.ws-meta}
-[Dauer: 15 min]{.ws-pill}
+[Dauer: 15&nbsp;min]{.ws-pill}
 :::
 
 ## Worum es geht
@@ -27,7 +27,7 @@ Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten.
 :::
 
-**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann dasselbe schiefe Ergebnis, nur mit weniger Schwanken. Darum geht es in Kapitel 2.
+**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann dasselbe schiefe Ergebnis, nur mit weniger Schwanken. Darum geht es in Kapitel&nbsp;2.
 
 Aber auch eine gut gemischte Stichprobe trifft den wahren Wert nicht genau. Jede zufällige Auswahl fällt etwas anders aus, und mit ihr das Ergebnis. Dieses Schwanken heißt Zufallsfehler. **Je mehr du misst, desto kleiner wird er.** Das probierst du in diesem Kapitel aus.
 
@@ -39,27 +39,27 @@ Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und 
 
 SmartRail ist ein fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient. Es soll Verspätungen von ICE-Zügen verringern. Für jede Fahrt vergleicht die Bahn die tatsächliche Verspätung mit der Prognose für dieselbe Fahrt ohne SmartRail. Der Unterschied sind die eingesparten Minuten dieser Fahrt.
 
-Für unser Beispiel legen wir fest, was in Wirklichkeit niemand kennt: Über alle ICE-Fahrten spart SmartRail im Schnitt **2,5 Minuten** je Fahrt. Die einzelnen Fahrten streuen stark um diesen Wert, mit einer Standardabweichung von 8 Minuten. Diese beiden Zahlen begleiten dich durch den Workshop. Wo ein Kapitel davon abweicht, steht es dabei.
+Für unser Beispiel legen wir fest, was in Wirklichkeit niemand kennt: Über alle ICE-Fahrten spart SmartRail im Schnitt **2,5&nbsp;Minuten** je Fahrt. Die einzelnen Fahrten streuen stark um diesen Wert, mit einer Standardabweichung von 8&nbsp;Minuten. Diese beiden Zahlen begleiten dich durch den Workshop. Wo ein Kapitel davon abweicht, steht es dabei.
 
 ::: {.callout-note title="Begriff: Standardabweichung"}
-Die Standardabweichung sagt, wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. Beispiel: Bei einem Durchschnitt von 2,5 Minuten und einer Standardabweichung von 8 Minuten spart manche Fahrt 10 Minuten, und manche kommt 5 Minuten später an als ohne SmartRail.
+Die Standardabweichung sagt, wie weit einzelne Werte typischerweise vom Durchschnitt entfernt liegen. Beispiel: Bei einem Durchschnitt von 2,5&nbsp;Minuten und einer Standardabweichung von 8&nbsp;Minuten spart manche Fahrt 10&nbsp;Minuten, und manche kommt 5&nbsp;Minuten später an als ohne SmartRail.
 :::
 
-Montagmorgen in der Projektgruppe. Team A hat 20 zufällig ausgewählte Fahrten ausgewertet und meldet: „SmartRail spart 5,1 Minuten!“ Team B hat 20 andere Fahrten gezogen und kommt auf 0,4 Minuten. Niemand hat sich verrechnet. **Beide Teams haben sauber gearbeitet, sie haben nur verschiedene Fahrten erwischt.**
+Montagmorgen in der Projektgruppe. Team A hat 20 zufällig ausgewählte Fahrten ausgewertet und meldet: „SmartRail spart 5,1&nbsp;Minuten!“ Team B hat 20 andere Fahrten gezogen und kommt auf 0,4&nbsp;Minuten. Niemand hat sich verrechnet. **Beide Teams haben sauber gearbeitet, sie haben nur verschiedene Fahrten erwischt.**
 
-Wertet jedes Team dagegen 500 Fahrten aus, liegen die Ergebnisse nah beieinander und nah an 2,5 Minuten. Wie schnell das Schwanken abnimmt, findest du jetzt selbst heraus.
+Wertet jedes Team dagegen 500&nbsp;Fahrten aus, liegen die Ergebnisse nah beieinander und nah an 2,5&nbsp;Minuten. Wie schnell das Schwanken abnimmt, findest du jetzt selbst heraus.
 
 ## Deine Aufgabe
 
-Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5 Minuten.
+Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5&nbsp;Minuten.
 
 ::: {.callout-note title="Begriff: Histogramm"}
 Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App dieses Kapitels zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten.
 :::
 
-1. Lass den Regler „Fahrten je Studie“ auf 20. Lies im Feld mit den Kennzahlen ab: Was ist das kleinste, was das größte Ergebnis der 100 Studien? Wie viele Studien liegen höchstens 1 Minute neben dem wahren Wert?
-2. Schätze, bevor du schiebst: Wie viele Studien liegen bei 500 Fahrten höchstens 1 Minute daneben? Stelle dann 500 ein und vergleiche.
-3. Suche die kleinste Fahrtenzahl, bei der mindestens 95 der 100 Studien höchstens 1 Minute danebenliegen.
+1. Lass den Regler „Fahrten je Studie“ auf 20. Lies im Feld mit den Kennzahlen ab: Was ist das kleinste, was das größte Ergebnis der 100 Studien? Wie viele Studien liegen höchstens 1&nbsp;Minute neben dem wahren Wert?
+2. Schätze, bevor du schiebst: Wie viele Studien liegen bei 500&nbsp;Fahrten höchstens 1&nbsp;Minute daneben? Stelle dann 500 ein und vergleiche.
+3. Suche die kleinste Fahrtenzahl, bei der mindestens 95 der 100 Studien höchstens 1&nbsp;Minute danebenliegen.
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -248,11 +248,11 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Bei 20 Fahrten reichen die Ergebnisse von −2,7 bis 6,7 Minuten. Nur 44 der 100 Studien liegen höchstens 1 Minute neben dem wahren Wert. Eine einzelne kleine Studie kann sogar melden, SmartRail mache die Züge unpünktlicher.
+**Schritt 1.** Bei 20&nbsp;Fahrten reichen die Ergebnisse von −2,7 bis 6,7&nbsp;Minuten. Nur 44 der 100 Studien liegen höchstens 1&nbsp;Minute neben dem wahren Wert. Eine einzelne kleine Studie kann sogar melden, SmartRail mache die Züge unpünktlicher.
 
-**Schritt 2.** Bei 500 Fahrten reichen die Ergebnisse von 1,3 bis 3,5 Minuten. 99 Studien liegen höchstens 1 Minute daneben. Beachte das Verhältnis: 25-mal so viele Fahrten machen die Spanne nur gut viermal schmaler (von 9,4 auf 2,2 Minuten).
+**Schritt 2.** Bei 500&nbsp;Fahrten reichen die Ergebnisse von 1,3 bis 3,5&nbsp;Minuten. 99 Studien liegen höchstens 1&nbsp;Minute daneben. Beachte das Verhältnis: 25-mal so viele Fahrten machen die Spanne nur gut viermal schmaler (von 9,4 auf 2,2&nbsp;Minuten).
 
-**Schritt 3.** Bei 180 Fahrten sind es zum ersten Mal 95 Studien. Danach schwankt die Zahl noch leicht, denn auch 100 Studien sind nur eine Stichprobe. Kapitel 4 zeigt dir die Formel dahinter. Sie nennt 246 Fahrten.
+**Schritt 3.** Bei 180&nbsp;Fahrten sind es zum ersten Mal 95 Studien. Danach schwankt die Zahl noch leicht, denn auch 100 Studien sind nur eine Stichprobe. Kapitel&nbsp;4 zeigt dir die Formel dahinter. Sie nennt 246&nbsp;Fahrten.
 
 **Was die App nicht zeigt.** Alle Studien ziehen hier zufällig aus allen Fahrten. Deshalb liegt die Mitte des Histogramms immer beim wahren Wert. Mehr Fahrten machen es nur schmaler.
 :::
@@ -269,13 +269,13 @@ Der großen, denn ihr Ergebnis schwankt weniger durch Zufall. Scheitern kann sie
 **Frage 2.** Ein Team wertet 5.000 SmartRail-Fahrten aus. Alle stammen von einer einzigen Strecke und aus einem Sommermonat. Stell dir das Histogramm vieler solcher Studien vor: Wie breit wäre es, und wo läge seine Mitte?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Es wäre sehr schmal, denn bei 5.000 Fahrten ist der Zufallsfehler winzig. Seine Mitte läge aber beim Durchschnitt dieser einen Strecke im Sommer, nicht unbedingt bei 2,5 Minuten. Die Stichprobe ist groß, aber nicht repräsentativ für alle ICE-Fahrten. Mehr Fahrten derselben Art ändern daran nichts. Das ist der Löffel aus dem nicht umgerührten Topf.
+Es wäre sehr schmal, denn bei 5.000&nbsp;Fahrten ist der Zufallsfehler winzig. Seine Mitte läge aber beim Durchschnitt dieser einen Strecke im Sommer, nicht unbedingt bei 2,5&nbsp;Minuten. Die Stichprobe ist groß, aber nicht repräsentativ für alle ICE-Fahrten. Mehr Fahrten derselben Art ändern daran nichts. Das ist der Löffel aus dem nicht umgerührten Topf.
 :::
 
-**Frage 3.** Eine Studie mit 20 Fahrten meldet: „SmartRail spart 6 Minuten.“ Was kannst du daraus über den wahren Wert schließen?
+**Frage 3.** Eine Studie mit 20&nbsp;Fahrten meldet: „SmartRail spart 6&nbsp;Minuten.“ Was kannst du daraus über den wahren Wert schließen?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Wenig. In der App lagen bei 20 Fahrten die Ergebnisse zwischen −2,7 und 6,7 Minuten, obwohl der wahre Wert 2,5 Minuten war. Ein Ergebnis von 6 Minuten passt also auch zu einem viel kleineren wahren Wert.
+Wenig. In der App lagen bei 20&nbsp;Fahrten die Ergebnisse zwischen −2,7 und 6,7&nbsp;Minuten, obwohl der wahre Wert 2,5&nbsp;Minuten war. Ein Ergebnis von 6&nbsp;Minuten passt also auch zu einem viel kleineren wahren Wert.
 :::
 :::
 

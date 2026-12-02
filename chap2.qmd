@@ -4,12 +4,12 @@ format: html
 ---
 
 ::: {.ws-meta}
-[Dauer: 15 min]{.ws-pill}
+[Dauer: 15&nbsp;min]{.ws-pill}
 :::
 
 ## Worum es geht
 
-In Kapitel 1 kamen alle Fahrten zufällig in die Stichprobe. Deshalb halfen mehr Daten. Jetzt fehlt ein Teil der Daten, und zwar nicht zufällig. Danach kannst du erklären, wie fehlende Werte ein Ergebnis schönen. Und du kennst die Frage, die du bei jeder Studie stellen solltest: Wer fehlt, und warum?
+In Kapitel&nbsp;1 kamen alle Fahrten zufällig in die Stichprobe. Deshalb halfen mehr Daten. Jetzt fehlt ein Teil der Daten, und zwar nicht zufällig. Danach kannst du erklären, wie fehlende Werte ein Ergebnis schönen. Und du kennst die Frage, die du bei jeder Studie stellen solltest: Wer fehlt, und warum?
 
 ## Theorie: Wenn die Stichprobe unterwegs schrumpft
 
@@ -27,11 +27,11 @@ Ein Beispiel aus der Psychologie: Brechen vor allem die Menschen eine Therapiest
 Ein Ergebnis ist verzerrt, wenn die ausgewertete Gruppe anders zusammengesetzt ist als die Population. Die Abweichung ist dann kein Zufall, sie hat eine Richtung. Beispiel: Eine Umfrage zur Mensa, die nur in der Mensa ausliegt, erreicht niemanden, der dort nicht mehr isst.
 :::
 
-Die Stichprobe ist dann nicht mehr repräsentativ. Im Bild aus Kapitel 1: Aus dem umgerührten Topf wurde nachträglich etwas herausgefischt. **Jeder einzelne Messwert stimmt, und trotzdem stimmt der Durchschnitt nicht.**
+Die Stichprobe ist dann nicht mehr repräsentativ. Im Bild aus Kapitel&nbsp;1: Aus dem umgerührten Topf wurde nachträglich etwas herausgefischt. **Jeder einzelne Messwert stimmt, und trotzdem stimmt der Durchschnitt nicht.**
 
 ## Beispiel SmartRail: Die verschwundenen Problemfahrten
 
-Die Bahn testet SmartRail auf 100 ICE-Fahrten quer durch das Netz. Über alle 100 Fahrten spart das System im Schnitt 2,5 Minuten, wie in Kapitel 1. Aber nicht überall gleich viel: Auf ruhigen Strecken spart es viel, auf schwierigen fast nichts.
+Die Bahn testet SmartRail auf 100 ICE-Fahrten quer durch das Netz. Über alle 100&nbsp;Fahrten spart das System im Schnitt 2,5&nbsp;Minuten, wie in Kapitel&nbsp;1. Aber nicht überall gleich viel: Auf ruhigen Strecken spart es viel, auf schwierigen fast nichts.
 
 Sturmtief über Norddeutschland. Ein ICE steht vor Hannover, eine Weiche ist vereist. In solchen Momenten bricht oft auch die Funkverbindung der Messbox ab. Die Fahrt landet als lückenhafter Datensatz im System, und die Auswertung sortiert sie später aus. Übrig bleiben die Fahrten bei Sonnenschein.
 
@@ -39,7 +39,7 @@ Das Team wertet nur die vollständigen Fahrten aus und meldet einen großen Erfo
 
 ## Deine Aufgabe
 
-Die App zeigt die 100 Fahrten als Streudiagramm.
+Die App zeigt die 100&nbsp;Fahrten als Streudiagramm.
 
 ::: {.callout-note title="Begriff: Streudiagramm"}
 Ein Streudiagramm zeigt jeden Fall als Punkt. Seine Lage ergibt sich aus zwei Messwerten, einem waagerecht und einem senkrecht. Beispiel: In der App dieses Kapitels ist jeder Punkt eine Fahrt, waagerecht steht ihre Streckenkomplexität, senkrecht stehen die eingesparten Minuten.
@@ -47,9 +47,9 @@ Ein Streudiagramm zeigt jeden Fall als Punkt. Seine Lage ergibt sich aus zwei Me
 
 Die Streckenkomplexität sagt, wie schwierig eine Fahrt war. Sie reicht von 1 (ruhige Fahrt) bis 10 (Baustellen, Störungen, Unwetter).
 
-Mit dem Regler legst du fest, bis zu welcher Komplexität die Messdaten vollständig sind. Alle schwierigeren Fahrten fallen aus der Auswertung. Damit du das Muster mit bloßem Auge siehst, streuen die Fahrten in dieser Testreihe weniger als in Kapitel 1.
+Mit dem Regler legst du fest, bis zu welcher Komplexität die Messdaten vollständig sind. Alle schwierigeren Fahrten fallen aus der Auswertung. Damit du das Muster mit bloßem Auge siehst, streuen die Fahrten in dieser Testreihe weniger als in Kapitel&nbsp;1.
 
-1. Der Regler „Vollständig bis Komplexität“ steht auf 10. Alle 100 Fahrten zählen. Notiere den Durchschnitt.
+1. Der Regler „Vollständig bis Komplexität“ steht auf 10. Alle 100&nbsp;Fahrten zählen. Notiere den Durchschnitt.
 2. Stelle 7 ein, dann 4. Notiere jeweils: Wie viele Fahrten bleiben übrig? Was zeigt der Durchschnitt der ausgewerteten Fahrten?
 3. Um wie viele Minuten überschätzt das Team die Wirkung, wenn alle Fahrten über Komplexität 4 fehlen? Wurde dafür ein Messwert verändert?
 
@@ -242,13 +242,13 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Alle 100 Fahrten zusammen ergeben 2,5 Minuten. Beide Linien liegen aufeinander: Die gestrichelte liegt genau auf der durchgezogenen.
+**Schritt 1.** Alle 100&nbsp;Fahrten zusammen ergeben 2,5&nbsp;Minuten. Beide Linien liegen aufeinander: Die gestrichelte liegt genau auf der durchgezogenen.
 
-**Schritt 2.** Bei 7 bleiben 69 Fahrten, ihr Durchschnitt ist 3,2 Minuten. Bei 4 bleiben 41 Fahrten, ihr Durchschnitt ist 4,2 Minuten.
+**Schritt 2.** Bei 7 bleiben 69&nbsp;Fahrten, ihr Durchschnitt ist 3,2&nbsp;Minuten. Bei 4 bleiben 41&nbsp;Fahrten, ihr Durchschnitt ist 4,2&nbsp;Minuten.
 
-**Schritt 3.** Das Team überschätzt die Wirkung um 1,7 Minuten. Es meldet 4,2 statt 2,5 Minuten, also gut zwei Drittel zu viel. Kein Messwert wurde verändert: Jeder Punkt steht, wo er vorher stand. Verzerrt ist allein die Auswahl.
+**Schritt 3.** Das Team überschätzt die Wirkung um 1,7&nbsp;Minuten. Es meldet 4,2 statt 2,5&nbsp;Minuten, also gut zwei Drittel zu viel. Kein Messwert wurde verändert: Jeder Punkt steht, wo er vorher stand. Verzerrt ist allein die Auswahl.
 
-**Und mit mehr Fahrten?** Das würde nicht helfen. Mit 1.000 statt 100 Fahrten läge der Durchschnitt der vollständigen Fahrten nur genauer bei rund 4 Minuten. Mehr Daten verringern den Zufallsfehler, die Verzerrung bleibt.
+**Und mit mehr Fahrten?** Das würde nicht helfen. Mit 1.000 statt 100&nbsp;Fahrten läge der Durchschnitt der vollständigen Fahrten nur genauer bei rund 4&nbsp;Minuten. Mehr Daten verringern den Zufallsfehler, die Verzerrung bleibt.
 :::
 
 ## Prüfe dich
@@ -260,13 +260,13 @@ app = App(app_ui, server)
 Wer ausgestiegen ist und warum. Hören vor allem Menschen auf, denen die App nicht hilft, ist das Ergebnis geschönt. Die 90 stehen dann nicht mehr für alle 200.
 :::
 
-**Frage 2.** Eine Kollegin sagt: „Uns fehlen 30 der 100 Fahrten. Aber 70 Fahrten sind immer noch viele.“ Was antwortest du?
+**Frage 2.** Eine Kollegin sagt: „Uns fehlen 30 der 100&nbsp;Fahrten. Aber 70&nbsp;Fahrten sind immer noch viele.“ Was antwortest du?
 
 ::: {.callout-note collapse="true" title="Lösung"}
 Die Menge ist nicht das Problem. Entscheidend ist, warum die 30 fehlen. Fehlen sie zufällig, wird die Schätzung nur etwas ungenauer. Fehlen sie, weil die Fahrt schwierig war, ist das Ergebnis geschönt, egal wie viele Fahrten übrig bleiben.
 :::
 
-**Frage 3.** Stelle den Regler auf 9. Es fehlen nur 10 Fahrten, und trotzdem steigt der Durchschnitt von 2,5 auf 2,8 Minuten. Warum genügen so wenige?
+**Frage 3.** Stelle den Regler auf 9. Es fehlen nur 10&nbsp;Fahrten, und trotzdem steigt der Durchschnitt von 2,5 auf 2,8&nbsp;Minuten. Warum genügen so wenige?
 
 ::: {.callout-note collapse="true" title="Lösung"}
 Weil genau die Fahrten fehlen, die am wenigsten sparen. Zehn zufällig fehlende Fahrten hätten den Durchschnitt kaum bewegt. Es kommt nicht darauf an, wie viele fehlen, sondern welche.

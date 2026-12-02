@@ -4,26 +4,26 @@ format: html
 ---
 
 ::: {.ws-meta}
-[Dauer: 15 min]{.ws-pill}
+[Dauer: 15&nbsp;min]{.ws-pill}
 :::
 
 ## Worum es geht
 
-In Kapitel 4 hast du geplant, wie genau eine Schätzung werden soll. Jetzt liegt ein Ergebnis vor. Wie berichtest du es ehrlich? Danach kannst du ein [95-%-Konfidenzintervall]{.text-nowrap} lesen und es an einer inhaltlich begründeten Mindestwirkung messen. Und du kannst erklären, warum das mehr sagt als „signifikant“ oder „nicht signifikant“.
+In Kapitel&nbsp;4 hast du geplant, wie genau eine Schätzung werden soll. Jetzt liegt ein Ergebnis vor. Wie berichtest du es ehrlich? Danach kannst du ein [95-%-Konfidenzintervall]{.text-nowrap} lesen und es an einer inhaltlich begründeten Mindestwirkung messen. Und du kannst erklären, warum das mehr sagt als „signifikant“ oder „nicht signifikant“.
 
 ## Theorie: Eine Zahl mit Spanne
 
-Kein Messergebnis trifft den wahren Wert genau. Das weißt du aus Kapitel 1. Trotzdem wird oft nur eine einzelne Zahl berichtet: der Punktschätzer.
+Kein Messergebnis trifft den wahren Wert genau. Das weißt du aus Kapitel&nbsp;1. Trotzdem wird oft nur eine einzelne Zahl berichtet: der Punktschätzer.
 
 ::: {.callout-note title="Begriff: Punktschätzer"}
 Der Punktschätzer ist die eine Zahl, die eine Studie als beste Schätzung liefert, zum Beispiel ein Mittelwert. Beispiel: Die Wettervorhersage sagt „morgen 21 Grad“. Wie sicher das ist, sagt die Zahl allein nicht.
 :::
 
-Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schätzfehler aus Kapitel 4, einmal nach unten und einmal nach oben abgetragen. So entsteht das Konfidenzintervall.
+Ehrlicher ist eine Zahl mit Spanne. Die Spanne kennst du schon: Es ist der Schätzfehler aus Kapitel&nbsp;4, einmal nach unten und einmal nach oben abgetragen. So entsteht das Konfidenzintervall.
 
 ::: {.callout-note}
 ## Begriff: [95-%-Konfidenzintervall]{.text-nowrap}
-Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5 Minuten plus und minus 1,5 Minuten ergibt das Intervall von 1,0 bis 4,0 Minuten.
+Das [95-%-Konfidenzintervall]{.text-nowrap} (kurz: [95-%-KI]{.text-nowrap}) reicht vom Messwert minus 1,96 Standardfehler bis zum Messwert plus 1,96 Standardfehler: $\bar{x} \pm \text{1,96} \cdot \frac{s}{\sqrt{n}}$. Das Verfahren ist so gebaut, dass bei vielen Wiederholungen der Studie etwa 95 von 100 so berechneten Intervallen den wahren Wert enthalten. Beispiel: 2,5&nbsp;Minuten plus und minus 1,5&nbsp;Minuten ergibt das Intervall von 1,0 bis 4,0&nbsp;Minuten.
 :::
 
 In diesem Kapitel nutzen wir das Konfidenzintervall. Sein bayesianisches Gegenstück, das Glaubwürdigkeitsintervall, lernst du in Workshop&nbsp;03 kennen. Die beiden sehen ähnlich aus, beantworten aber nicht dieselbe Frage.
@@ -36,25 +36,25 @@ Die Mindestwirkung ist die kleinste Wirkung, die praktisch noch etwas bringt. Si
 
 ## Beispiel SmartRail: Drei Arten, dasselbe Ergebnis zu berichten
 
-Die ersten 40 Fahrten der Pilotphase sind ausgewertet. Die Projektleiterin steht vor dem Vorstand und hat drei Möglichkeiten, das Ergebnis zu berichten:
+Die ersten 40&nbsp;Fahrten der Pilotphase sind ausgewertet. Die Projektleiterin steht vor dem Vorstand und hat drei Möglichkeiten, das Ergebnis zu berichten:
 
 1. **Ja oder Nein:** „SmartRail wirkt, das Ergebnis ist signifikant.“ Wie stark es wirkt, bleibt offen.
-2. **Eine Zahl:** „SmartRail spart im Schnitt 2,5 Minuten je Fahrt.“ Das klingt genau, verschweigt aber, wie unsicher die Zahl ist.
-3. **Eine Zahl mit Spanne:** „SmartRail spart im Schnitt 2,5 Minuten. Zu unseren Daten passen Werte von rund 0 bis rund 5 Minuten.“
+2. **Eine Zahl:** „SmartRail spart im Schnitt 2,5&nbsp;Minuten je Fahrt.“ Das klingt genau, verschweigt aber, wie unsicher die Zahl ist.
+3. **Eine Zahl mit Spanne:** „SmartRail spart im Schnitt 2,5&nbsp;Minuten. Zu unseren Daten passen Werte von rund 0 bis rund 5&nbsp;Minuten.“
 
-Erst die dritte Aussage zeigt dem Vorstand, woran er ist. **Nach 40 Fahrten ist von „bringt nichts“ bis „bringt doppelt so viel wie gedacht“ alles möglich.**
+Erst die dritte Aussage zeigt dem Vorstand, woran er ist. **Nach 40&nbsp;Fahrten ist von „bringt nichts“ bis „bringt doppelt so viel wie gedacht“ alles möglich.**
 
-Für die Entscheidung hat die Bahn vorab eine Mindestwirkung festgelegt. Du kennst sie schon aus Kapitel 4. In unserem Beispiel gilt: Erst ab 1 Minute weniger Verspätung je Fahrt erreichen spürbar mehr Reisende ihren Anschluss. Darunter lohnt sich die Einführung nicht. Die Frage an das Intervall lautet deshalb: Liegt es ganz über 1 Minute, oder reicht es darunter?
+Für die Entscheidung hat die Bahn vorab eine Mindestwirkung festgelegt. Du kennst sie schon aus Kapitel&nbsp;4. In unserem Beispiel gilt: Erst ab 1&nbsp;Minute weniger Verspätung je Fahrt erreichen spürbar mehr Reisende ihren Anschluss. Darunter lohnt sich die Einführung nicht. Die Frage an das Intervall lautet deshalb: Liegt es ganz über 1&nbsp;Minute, oder reicht es darunter?
 
 ## Deine Aufgabe
 
-Die App zeigt den Messwert von 2,5 Minuten als senkrechten Strich und das [95-%-Konfidenzintervall]{.text-nowrap} als Balken. Zwei Marken dienen als Maßstab: die Linie bei null (keine Wirkung) und der getönte Bereich unter der Mindestwirkung von 1 Minute.
+Die App zeigt den Messwert von 2,5&nbsp;Minuten als senkrechten Strich und das [95-%-Konfidenzintervall]{.text-nowrap} als Balken. Zwei Marken dienen als Maßstab: die Linie bei null (keine Wirkung) und der getönte Bereich unter der Mindestwirkung von 1&nbsp;Minute.
 
-Zur Vereinfachung bleibt der Messwert fest bei 2,5 Minuten. In echten Studien wandert auch er, wie du in Kapitel 1 gesehen hast.
+Zur Vereinfachung bleibt der Messwert fest bei 2,5&nbsp;Minuten. In echten Studien wandert auch er, wie du in Kapitel&nbsp;1 gesehen hast.
 
-1. Die Startwerte sind der Stand aus dem Beispiel: 40 Fahrten, Standardabweichung 8 Minuten. Lies die Grenzen des Intervalls ab. Stelle dann 20 Fahrten ein. Welche dieser Aussagen passen jetzt zu den Daten: „SmartRail schadet leicht“, „SmartRail spart 5 Minuten“?
-2. Erhöhe die Zahl der Fahrten Schritt für Schritt. Ab wie vielen Fahrten reicht das Intervall nicht mehr unter die Mindestwirkung von 1 Minute?
-3. Stelle 110 Fahrten ein und setze die Standardabweichung auf 15 Minuten. Was passiert mit dem Intervall? Wie viele Fahrten brauchst du jetzt, damit es wieder ganz über 1 Minute liegt?
+1. Die Startwerte sind der Stand aus dem Beispiel: 40&nbsp;Fahrten, Standardabweichung 8&nbsp;Minuten. Lies die Grenzen des Intervalls ab. Stelle dann 20&nbsp;Fahrten ein. Welche dieser Aussagen passen jetzt zu den Daten: „SmartRail schadet leicht“, „SmartRail spart 5&nbsp;Minuten“?
+2. Erhöhe die Zahl der Fahrten Schritt für Schritt. Ab wie vielen Fahrten reicht das Intervall nicht mehr unter die Mindestwirkung von 1&nbsp;Minute?
+3. Stelle 110&nbsp;Fahrten ein und setze die Standardabweichung auf 15&nbsp;Minuten. Was passiert mit dem Intervall? Wie viele Fahrten brauchst du jetzt, damit es wieder ganz über 1&nbsp;Minute liegt?
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -248,13 +248,13 @@ app = App(app_ui, server)
 ```
 
 ::: {.callout-note collapse="true" title="Auflösung"}
-**Schritt 1.** Bei 40 Fahrten reicht das Intervall von 0,02 bis 4,98 Minuten, bei 20 Fahrten von −1,01 bis 6,01 Minuten. Bei 20 Fahrten passen beide Aussagen zu den Daten. Fast alles ist offen.
+**Schritt 1.** Bei 40&nbsp;Fahrten reicht das Intervall von 0,02 bis 4,98&nbsp;Minuten, bei 20&nbsp;Fahrten von −1,01 bis 6,01&nbsp;Minuten. Bei 20&nbsp;Fahrten passen beide Aussagen zu den Daten. Fast alles ist offen.
 
-**Schritt 2.** Ab 110 Fahrten. Das Intervall reicht dann von 1,00 bis 4,00 Minuten. Das ist die Fahrtenzahl aus Kapitel 4: Dort verlangte der Vorstand 1,5 Minuten Genauigkeit, und 2,5 minus 1,5 ergibt 1.
+**Schritt 2.** Ab 110&nbsp;Fahrten. Das Intervall reicht dann von 1,00 bis 4,00&nbsp;Minuten. Das ist die Fahrtenzahl aus Kapitel&nbsp;4: Dort verlangte der Vorstand 1,5&nbsp;Minuten Genauigkeit, und 2,5 minus 1,5 ergibt 1.
 
-Das klappt so glatt nur, weil der Messwert in der App fest bei 2,5 Minuten liegt. In einer echten Studie mit 110 Fahrten kann er auch bei 1,8 Minuten landen. Dann reicht das Intervall wieder unter die Mindestwirkung.
+Das klappt so glatt nur, weil der Messwert in der App fest bei 2,5&nbsp;Minuten liegt. In einer echten Studie mit 110&nbsp;Fahrten kann er auch bei 1,8&nbsp;Minuten landen. Dann reicht das Intervall wieder unter die Mindestwirkung.
 
-**Schritt 3.** Das Intervall wächst auf −0,30 bis 5,30 Minuten. Erst ab 390 Fahrten liegt es wieder ganz über 1 Minute. Die Planung aus Kapitel 4 hängt an der angenommenen Standardabweichung.
+**Schritt 3.** Das Intervall wächst auf −0,30 bis 5,30&nbsp;Minuten. Erst ab 390&nbsp;Fahrten liegt es wieder ganz über 1&nbsp;Minute. Die Planung aus Kapitel&nbsp;4 hängt an der angenommenen Standardabweichung.
 
 **Was die App nicht tut.** Sie sagt nicht „wirkt“ oder „wirkt nicht“. Sie zeigt, welche Werte zu den Daten passen und wo sie zum Maßstab liegen. Die Entscheidung trifft ein Mensch, mit einem Maßstab, der vorher begründet wurde.
 :::
@@ -262,22 +262,22 @@ Das klappt so glatt nur, weil der Messwert in der App fest bei 2,5 Minuten liegt
 ## Prüfe dich
 
 ::: {.ws-pruefe}
-**Frage 1.** Studie A misst 2,5 Minuten, das Intervall reicht von 2,0 bis 3,0. Studie B misst 4,0 Minuten, das Intervall reicht von −1,0 bis 9,0. Auf welche würdest du eine Entscheidung stützen?
+**Frage 1.** Studie A misst 2,5&nbsp;Minuten, das Intervall reicht von 2,0 bis 3,0. Studie B misst 4,0&nbsp;Minuten, das Intervall reicht von −1,0 bis 9,0. Auf welche würdest du eine Entscheidung stützen?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Auf Studie A. Studie B hat den größeren Messwert, lässt aber fast alles offen: von „schadet“ bis „spart 9 Minuten“. Bei Studie A liegen alle Werte, die zu den Daten passen, über der Mindestwirkung von 1 Minute.
+Auf Studie A. Studie B hat den größeren Messwert, lässt aber fast alles offen: von „schadet“ bis „spart 9&nbsp;Minuten“. Bei Studie A liegen alle Werte, die zu den Daten passen, über der Mindestwirkung von 1&nbsp;Minute.
 :::
 
-**Frage 2.** Ein Intervall reicht von 0,2 bis 4,8 Minuten. Jemand sagt: „Null ist nicht drin, also lohnt sich SmartRail.“ Was entgegnest du?
+**Frage 2.** Ein Intervall reicht von 0,2 bis 4,8&nbsp;Minuten. Jemand sagt: „Null ist nicht drin, also lohnt sich SmartRail.“ Was entgegnest du?
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Dass null nicht enthalten ist, heißt nur: „Gar keine Wirkung“ passt schlecht zu den Daten. Zu den Daten passen aber auch 0,2 oder 0,5 Minuten, und das liegt unter der Mindestwirkung von 1 Minute. Ob sich SmartRail lohnt, ist mit diesen Daten offen.
+Dass null nicht enthalten ist, heißt nur: „Gar keine Wirkung“ passt schlecht zu den Daten. Zu den Daten passen aber auch 0,2 oder 0,5&nbsp;Minuten, und das liegt unter der Mindestwirkung von 1&nbsp;Minute. Ob sich SmartRail lohnt, ist mit diesen Daten offen.
 :::
 
-**Frage 3.** Richtig oder falsch: „Der wahre Wert liegt mit 95 Prozent Wahrscheinlichkeit in diesem einen Intervall.“
+**Frage 3.** Richtig oder falsch: „Der wahre Wert liegt mit 95&nbsp;Prozent Wahrscheinlichkeit in diesem einen Intervall.“
 
 ::: {.callout-note collapse="true" title="Lösung"}
-Streng genommen falsch. Die 95 Prozent beschreiben das Verfahren: Von vielen so berechneten Intervallen enthalten etwa 95 von 100 den wahren Wert. Ob dieses eine dazugehört, weißt du nicht. Eine Wahrscheinlichkeit für den wahren Wert selbst liefert erst die bayesianische Statistik in Workshop&nbsp;03.
+Streng genommen falsch. Die 95&nbsp;Prozent beschreiben das Verfahren: Von vielen so berechneten Intervallen enthalten etwa 95 von 100 den wahren Wert. Ob dieses eine dazugehört, weißt du nicht. Eine Wahrscheinlichkeit für den wahren Wert selbst liefert erst die bayesianische Statistik in Workshop&nbsp;03.
 :::
 :::
 
@@ -289,11 +289,11 @@ Eine Zahl ohne Spanne ist eine halbe Auskunft. Berichte, welche Werte zu deinen 
 
 Du hast SmartRail durch eine ganze Studie begleitet, von der Stichprobe bis zum Bericht. Du kannst jetzt:
 
-- erklären, warum kleine Studien stark schwanken und warum mehr Daten nur gegen den Zufall helfen (Kapitel 1),
-- bei jeder Studie fragen, wer oder was fehlt und warum (Kapitel 2),
-- p-Hacking erkennen und sagen, was davor schützt (Kapitel 3),
-- abschätzen, wie viele Messungen eine gewünschte Genauigkeit kostet (Kapitel 4),
-- ein Ergebnis mit seiner Spanne berichten und an einer Mindestwirkung messen (Kapitel 5).
+- erklären, warum kleine Studien stark schwanken und warum mehr Daten nur gegen den Zufall helfen (Kapitel&nbsp;1),
+- bei jeder Studie fragen, wer oder was fehlt und warum (Kapitel&nbsp;2),
+- p-Hacking erkennen und sagen, was davor schützt (Kapitel&nbsp;3),
+- abschätzen, wie viele Messungen eine gewünschte Genauigkeit kostet (Kapitel&nbsp;4),
+- ein Ergebnis mit seiner Spanne berichten und an einer Mindestwirkung messen (Kapitel&nbsp;5).
 
 Alle Begriffe und Formeln findest du zum Nachschlagen unter [Begriffe und Formeln](begriffe.qmd).
 
