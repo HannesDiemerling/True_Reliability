@@ -71,7 +71,7 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 545
+#| viewerHeight: 510
 
 from shiny import App, render, ui, reactive
 import textwrap
@@ -231,8 +231,19 @@ input[type=checkbox]:checked, input[type=radio]:checked {
   background-color: #2A3F66 !important; border-color: #2A3F66 !important; }
 """
 
+def legende_breit(fig, ax, breite_px):
+    """Legende unter dem Plot: zweispaltig, wenn der Plot breit genug ist, sonst einspaltig."""
+    griffe, namen = ax.get_legend_handles_labels()
+    spalten = 2 if (breite_px or 0) >= 500 else 1
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=spalten)
+
+# Am Handy bekommt der Plot mehr Höhe, weil die Legende dort einspaltig ist
+HANDY_CSS = """
+@media (max-width: 575px) { #hack_plot { height: 330px !important; } }
+"""
+
 app_ui = ui.page_fluid(
-    ui.tags.style(APP_CSS + ZUSATZ_CSS),
+    ui.tags.style(APP_CSS + ZUSATZ_CSS + HANDY_CSS),
     ui.card(
         ui.card_header("SmartRail: Der Garten der sich verzweigenden Pfade"),
         ui.layout_columns(
@@ -254,7 +265,7 @@ app_ui = ui.page_fluid(
             ui.output_ui("kennzahlen"),
             col_widths={"sm": (6, 6)},
         ),
-        ui.output_plot("hack_plot", height="300px"),
+        ui.output_plot("hack_plot", height="270px"),
     ),
 )
 
@@ -290,7 +301,8 @@ def server(input, output, session):
         ax.set_yticks([5, 10, 15, 20])
         ax.set_ylabel("Verspätung (Minuten)")
         titel(fig, "Verspätung je Fahrt")
-        legende_unten(fig, ax)
+        # Am Laptop zweispaltig: zwei Zeilen weniger, die App passt bei 1280 x 720 ins Fenster.
+        legende_breit(fig, ax, session.clientdata.output_width("hack_plot"))
         return fig
 
     @render.ui
