@@ -67,7 +67,7 @@ Rechts von der Grenze fehlen die Messdaten. Zieh die Grenze oder nimm die Pfeilt
 ::::
 
 :::: {.wsp-text data-name="doppelt"}
-Jetzt meldet das Team das Doppelte. Dabei steht jeder Punkt, wo er vorher stand.
+Jetzt meldet das Team [das Doppelte]{.w2-fach}. Dabei steht jeder Punkt, wo er vorher stand.
 ::::
 
 :::: {.wsp-text data-name="viel"}

@@ -593,6 +593,12 @@
       kzAus.wert(h.zahl(s.n, 0) + " von " + h.zahl(s.alle, 0));
       kzSchein.wert(min(s.m));
       kzFach.wert("das " + h.zahl(s.m / WAHR, 1) + "-Fache");
+      /* Hinweis „das Doppelte“ folgt dem Faktor der Tafel, solange er steht */
+      var fachH = tafel.querySelector(".w2-hinweis .w2-fach");
+      if (fachH) {
+        var fachT = h.zahl(s.m / WAHR, 1) === h.zahl(2, 1) ? "das Doppelte" : "das " + h.zahl(s.m / WAHR, 1) + "-Fache";
+        if (fachH.textContent !== fachT) { fachH.textContent = fachT; }
+      }
       klasse(wurzel, "ist-viel", viel); klasse(wurzel, "ist-neu", angedeutet); klasse(wurzel, "ist-doppelt", s.m >= 4.95);
       if (e.griff.wspGriff) { e.griff.wspGriff.neu(); }
     }
@@ -609,7 +615,7 @@
     function pruefen(sagen) {
       var s = stand();
       if (!doppelt && s.m >= 4.95) {
-        doppelt = true; sagHinweis(ctx.text("doppelt"));
+        doppelt = true; sagHinweis(ctx.text("doppelt")); zeigen();
         ctx.auftrag(ctx.text("auftrag2")); klasse(wurzel, "will-viel", true);
       }
       if (viel) { klasse(wurzel, "will-viel", false); }
@@ -1451,7 +1457,7 @@
       S.mess = h.sv("line", { "class": "w2-f__mess", y1: yB - 14, y2: yB + 14 }, gI);
       S.lo = h.sv("text", { "class": "w2-f__grenze", y: yB - 17, "text-anchor": "middle" }, gI);
       S.hi = h.sv("text", { "class": "w2-f__grenze", y: yB - 17, "text-anchor": "middle" }, gI);
-      S.unter = h.sv("text", { "class": "w2-f__unter", y: yB + 31, "text-anchor": "middle" }, gI);
+      S.unter = h.sv("text", { "class": "w2-f__unter", y: yB + 37, "text-anchor": "middle" }, gI);
       S.koerper = h.sv("rect", { "class": "w2-f__koerper", y: yB - 16, height: 32 }, gI);
       S.gL = h.sv("g", { "class": "w2-f__griff" }, gI);
       S.gR = h.sv("g", { "class": "w2-f__griff" }, gI);

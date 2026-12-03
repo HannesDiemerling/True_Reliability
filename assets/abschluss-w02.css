@@ -512,3 +512,5 @@
 .w2-f__hinweis { min-height: 2.7rem; }
 .w2-c.ist-schmal, .w2-f.ist-schmal { padding: 0.25rem 0.1rem 0.4rem; }
 @media (max-width: 760px) { .w2-f { padding: 0.25rem 0.1rem 0.4rem; } .w2-f__hinweis { min-height: 4.2rem; } }
+/* Station B: der Faktor im Hinweis bricht nicht am Bindestrich um */
+.w2-hinweis .w2-fach { white-space: nowrap; }
