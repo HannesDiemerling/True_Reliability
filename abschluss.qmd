@@ -1,16 +1,164 @@
 ---
 title: "Abschluss: Alles zusammen"
 # Kein nummeriertes Kapitel: Kapitelzahl und Gesamtdauer auf der Startseite und im Hub
-# bleiben unverändert. Inhalte als Markup, das Skript assets/abschluss.js baut daraus
-# die Sortieraufgabe; ohne JavaScript und im Druck bleibt die Liste stehen.
-# Schreibweise: Hub-Repo, Feedback/Workshop-Geruest.md, Abschnitt „Abschlussaufgabe“.
+# bleiben unverändert. Abschluss-Parcours: Die Texte stehen hier, den Rahmen baut
+# assets/abschluss.js, die Stationen assets/abschluss-w02.js. Ohne JavaScript und im Druck
+# steht je Station eine Kurzfassung (Auftrag, Einsicht).
+# Schreibweise: Hub-Repo, Feedback/Parcours-Bauanleitung.md und Workshop-Geruest.md, Abschnitt 9.
 ---
 
 ::: {.ws-meta}
-[Dauer: etwa 5&nbsp;min]{.ws-pill} [Der ganze Workshop noch einmal, mit neuen Beispielen. Ohne Punkte, ohne Zeit.]{.wsa-meta-text}
+[Dauer: etwa 12 bis 15&nbsp;min]{.ws-pill} [Der ganze Workshop als Parcours: ausprobieren statt abfragen. Ohne Punkte, ohne Zeit.]{.wsa-meta-text}
 :::
 
-:::: {.ws-abschluss data-art="sortieren" data-titel="Abschlussaufgabe: Karten einsortieren" data-anleitung="Wohin gehört die Situation? Ziehe die Karte in eines der vier Felder oder tippe auf das Feld." data-geschafft="Alle Karten liegen" data-weiter="https://hannesdiemerling.github.io/Thinking_Bayesian/" data-weiter-text="Weiter zu Workshop 03"}
+:::::: {.ws-parcours data-fall="Plane die Studie" data-weiter="https://hannesdiemerling.github.io/Thinking_Bayesian/" data-weiter-text="Weiter zu Workshop 03"}
+
+::::: {.wsp-einstieg}
+**Plane die Studie**
+
+Du gehörst zum Projektteam von SmartRail, dem Pilot-System der Deutschen Bahn. Bevor die große Studie startet, sollst du sie planen: Welche Fahrten, wie viele, und was darf am Ende im Bericht stehen? In sechs kurzen Stationen probierst du es aus. Nichts wird gezählt oder gespeichert.
+:::::
+
+::::: {.wsp-station data-station="w02-a" data-halt="Stichprobe" data-kapitel="1" data-bild="stichprobe"}
+**Zieh deine Stichprobe**
+
+:::: {.wsp-auftrag}
+Zieh im Feld einen Rahmen um die Fahrten, die du auswerten willst, und verschieb ihn. Lass danach den Zufall ziehen und vergleiche.
+::::
+
+:::: {.wsp-einsicht}
+Wo dein Rahmen liegt, bestimmt das Ergebnis: ruhige Strecken zeigen zu viel Ersparnis, schwierige zu wenig. Der Zufall greift quer durch alle und streut um den wahren Wert.
+::::
+
+:::: {.wsp-kern}
+Wo du hinschaust, bestimmt das Ergebnis. Eine Zufallsauswahl schützt vor dieser Schieflage.
+::::
+
+:::: {.wsp-text data-name="start"}
+Jeder Punkt ist eine Fahrt. Zieh einen Rahmen um die Fahrten, die du auswerten willst.
+::::
+
+:::: {.wsp-text data-name="rahmen"}
+Schieb den Rahmen nach links und nach rechts. Dann lass den Zufall ziehen.
+::::
+
+:::: {.wsp-text data-name="zufall"}
+Der Zufall greift quer durch alle Strecken. Lass ihn ruhig noch ein paar Mal ziehen.
+::::
+:::::
+
+::::: {.wsp-station data-station="w02-b" data-halt="Ausfall" data-kapitel="2" data-bild="trichter"}
+**Wer steigt aus?**
+
+:::: {.wsp-auftrag}
+Ab einer gewissen Schwierigkeit der Strecke fällt die Messbox aus. Zieh die Grenze nach links: Ab wann sieht die Ersparnis doppelt so groß aus, wie sie ist?
+::::
+
+:::: {.wsp-einsicht}
+Fehlen die schwierigen Fahrten, sieht SmartRail besser aus, als es ist. Kein Messwert wurde verändert, und 10-mal so viele Fahrten derselben Art ändern daran nichts.
+::::
+
+:::: {.wsp-kern}
+Mehr Daten heilen keine Verzerrung. Frag: Wer fehlt, und warum?
+::::
+
+:::: {.wsp-text data-name="start"}
+Rechts von der Grenze fehlen die Messdaten. Zieh die Grenze oder nimm die Pfeiltasten.
+::::
+
+:::: {.wsp-text data-name="doppelt"}
+Jetzt meldet das Team das Doppelte. Dabei steht jeder Punkt, wo er vorher stand.
+::::
+
+:::: {.wsp-text data-name="viel"}
+Mehr Punkte, dieselbe Schieflage: Die Schätzung rührt sich nicht.
+::::
+
+:::: {.wsp-text data-name="auftrag2"}
+Das Team will es mit mehr Daten richten. Schalte 10-mal so viele Fahrten dazu und beobachte die Schätzung.
+::::
+:::::
+
+::::: {.wsp-station data-station="w02-c" data-halt="Pfade" data-kapitel="3" data-bild="gabel"}
+**Garten der Pfade**
+
+:::: {.wsp-auftrag}
+Der Vorstand wartet auf gute Nachrichten. Triff an jeder Gabelung eine Entscheidung und finde einen Pfad, dessen p-Wert unter 0.05 liegt.
+::::
+
+:::: {.wsp-einsicht}
+Wer sucht, findet: 2 von 24&nbsp;Pfaden enden unter 0.05, obwohl SmartRail auf dieser Strecke nichts bringt. Beide Treffer sind Zufallsfunde. Im Bericht stünde nur einer davon.
+::::
+
+:::: {.wsp-kern}
+Wer genug Auswertungen probiert, findet fast immer einen Zufallstreffer, auch ohne Effekt.
+::::
+
+:::: {.wsp-text data-name="szene"}
+Der Streckentest aus Kapitel&nbsp;3: 60&nbsp;Fahrten je Gruppe, altes System gegen SmartRail. Der wahre Effekt ist null.
+::::
+
+:::: {.wsp-text data-name="weiter"}
+Kein Treffer. Ändere eine Entscheidung und sieh nach, wo der neue Pfad endet.
+::::
+
+:::: {.wsp-text data-name="tipp"}
+Noch nichts unter 0.05? Das Team in Kapitel&nbsp;3 nahm trockene Werktage im Berufsverkehr.
+::::
+
+:::: {.wsp-text data-name="treffer"}
+Ein Pfad unter 0.05. Und wo enden all die anderen?
+::::
+
+:::: {.wsp-text data-name="alle"}
+**24&nbsp;Enden, 2 unter 0.05.** Der wahre Effekt ist null: Beide Treffer sind Zufall.
+::::
+:::::
+
+::::: {.wsp-station data-station="w02-d" data-halt="Genauigkeit" data-kapitel="4" data-bild="intervall"}
+**Wie genau soll es sein?**
+
+:::: {.wsp-auftrag}
+Zieh die Enden der Spanne enger. Wie viele Fahrten braucht es für ±&nbsp;1,5&nbsp;Minuten, wie viele für ±&nbsp;0,75?
+::::
+
+:::: {.wsp-einsicht}
+Für ±&nbsp;1,5&nbsp;Minuten braucht es 110&nbsp;Fahrten, für ±&nbsp;0,75 schon 438: Halbe Breite kostet viermal so viele Fahrten. Deshalb legst du die Genauigkeit vor der Erhebung fest.
+::::
+
+:::: {.wsp-kern}
+Doppelte Genauigkeit kostet vierfache Daten. Plane die Zahl der Fahrten vorher.
+::::
+
+:::: {.wsp-text data-name="start"}
+Zieh an einem der beiden Griffe. Die Spanne sagt, wie weit die Schätzung in 95 von 100 Studien höchstens danebenliegt.
+::::
+
+:::: {.wsp-text data-name="halb"}
+Eine Marke ist notiert. Zieh weiter bis zur zweiten.
+::::
+
+:::: {.wsp-text data-name="vier"}
+Halbe Breite, viermal so viele Fahrten: Die Zahl der Fahrten steht unter der Wurzel.
+::::
+:::::
+
+::::: {.wsp-station data-station="alt" data-halt="Einsortieren" data-kapitel="" data-bild="wuerfel"}
+**Was steckt dahinter?**
+
+:::: {.wsp-auftrag}
+Acht Situationen aus dem Alltag einer Studie. Zieh jede Karte in das Feld, das beschreibt, was dahintersteckt.
+::::
+
+:::: {.wsp-einsicht}
+Drei Probleme, die sich leicht verwechseln lassen. Gegen Zufall helfen mehr Daten. Gegen eine einseitige Auswahl und eine Wunschauswertung helfen sie nicht, dagegen hilft ein Plan.
+::::
+
+:::: {.wsp-kern}
+Frag bei jedem Ergebnis: Zufall, einseitige Auswahl oder Wunschauswertung?
+::::
+
+:::: {.ws-abschluss data-art="sortieren" data-titel="Abschlussaufgabe: Karten einsortieren" data-anleitung="Wohin gehört die Situation? Ziehe die Karte in eines der vier Felder oder tippe auf das Feld." data-geschafft="Alle Karten liegen"}
 
 ::: {.wsa-ohne-js}
 Hier stehen die vier Felder und alle Situationen, jeweils mit Einordnung und Erklärung. Mit JavaScript wird daraus eine Sortieraufgabe.
@@ -32,12 +180,6 @@ Hier stehen die vier Felder und alle Situationen, jeweils mit Einordnung und Erk
 **Gute Praxis:** So wird die Studie verlässlich. [Frag dich: Ist das ein Problem, oder schützt es vor einem?]{.wsa-tipp}
 :::
 
-::: {.wsa-fall data-ziel="zufall" data-kapitel="4" data-bild="stichprobe"}
-Statt 200 wurden nur 20 zufällig gewählte Fahrten gemessen. Die Schätzung ist deshalb sehr ungenau.
-
-[Zufallsschwankung.]{.wsa-einordnung} Bei 20&nbsp;Fahrten liegt der Schätzfehler an der [95-%-Grenze]{.text-nowrap} bei rund 3,5&nbsp;Minuten, bei 200&nbsp;Fahrten bei rund 1,1. Gegen Zufall helfen mehr Daten. [Kapitel&nbsp;4]{.wsa-kap}
-:::
-
 ::: {.wsa-fall data-ziel="zufall" data-kapitel="1" data-bild="wuerfel"}
 Zwei Zufallsauswahlen von je 30 Studierenden schätzen die mittlere Schlafdauer und kommen auf verschiedene Werte.
 
@@ -50,18 +192,6 @@ Die Fahrten streuen stärker als geplant, 10 statt 8&nbsp;Minuten. Mit den gepla
 [Zufallsschwankung.]{.wsa-einordnung} Mehr Streuung heißt mehr Zufallsfehler, und mehr Fahrten gleichen das aus. Für 1,5&nbsp;Minuten Genauigkeit braucht es jetzt 171 statt 110&nbsp;Fahrten. [Kapitel&nbsp;4]{.wsa-kap}
 :::
 
-::: {.wsa-fall data-ziel="zufall" data-kapitel="5" data-bild="intervall"}
-Nach nur 20&nbsp;Fahrten ist das Intervall so breit (−1 bis 6&nbsp;Minuten), dass offen bleibt, ob SmartRail schadet oder viel bringt.
-
-[Zufallsschwankung.]{.wsa-einordnung} So breit wird das Intervall, weil 20&nbsp;Fahrten wenig sind. Mit 110&nbsp;Fahrten reichte es in Kapitel&nbsp;5 nur noch von 1,0 bis 4,0&nbsp;Minuten. [Kapitel&nbsp;5]{.wsa-kap}
-:::
-
-::: {.wsa-fall data-ziel="einseitig" data-kapitel="2" data-bild="trichter"}
-30&nbsp;% der Fahrten fehlen in der Auswertung, vor allem auf schwierigen Strecken, auf denen SmartRail wenig bringt.
-
-[Einseitige Stichprobe.]{.wsa-einordnung} Fehlen gerade die Fahrten mit wenig Wirkung, sieht das Ergebnis zu gut aus. Mehr Fahrten derselben Art ändern daran nichts. [Kapitel&nbsp;2]{.wsa-kap}
-:::
-
 ::: {.wsa-fall data-ziel="einseitig" data-kapitel="1" data-bild="zug"}
 Eine Umfrage zur Zufriedenheit mit der Bahn liegt nur in der Lounge für Vielfahrende aus. 8.000 Antworten kommen zusammen.
 
@@ -72,12 +202,6 @@ Eine Umfrage zur Zufriedenheit mit der Bahn liegt nur in der Lounge für Vielfah
 Bei einem Lernprogramm für Statistik steigen vor allem die aus, die mit dem Stoff kämpfen. Ausgewertet wird, wer bis zum Ende dabei ist.
 
 [Einseitige Stichprobe.]{.wsa-einordnung} Übrig bleiben vor allem die, bei denen es gut läuft. Das Programm wirkt dadurch besser, als es ist. [Kapitel&nbsp;2]{.wsa-kap}
-:::
-
-::: {.wsa-fall data-ziel="fragwuerdig" data-kapitel="3" data-bild="gabel"}
-Das Team probiert so lange verschiedene Auswertungen, bis p unter 0.05 liegt, und berichtet nur diese eine.
-
-[Fragwürdige Auswertung.]{.wsa-einordnung} Das ist p-Hacking. Mit jedem weiteren Pfad steigt die Chance auf einen Zufallstreffer, auch ohne echten Effekt. [Kapitel&nbsp;3]{.wsa-kap}
 :::
 
 ::: {.wsa-fall data-ziel="fragwuerdig" data-kapitel="3" data-bild="pwert"}
@@ -98,31 +222,84 @@ Das Team hinterlegt seinen Auswertungsplan öffentlich, bevor die erste Fahrt ge
 [Gute Praxis.]{.wsa-einordnung} Das ist eine Präregistrierung. Später kann jede Person sehen, was geplant war und was erst nach dem Blick in die Daten dazukam. [Kapitel&nbsp;3]{.wsa-kap}
 :::
 
-::: {.wsa-fall data-ziel="gut" data-kapitel="4" data-bild="plan"}
-Vor der Erhebung legt das Team fest, auf wie viele Minuten genau es die Ersparnis kennen muss, und rechnet daraus die Zahl der Fahrten aus.
+::: {.wsa-fall data-ziel="gut" data-kapitel="2" data-bild="trichter"}
+Bevor das Team auswertet, prüft es, auf welchen Strecken Messdaten fehlen und warum.
 
-[Gute Praxis.]{.wsa-einordnung} So folgt die Stichprobengröße aus dem tolerierbaren Fehler. Für 1,5&nbsp;Minuten bei einer Standardabweichung von 8&nbsp;Minuten waren das 110&nbsp;Fahrten. [Kapitel&nbsp;4]{.wsa-kap}
-:::
-
-::: {.wsa-fall data-ziel="gut" data-kapitel="5" data-bild="intervall"}
-Der Bericht nennt 2,5&nbsp;Minuten Ersparnis mit dem Intervall von 1,0 bis 4,0&nbsp;Minuten und vergleicht es mit der vorab festgelegten Mindestwirkung von 1&nbsp;Minute.
-
-[Gute Praxis.]{.wsa-einordnung} Eine Zahl mit Spanne, gemessen an einem Maßstab aus der Sache: So sieht jede Person, welche Werte zu den Daten passen und was sie praktisch bedeuten. [Kapitel&nbsp;5]{.wsa-kap}
-:::
-
-::: {.wsa-mitnehmen}
-**Das nimmst du mit**
-
-- Mehr Daten machen eine Schätzung ruhiger, aber nur gegen den Zufall.
-- Gegen eine einseitige Stichprobe helfen mehr Daten nicht. Frag bei jeder Studie: Wer fehlt, und warum?
-- Glaubwürdig ist, was vor dem Blick in die Daten festgelegt war.
-- Doppelte Genauigkeit kostet vierfache Daten. Plane die Zahl der Messungen, bevor du misst.
-- Berichte eine Zahl mit Spanne und miss sie an dem, was praktisch zählt.
+[Gute Praxis.]{.wsa-einordnung} Wer fragt, wer oder was fehlt, bemerkt eine einseitige Auswahl, bevor sie das Ergebnis verzerrt. [Kapitel&nbsp;2]{.wsa-kap}
 :::
 
 ::::
+:::::
 
+::::: {.wsp-station data-station="w02-f" data-halt="Berichtssatz" data-kapitel="5" data-bild="plan"}
+**Der Satz im Bericht**
+
+:::: {.wsp-auftrag}
+Die ersten 40&nbsp;Fahrten sind ausgewertet. Bau aus den Bausteinen den Satz für den Vorstand, der zum Intervall passt.
+::::
+
+:::: {.wsp-einsicht}
+Rückt oder schrumpft das Intervall, muss sich der Satz ändern. Ehrlich ist der Bericht erst mit drei Teilen: der Zahl, ihrer Spanne und einem Maßstab aus der Sache.
+::::
+
+:::: {.wsp-kern}
+Berichte die Zahl mit Spanne und miss sie an dem, was praktisch zählt.
+::::
+
+:::: {.wsp-text data-name="auftrag2"}
+Jetzt geht die Studie anders aus: Verschieb das Intervall oder zieh es schmaler, bis dein Satz nicht mehr passt. Dann bau ihn um.
+::::
+
+:::: {.wsp-text data-name="start"}
+Tippe auf einen Baustein oder zieh ihn in den Bericht. Das Intervall oben lässt sich verschieben und an den Enden breiter ziehen.
+::::
+
+:::: {.wsp-text data-name="weiter"}
+Es fehlt noch etwas. Ein Berichtssatz, der trägt, hat drei Teile: Zahl, Spanne, Maßstab.
+::::
+
+:::: {.wsp-text data-name="passt"}
+So weiß der Vorstand, woran er ist: eine Zahl, ihre Spanne und ein Maßstab aus der Sache.
+::::
+
+:::: {.wsp-text data-name="a1"}
+**%m%&nbsp;Minuten im Schnitt** SmartRail spart im Schnitt %m%&nbsp;Minuten je Fahrt.
+::::
+
+:::: {.wsp-text data-name="a2"}
+**„signifikant“** SmartRail wirkt, das Ergebnis ist signifikant. *Ein Ja-Nein-Urteil. Wie viel SmartRail spart, erfährt der Vorstand so nicht.*
+::::
+
+:::: {.wsp-text data-name="b1"}
+**von %lo% bis %hi%** Zu den Daten passen %lo% bis %hi%&nbsp;Minuten.
+::::
+
+:::: {.wsp-text data-name="b2"}
+**steht fest** Die Zahl ist gemessen, sie steht also fest. *Naheliegend, aber kein Messwert trifft den wahren Wert genau. Ohne Spanne ist die Zahl nur eine halbe Auskunft.*
+::::
+
+:::: {.wsp-text data-name="c1"}
+**alles über 1&nbsp;Minute** Alle diese Werte liegen über der Mindestwirkung von 1&nbsp;Minute. *Schau auf das linke Ende: Das Intervall reicht hier unter die Mindestwirkung von 1&nbsp;Minute.*
+::::
+
+:::: {.wsp-text data-name="c2"}
+**teils unter 1&nbsp;Minute** Manche dieser Werte liegen unter der Mindestwirkung. Ob es sich lohnt, ist offen. *Schau auf das linke Ende: Es liegt hier nicht zwischen null und der Mindestwirkung.*
+::::
+
+:::: {.wsp-text data-name="c3"}
+**teils unter null** Manche dieser Werte liegen sogar unter null. Auch ein Nachteil passt zu den Daten. *Schau auf das linke Ende: Unter null reicht das Intervall hier nicht.*
+::::
+
+:::: {.wsp-text data-name="c4"}
+**null ist nicht dabei** Null ist nicht dabei, also lohnt sich SmartRail. *Ob die Null dabei ist oder nicht, bleibt ein Ja-Nein-Urteil. Der Maßstab ist die Mindestwirkung, nicht die Null.*
+::::
+:::::
+
+::::::
+
+<link rel="stylesheet" href="assets/abschluss-w02.css">
 <script src="assets/abschluss.js"></script>
+<script src="assets/abschluss-w02.js"></script>
 
 ## Wie es weitergeht
 
