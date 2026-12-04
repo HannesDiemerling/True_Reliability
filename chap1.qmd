@@ -21,7 +21,7 @@ Die Population sind alle, über die du etwas wissen willst. Die Stichprobe ist d
 
 Stell dir einen Topf Suppe vor. Um zu wissen, ob Salz fehlt, isst du nicht den ganzen Topf. Ein Löffel genügt, wenn vorher umgerührt wurde. Liegt das Salz noch am Boden, hilft auch die größte Kelle von oben nicht: Sie schmeckt fad, obwohl der Topf versalzen ist.
 
-Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population hat die gleiche Chance, in die Stichprobe zu kommen. Dann ist die Stichprobe im Kleinen so gemischt wie die Population im Großen.
+Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population hat eine bekannte Chance, in die Stichprobe zu kommen. Im einfachsten Fall haben alle dieselbe Chance. Dann ist die Stichprobe im Kleinen so gemischt wie die Population im Großen.
 
 ::: {.callout-note title="Begriff: Repräsentativität"}
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten.

@@ -44,7 +44,7 @@ In einer App im Browser wendest du das Gelesene sofort an.
 ::: {}
 **3&nbsp;·&nbsp;Prüfen**
 
-Danach vergleichst du deine Beobachtung mit der Auflösung und beantwortest zwei bis drei Fragen.
+Danach vergleichst du deine Beobachtung mit der Auflösung und beantwortest drei Fragen.
 :::
 :::
 
@@ -68,7 +68,7 @@ Der ganze Workshop dauert etwa 75&nbsp;Minuten. Bei jedem Kapitel steht, wie lan
 5. [Unsicherheit quantifizieren](chap5.qmd) [15&nbsp;min]{.ws-pill}
 :::
 
-Zum Schluss wartet [„Abschluss: Alles zusammen“](abschluss.qmd). Dort arbeitest du als Teil des Projektteams einen Fall durch: ein Parcours aus kleinen Experimenten zum Ausprobieren, etwa 12 bis 15&nbsp;Minuten, mit neuen Beispielen und ohne Punkte.
+Zum Schluss wartet [„Abschluss: Alles zusammen“](abschluss.qmd). Dort arbeitest du als Teil des Projektteams einen Fall durch: ein Parcours aus kleinen Experimenten zum Ausprobieren, etwa 12 bis 15&nbsp;Minuten, mit bekannten und neuen Beispielen und ohne Punkte.
 
 Spickzettel zu diesem Workshop: [ansehen ↗](https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-02-repraesentativitaet-stichprobengroesse.html){target="_blank" rel="noopener"} · [PDF ↗](https://hannesdiemerling.github.io/Frequent-Reformation/cheatsheets/workshop-02-repraesentativitaet-stichprobengroesse.pdf){target="_blank" rel="noopener"}
 

@@ -477,7 +477,7 @@ Die 32&nbsp;Prozent liegen unter den 61&nbsp;Prozent von Simmons et al., weil do
 :::
 
 ::: {.callout-tip title="Merksatz"}
-Wer viele Auswertungen durchprobiert, findet irgendwann einen Zufallstreffer. Glaubwürdig ist, was vor dem Blick in die Daten festgelegt war.
+Wer viele Auswertungen durchprobiert, findet leicht einen Zufallstreffer. Glaubwürdig ist, was vor dem Blick in die Daten festgelegt war.
 :::
 
 ## Wie es weitergeht
