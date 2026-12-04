@@ -91,7 +91,7 @@ Wer sucht, findet: 2 von 24&nbsp;Pfaden enden unter 0.05, obwohl SmartRail auf d
 ::::
 
 :::: {.wsp-kern}
-Wer genug Auswertungen probiert, findet fast immer einen Zufallstreffer, auch ohne Effekt.
+Wer viele Auswertungen probiert, findet oft einen Zufallstreffer, auch ohne Effekt: Mit jedem Pfad wächst die Chance.
 ::::
 
 :::: {.wsp-text data-name="szene"}
@@ -263,7 +263,7 @@ So weiß der Vorstand, woran er ist: eine Zahl, ihre Spanne und ein Maßstab aus
 ::::
 
 :::: {.wsp-text data-name="a1"}
-**%m%&nbsp;Minuten im Schnitt** SmartRail spart im Schnitt %m%&nbsp;Minuten je Fahrt.
+**%m%&nbsp;Minuten im Schnitt** Geschätzt spart SmartRail im Schnitt %m%&nbsp;Minuten je Fahrt.
 ::::
 
 :::: {.wsp-text data-name="a2"}

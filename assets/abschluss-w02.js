@@ -467,6 +467,7 @@
     var kzAus = kennzahl(tafel, "Ausgewertet", "w2-kz--aus");
     var kzSchein = kennzahl(tafel, "Scheinbare Ersparnis", "w2-kz--schein");
     var kzFach = kennzahl(tafel, "Wahr sind 2,5 min. Gemeldet wird", "w2-kz--fach");
+    var fachW = kzFach.el.querySelector(".wsp-kennzahl__wert");
     var viel = false, t = 10, doppelt = false, fertig = false;
     var schalter = h.schalter({ name: "10-mal so viele Fahrten", an: false, aendern: function (an) { stoppZeig(); setzViel(!!an); } });
     var schHuelle = h.el("div", "w2-schalter"); schHuelle.appendChild(schalter); tafel.appendChild(schHuelle);
@@ -592,7 +593,12 @@
       e.scheinT.textContent = "ausgewertet: " + h.zahl(s.m, 1);
       kzAus.wert(h.zahl(s.n, 0) + " von " + h.zahl(s.alle, 0));
       kzSchein.wert(min(s.m));
-      kzFach.wert("das " + h.zahl(s.m / WAHR, 1) + "-Fache");
+      /* Nur die Zahl mit gleich breiten Ziffern: In „-Fache“ würde tabular-nums den Bindestrich verbreitern. */
+      var fachZ = h.zahl(s.m / WAHR, 1);
+      if (fachW.getAttribute("data-z") !== fachZ) {
+        fachW.setAttribute("data-z", fachZ);
+        fachW.innerHTML = 'das&nbsp;<span class="w2-tnum">' + fachZ + "</span>-Fache";
+      }
       /* Hinweis „das Doppelte“ folgt dem Faktor der Tafel, solange er steht */
       var fachH = tafel.querySelector(".w2-hinweis .w2-fach");
       if (fachH) {

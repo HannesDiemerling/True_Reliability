@@ -78,6 +78,8 @@
 .w2-kz--zufall { border-left-color: var(--bp-teal); }
 .w2-kz--wahr, .w2-kz--schein { border-left-color: var(--bp-coral); }
 .w2-kz--fach { border-left-color: var(--bp-sand); }
+.w2-kz--fach .wsp-kennzahl__wert { font-variant-numeric: normal; }
+.w2-kz--fach .w2-tnum { font-variant-numeric: tabular-nums; }
 .w2-knoepfe { display: flex; gap: 0.4rem; }
 .w2-knoepfe .wsp-knopf { flex: 1 1 0; min-width: 0; padding-left: 0.25rem; padding-right: 0.25rem; font-size: 0.78rem; white-space: nowrap; justify-content: center; }
 .w2-tafel > .wsp-knopf { width: 100%; justify-content: center; }
@@ -343,9 +345,10 @@
 @keyframes w2c-schein { 0% { transform: scale(0.6); opacity: 0.45; } 100% { transform: scale(1.7); opacity: 0; } }
 .w2-c__ende.ist-wahl .w2-c__tipp { pointer-events: all; cursor: pointer; }
 
-.w2-c__zahl { font-size: 11px; font-variant-numeric: tabular-nums; fill: var(--ws-muted); opacity: 0; transition: opacity 320ms linear; pointer-events: none; }
+/* 10,5 px und Treffer 11,5 px: Bei 24 Enden nebeneinander bleibt zwischen den Zahlen Luft. */
+.w2-c__zahl { font-size: 10.5px; font-variant-numeric: tabular-nums; fill: var(--ws-muted); opacity: 0; transition: opacity 320ms linear; pointer-events: none; }
 .w2-c__zahl.ist-da { opacity: 1; }
-.w2-c__zahl.ist-treffer { fill: var(--w2c-treffer); font-weight: 800; font-size: 12.5px; }
+.w2-c__zahl.ist-treffer { fill: var(--w2c-treffer); font-weight: 800; font-size: 11.5px; }
 
 .w2-c__blase { opacity: 0; pointer-events: none; }
 .w2-c__blase.ist-da { opacity: 1; }
@@ -387,7 +390,8 @@
 .w2-c.ist-schmal .w2-c__p { grid-row: 2 / 4; align-self: center; }
 .w2-c.ist-schmal .w2-c__rand { position: static; width: auto; min-height: 0; order: 3; }
 .w2-c.ist-schmal .w2-c__wahl { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 0.6rem; }
-.w2-c.ist-schmal .w2-c__frage:last-child { grid-column: 1 / -1; }
+/* Wochentage und Fahrten über die ganze Breite: „nur Werktage“ bleibt einzeilig. */
+.w2-c.ist-schmal .w2-c__frage:nth-child(3), .w2-c.ist-schmal .w2-c__frage:last-child { grid-column: 1 / -1; }
 .w2-c.ist-schmal .w2-c__knoepfe { display: flex; }
 .w2-c.ist-schmal .w2-c__knopf { flex: 1 1 0; padding: 0.45rem 0.3rem; min-height: 2.5rem; white-space: normal; }
 
