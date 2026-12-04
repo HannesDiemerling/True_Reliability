@@ -385,7 +385,7 @@ Alle Begriffe und Formeln findest du zum Nachschlagen unter [Begriffe und Formel
 
 ## Wie es weitergeht
 
-Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop&nbsp;03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [[Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/). Vorher kannst du im [Abschluss](abschluss.qmd) den ganzen Workshop noch einmal durchspielen, mit neuen Beispielen und in etwa fünf Minuten.
+Ein Konfidenzintervall beantwortet eine umständliche Frage: Was würde bei vielen Wiederholungen der Studie passieren? [Workshop&nbsp;03 „Denke Bayesianisch“](https://hannesdiemerling.github.io/Thinking_Bayesian/) zeigt dir, wie du direkter fragen kannst: Wie plausibel ist welcher Wert, nach allem, was ich weiß? Alle Workshops und weitere Materialien findest du bei [[Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/). Vorher kannst du im [Abschluss](abschluss.qmd) den ganzen Workshop noch einmal durchspielen, mit neuen Beispielen und in etwa 12 bis 15&nbsp;Minuten.
 
 <nav class="workshop-nav" aria-label="Kapitelnavigation">
   <a class="wnav-prev" href="chap4.html"><span class="wnav-dir">Zurück</span><span class="wnav-sub">4&nbsp;·&nbsp;Schätzgenauigkeit und tolerierbarer Fehler</span></a>

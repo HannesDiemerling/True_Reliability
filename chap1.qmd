@@ -27,16 +27,16 @@ Das Umrühren ist in der Forschung die Zufallsauswahl: Jeder Fall der Population
 Eine Stichprobe ist repräsentativ, wenn sie im Kleinen so zusammengesetzt ist wie die Population im Großen. Beispiel: Wer nur Zugfahrten bei Sonnenschein auswertet, erfährt nichts über Fahrten im Schneesturm. Diese Stichprobe ist nicht repräsentativ für alle Fahrten.
 :::
 
-**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann dasselbe schiefe Ergebnis, nur mit weniger Schwanken. Darum geht es in Kapitel&nbsp;2.
+**Eine einseitige Stichprobe bleibt einseitig, egal wie groß sie ist.** Mehr Daten liefern dann dasselbe schiefe Ergebnis, nur mit weniger Schwanken. Das siehst du gleich in der App, genauer in Kapitel&nbsp;2.
 
 Aber auch eine gut gemischte Stichprobe trifft den wahren Wert nicht genau. Jede zufällige Auswahl fällt etwas anders aus, und mit ihr das Ergebnis. Dieses Schwanken heißt Zufallsfehler. **Je mehr du misst, desto kleiner wird er.** Das probierst du in diesem Kapitel aus.
 
 ::: {.callout-note title="Begriff: Zufallsfehler"}
-Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt selten genau fünfmal Kopf.
+Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt oft nicht genau fünfmal Kopf.
 :::
 
 ::: {.ws-zufall data-art="muenze" data-wuerfe="10"}
-**Probier es aus.** Wirf eine Münze zehnmal und zähle Kopf. Wirf mehrere Runden und vergleiche. Genau fünfmal Kopf fällt nur in etwa jeder vierten Runde, obwohl die Münze fair ist: Zehn Würfe sind eine kleine Stichprobe, und kleine Stichproben schwanken.
+**Probier es aus.** Wirf eine Münze zehnmal und zähle Kopf. Wirf mehrere Runden und vergleiche. Genau fünfmal Kopf fällt nur in etwa jeder vierten Runde, obwohl die Münze fair ist. Mal sind es 3, mal 7: Bei nur zehn Würfen schwankt der Anteil stark. Bei 100&nbsp;Würfen läge er fast immer zwischen 40 und 60&nbsp;Prozent.
 
 [Mit einer echten Münze geht es auch: zehnmal werfen, Kopf zählen, noch einmal.]{.ws-ohne-skript}
 :::
@@ -57,7 +57,7 @@ Wertet jedes Team dagegen 500&nbsp;Fahrten aus, liegen die Ergebnisse nah beiein
 
 ## Deine Aufgabe
 
-Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5&nbsp;Minuten. Mit dem Schalter werten alle Studien nur Fahrten auf Schönwetter-Strecken aus.
+Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5&nbsp;Minuten. Mit dem Schalter werten alle Studien nur Fahrten auf ruhigen Strecken bei gutem Wetter aus. Diese Strecken heißen hier kurz Schönwetter-Strecken.
 
 ::: {.callout-note title="Begriff: Histogramm"}
 Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App dieses Kapitels zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten.
@@ -374,7 +374,7 @@ app = App(app_ui, server)
 
 **Schritt 3.** Bei 180&nbsp;Fahrten sind es zum ersten Mal 95 Studien. Danach schwankt die Zahl noch leicht, denn auch 100 Studien sind nur eine Stichprobe. Kapitel&nbsp;4 zeigt dir die Formel dahinter. Sie nennt 246&nbsp;Fahrten.
 
-**Schritt 4.** Auf Schönwetter-Strecken spart SmartRail in unserem Beispiel im Schnitt 4,0&nbsp;Minuten. Das Histogramm rückt deshalb um 1,5&nbsp;Minuten nach rechts: Das ist die Verzerrung. Bei 500&nbsp;Fahrten ist es genauso schmal wie ohne Schalter, aber nur noch 9 der 100 Studien liegen höchstens 1&nbsp;Minute neben dem wahren Wert, bei 20&nbsp;Fahrten waren es 37. Mehr Fahrten machen das Ergebnis ruhiger, nicht richtiger: die große Kelle aus dem nicht umgerührten Topf.
+**Schritt 4.** Auf Schönwetter-Strecken spart SmartRail in unserem Beispiel im Schnitt 4,0&nbsp;Minuten. Das Histogramm rückt deshalb um 1,5&nbsp;Minuten nach rechts: Das ist die Verzerrung. Zähle wieder die Studien, die höchstens 1&nbsp;Minute neben dem wahren Wert liegen: Bei 20&nbsp;Fahrten sind es 37 der 100, bei 500&nbsp;Fahrten nur noch 9. Dabei ist das Histogramm bei 500&nbsp;Fahrten genauso schmal wie ohne Schalter. Mehr Fahrten machen das Ergebnis ruhiger, nicht richtiger: die große Kelle aus dem nicht umgerührten Topf.
 :::
 
 ## Prüfe dich

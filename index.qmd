@@ -22,7 +22,7 @@ Du kannst nicht alle Fahrten messen. Also misst du einige und schließt von ihne
 
 ## Für wen
 
-Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich das Ergebnis einer Studie ist und wann es auch für alle gilt, die nicht untersucht wurden. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn in einer begleiteten Veranstaltung, stimmt die Kursleitung das Vorgehen mit dir ab.
+Der Workshop ist für alle gedacht, die verstehen möchten, wie verlässlich das Ergebnis einer Studie ist und wann es auch für alle gilt, die nicht untersucht wurden. Du kannst ihn allein und im eigenen Tempo durcharbeiten. Besuchst du ihn als geführten Workshop, stimmen wir das Vorgehen mit dir ab.
 
 Vorwissen brauchst du kaum. Kapitel&nbsp;3 nutzt den p-Wert und das Wort „signifikant“. Beides erklärt [Workshop&nbsp;01](https://hannesdiemerling.github.io/Beyond_Significance/), eine Kurzfassung steht im Kapitel selbst. Alle Fachbegriffe findest du außerdem unter [Begriffe und Formeln](begriffe.qmd).
 
@@ -74,7 +74,7 @@ Spickzettel zu diesem Workshop: [ansehen ↗](https://hannesdiemerling.github.io
 
 ## Fragen und Rückmeldungen
 
-Deine Rückmeldung hilft, diesen Workshop zu verbessern. Bei Fragen oder Anregungen wende dich an die Kursleitung oder nutze die [Kontaktseite von [Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/kontakt/).
+Deine Rückmeldung hilft, diesen Workshop zu verbessern. Bei Fragen oder Anregungen sprich uns im geführten Workshop direkt an oder nutze die [Kontaktseite von [Beyond p-values]{.text-nowrap}](https://hannesdiemerling.github.io/Frequent-Reformation/kontakt/).
 
 ## Die anderen Workshops
 

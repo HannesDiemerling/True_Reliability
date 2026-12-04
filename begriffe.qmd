@@ -4,9 +4,9 @@ title: "Begriffe und Formeln"
 body-classes: bp-ohne-tips
 ---
 
-Hier findest du die Fachbegriffe und Formeln dieses Workshops zum Nachschlagen. Die Erklärungen entsprechen denen in den Kapiteln. In Klammern steht, wo der Begriff zuerst vorkommt.
+Hier findest du die Fachbegriffe und Formeln dieses Workshops zum Nachschlagen. Die meisten Erklärungen stehen so auch in den Kästen der Kapitel. Einige Begriffe, etwa Zufallsauswahl und Glaubwürdigkeitsintervall, kommen dort nur im Text vor und sind hier ausführlicher erklärt. In Klammern steht, wo der Begriff zuerst vorkommt.
 
-**Alle Begriffe der drei Workshops** stehen im [Glossar von [Beyond p-values]{.text-nowrap} ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/){target="_blank" rel="noopener"} (öffnet in neuem Tab). Dieselben Erklärungen erscheinen in den Kapiteln, wenn du auf einen gepunktet unterstrichenen Begriff zeigst oder tippst. Jeder Kasten unten verweist auf seinen Eintrag dort.
+**Alle Begriffe der drei Workshops** stehen im [Glossar von [Beyond p-values]{.text-nowrap} ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/){target="_blank" rel="noopener"} (öffnet in neuem Tab). Dieselben Erklärungen erscheinen in den Kapiteln, wenn du auf einen unterstrichenen Begriff zeigst oder tippst. Jeder Kasten unten verweist auf seinen Eintrag dort.
 
 ## Begriffe von A bis Z
 
@@ -143,7 +143,7 @@ Im Glossar: [Zufallsauswahl ↗](https://hannesdiemerling.github.io/Frequent-Ref
 :::
 
 ::: {.callout-note title="Begriff: Zufallsfehler"}
-Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt selten genau fünfmal Kopf. (Kapitel&nbsp;1)
+Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt oft nicht genau fünfmal Kopf. (Kapitel&nbsp;1)
 
 Im Glossar: [Zufallsfehler ↗](https://hannesdiemerling.github.io/Frequent-Reformation/glossar/#zufallsfehler){target="_blank" rel="noopener"}.
 :::

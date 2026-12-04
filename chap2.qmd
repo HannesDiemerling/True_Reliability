@@ -33,7 +33,7 @@ Die Stichprobe ist dann nicht mehr repräsentativ. Im Bild aus Kapitel&nbsp;1: A
 
 Die Bahn testet SmartRail auf 100 ICE-Fahrten quer durch das Netz. Über alle 100&nbsp;Fahrten spart das System im Schnitt 2,5&nbsp;Minuten, wie in Kapitel&nbsp;1. Aber nicht überall gleich viel: Auf ruhigen Strecken spart es viel, auf schwierigen fast nichts.
 
-Sturmtief über Norddeutschland. Ein ICE steht vor Hannover, eine Weiche ist vereist. In solchen Momenten bricht oft auch die Funkverbindung der Messbox ab. Die Fahrt landet als lückenhafter Datensatz im System, und die Auswertung sortiert sie später aus. Übrig bleiben die Fahrten bei Sonnenschein.
+Sturmtief über Norddeutschland. Ein ICE steht vor Hannover, eine Weiche ist vereist. In solchen Momenten bricht oft auch die Funkverbindung der Messbox ab. Die Fahrt landet als lückenhafter Datensatz im System, und die Auswertung sortiert sie später aus. Übrig bleiben die ruhigen Fahrten bei gutem Wetter.
 
 Das Team wertet nur die vollständigen Fahrten aus und meldet einen großen Erfolg. Im Alltag hilft dieses Ergebnis wenig. **Denn gerade die Fahrten, bei denen SmartRail kaum wirkt, fehlen in der Rechnung.**
 

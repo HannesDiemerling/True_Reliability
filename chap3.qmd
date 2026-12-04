@@ -39,7 +39,7 @@ p-Hacking gehört zu den fragwürdigen Forschungspraktiken (QRPs).
 Fragwürdige Forschungspraktiken sind Vorgehensweisen, die kein offener Betrug sind, aber Ergebnisse besser aussehen lassen, als die Daten hergeben. Die Abkürzung QRP kommt vom englischen „questionable research practices“. Beispiel: von fünf gemessenen Größen nur die eine berichten, bei der sich etwas zeigt.
 :::
 
-Warum ist das ein Problem? Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5 von 100 Studien ohne echten Effekt fälschlich einen Erfolg melden. Das gilt aber nur für eine einzige, vorher festgelegte Auswertung. **Mit jedem weiteren Pfad wächst die Chance auf einen Zufallstreffer.**
+Warum ist das ein Problem? Die Schwelle 0.05 soll dafür sorgen, dass nur etwa 5 von 100 Studien ohne echten Effekt fälschlich einen Effekt melden. Das gilt aber nur für eine einzige, vorher festgelegte Auswertung. **Mit jedem weiteren Pfad wächst die Chance auf einen Zufallstreffer.**
 
 ::: {.callout-note title="Begriff: Falsch-positives Ergebnis und Alpha-Fehler"}
 Ein falsch-positives Ergebnis meldet einen Effekt, den es nicht gibt. Dieser Irrtum heißt auch Alpha-Fehler. Die Schwelle 0.05 soll dafür sorgen, dass er nur in etwa 5 von 100 Studien ohne echten Effekt vorkommt. Beispiel: ein Rauchmelder, der bei angebranntem Toast Alarm schlägt.
