@@ -9,7 +9,7 @@ pagetitle: "Start"
 
 Finde heraus, wie verlässlich ein Effekt ist und wann du von einer Stichprobe auf die ganze Population schließen darfst.
 
-[5 Kapitel]{.ws-pill} [ca. 75&nbsp;min]{.ws-pill} [im eigenen Tempo]{.ws-pill}
+[5 Kapitel]{.ws-pill} [ca. 75&nbsp;min]{.ws-pill} [Im eigenen Tempo]{.ws-pill}
 
 [Kapitel&nbsp;1 starten](chap1.qmd){.ws-btn}
 :::
@@ -52,7 +52,7 @@ Die Apps laufen direkt in deinem Browser. Du musst nichts installieren, und alle
 
 ## Die Kapitel
 
-Der ganze Workshop dauert etwa 75&nbsp;Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Die Kapitel bauen aufeinander auf, halte deshalb am besten die Reihenfolge ein. Jedes Kapitel beantwortet eine Frage:
+Die fünf Kapitel dauern zusammen etwa 75&nbsp;Minuten. Bei jedem Kapitel steht, wie lange es ungefähr dauert. Die Kapitel bauen aufeinander auf, halte deshalb am besten die Reihenfolge ein. Jedes Kapitel beantwortet eine Frage:
 
 1. Wie stark schwankt ein Ergebnis, wenn ich nur wenige Fahrten messe?
 2. Was passiert, wenn ausgerechnet die schwierigen Fahrten fehlen?
