@@ -69,7 +69,7 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 550
+#| viewerHeight: 540
 
 from shiny import App, render, ui
 import textwrap
@@ -196,7 +196,8 @@ app_ui = ui.page_fluid(
             ui.output_ui("kennzahlen"),
             col_widths={"sm": (5, 7)},
         ),
-        ui.output_plot("precision_plot", height="340px"),
+        # 330 px: Schritt-Leiste und App passen bei 1280 x 720 mit Luft ins Fenster.
+        ui.output_plot("precision_plot", height="330px"),
     ),
     ui.tags.script(KOMMA_JS),
 )
@@ -224,6 +225,11 @@ def server(input, output, session):
             ax.fill_between([], [], [], color=SAND, alpha=0.6, label="Fehler klein genug")
             ax.plot([], [], color=TEAL, linewidth=2, label="Nötige Fahrten")
 
+        # Achsen ein Stück nach außen setzen: Bei großer Toleranz liegt die Linie
+        # „Nötige Fahrten“ bei 10 Fahrten, bei kleiner die Toleranzlinie bei 0,5 Minuten.
+        # Ohne Abstand lägen sie fast auf den Achsen.
+        ax.spines["left"].set_position(("outward", 8))
+        ax.spines["bottom"].set_position(("outward", 8))
         ax.set_xlim(0, 1000)
         ax.set_ylim(0, 6)
         ax.set_xticks([0, 200, 400, 600, 800, 1000])

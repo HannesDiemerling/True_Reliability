@@ -59,7 +59,7 @@ Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
 
 ```{shinylive-python}
 #| standalone: true
-#| viewerHeight: 550
+#| viewerHeight: 540
 
 from shiny import App, render, ui
 import textwrap
@@ -185,7 +185,8 @@ app_ui = ui.page_fluid(
             ui.output_ui("kennzahlen"),
             col_widths={"sm": (5, 7)},
         ),
-        ui.output_plot("scatter_plot", height="340px"),
+        # 330 px: Schritt-Leiste und App passen bei 1280 x 720 mit Luft ins Fenster.
+        ui.output_plot("scatter_plot", height="330px"),
     ),
 )
 
@@ -203,11 +204,13 @@ def server(input, output, session):
                    edgecolor=GRAU, linewidth=1.2, label="Fahrt fehlt in der Auswertung")
         ax.scatter(KOMPLEX[bleibt], ERSPARNIS[bleibt], s=42, color=NAVY,
                    label="Fahrt wird ausgewertet")
-        # Die Korallenlinie liegt unten, die gestrichelte Teal-Linie mit weiten
-        # Lücken darüber. So sind im Startzustand (beide bei 2,5) beide zu sehen.
-        ax.axhline(WAHR, color=TEAL, linestyle=(0, (4, 3)), linewidth=2, zorder=3,
+        # Liegen beide Durchschnitte gleich (Startzustand, beide 2,5), verdeckt keine
+        # Linie die andere: Die breite Korallenlinie liegt unten und ragt oben und
+        # unten sichtbar heraus, die schmale gestrichelte Teal-Linie läuft in ihrer
+        # Mitte. Beide liegen über den Punkten.
+        ax.axhline(WAHR, color=TEAL, linestyle=(0, (5, 3)), linewidth=2, zorder=4,
                    label="Durchschnitt aller 100 Fahrten")
-        ax.axhline(mittel, color=CORAL, linewidth=3, zorder=2,
+        ax.axhline(mittel, color=CORAL, linewidth=5, zorder=3,
                    label="Durchschnitt der ausgewerteten Fahrten")
 
         ax.set_xlim(0.5, 10.5)

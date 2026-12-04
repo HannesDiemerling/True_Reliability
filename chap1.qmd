@@ -35,6 +35,12 @@ Aber auch eine gut gemischte Stichprobe trifft den wahren Wert nicht genau. Jede
 Der Zufallsfehler ist die Abweichung zwischen dem Ergebnis einer Stichprobe und dem wahren Wert, die allein durch die zufällige Auswahl entsteht. Beispiel: Wirfst du eine Münze zehnmal, kommt selten genau fünfmal Kopf.
 :::
 
+::: {.ws-zufall data-art="muenze" data-wuerfe="10"}
+**Probier es aus.** Wirf eine Münze zehnmal und zähle Kopf. Wirf mehrere Runden und vergleiche. Genau fünfmal Kopf fällt nur in etwa jeder vierten Runde, obwohl die Münze fair ist: Zehn Würfe sind eine kleine Stichprobe, und kleine Stichproben schwanken.
+
+[Mit einer echten Münze geht es auch: zehnmal werfen, Kopf zählen, noch einmal.]{.ws-ohne-skript}
+:::
+
 ## Beispiel SmartRail: Zwei Teams, zwei Ergebnisse
 
 SmartRail ist ein fiktives Pilot-System der Deutschen Bahn, das in den Workshops als durchgängiges Beispiel dient. Es soll Verspätungen von ICE-Zügen verringern. Für jede Fahrt vergleicht die Bahn die tatsächliche Verspätung mit der Prognose für dieselbe Fahrt ohne SmartRail. Der Unterschied sind die eingesparten Minuten dieser Fahrt.
@@ -51,7 +57,7 @@ Wertet jedes Team dagegen 500&nbsp;Fahrten aus, liegen die Ergebnisse nah beiein
 
 ## Deine Aufgabe
 
-Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5&nbsp;Minuten.
+Die App spielt 100 Studien auf einmal durch. Jede Studie zieht zufällig gleich viele Fahrten aus allen ICE-Fahrten und berechnet, wie viele Minuten SmartRail im Schnitt spart. Ein Histogramm zeigt die 100 Ergebnisse. Die senkrechte Linie markiert den wahren Wert von 2,5&nbsp;Minuten. Mit dem Schalter werten alle Studien nur Fahrten auf Schönwetter-Strecken aus.
 
 ::: {.callout-note title="Begriff: Histogramm"}
 Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden in gleich breite Klassen sortiert, und jeder Balken zählt, wie viele in seine Klasse fallen. Beispiel: In der App dieses Kapitels zählt jeder Balken, wie viele der 100 Studien ein Ergebnis in diesem Bereich hatten.
@@ -60,6 +66,7 @@ Ein Histogramm zeigt, wie oft Werte in einem Bereich vorkommen. Die Werte werden
 1. Lass den Regler „Fahrten je Studie“ auf 20. Lies im Feld mit den Kennzahlen ab: Was ist das kleinste, was das größte Ergebnis der 100 Studien? Wie viele Studien liegen höchstens 1&nbsp;Minute neben dem wahren Wert?
 2. Schätze, bevor du schiebst: Wie viele Studien liegen bei 500&nbsp;Fahrten höchstens 1&nbsp;Minute daneben? Stelle dann 500 ein und vergleiche.
 3. Suche die kleinste Fahrtenzahl, bei der mindestens 95 der 100 Studien höchstens 1&nbsp;Minute danebenliegen.
+4. Schalte „Nur Schönwetter-Strecken auswerten“ ein und vergleiche 20 und 500&nbsp;Fahrten. Wo liegt jetzt die Mitte des Histogramms? Wie viele Studien liegen höchstens 1&nbsp;Minute neben dem wahren Wert?
 
 ::: {.ws-loading}
 Die App wird geladen. Beim ersten Aufruf kann das bis zu einer Minute dauern.
@@ -177,9 +184,17 @@ SUMME = np.cumsum(Z, axis=1)
 
 KLASSEN = np.arange(-6, 11.01, 0.5)   # feste Klassen, je eine halbe Minute breit
 
-def ergebnisse(n):
+# Schalter „Nur Schönwetter-Strecken“: Die Studien ziehen nur aus ruhigen Fahrten.
+# Dort spart SmartRail im Schnitt 4,0 Minuten, die Mitte der Ziehung liegt also
+# 1,5 Minuten neben dem wahren Wert. Dieselben Zufallszahlen, nur verschoben:
+# Ohne Schalter bleiben alle Zahlen im Text unverändert. Die Verschiebung ist ein
+# Vielfaches der Klassenbreite, das Histogramm behält deshalb seine Form.
+SCHOEN = 4.0
+
+def ergebnisse(n, schoen=False):
     """Durchschnitt der ersten n Fahrten, für jede der 100 Studien."""
-    return WAHR + SD * SUMME[:, n - 1] / n
+    mitte = SCHOEN if schoen else WAHR
+    return mitte + SD * SUMME[:, n - 1] / n
 
 def mz(x, n=1):
     """Zahl mit Dezimalkomma und echtem Minuszeichen."""
@@ -188,8 +203,25 @@ def mz(x, n=1):
         t = t.lstrip("-")
     return t.replace("-", "−")
 
+def legende_breit(fig, ax, breite_px):
+    """Legende unter dem Plot: zweispaltig, wenn der Plot breit genug ist, sonst einspaltig."""
+    griffe, namen = ax.get_legend_handles_labels()
+    spalten = 2 if (breite_px or 0) >= 500 else 1
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=spalten)
+
+# Nur für diese App: Schalter so groß wie die Beschriftung des Reglers, Haken in Navy,
+# wenig Abstand, damit die erste Zeile nicht höher wird als das Infofeld.
+# Am Handy ist die Legende einspaltig, dort bekommt der Plot die Zeile zurück.
+ZUSATZ_CSS = """
+.checkbox label, .form-check-label { font-size: .92rem; }
+input[type=checkbox]:checked { background-color: #2A3F66 !important; border-color: #2A3F66 !important; }
+#n_sample-label { margin-bottom: 0; }
+.ws-schalter .shiny-input-container { margin-bottom: 0; }
+@media (max-width: 575px) { #sample_plot { height: 320px !important; } }
+"""
+
 app_ui = ui.page_fluid(
-    ui.tags.style(APP_CSS),
+    ui.tags.style(APP_CSS + ZUSATZ_CSS),
     ui.card(
         ui.card_header("SmartRail: 100 Studien, ein wahrer Wert"),
         ui.layout_columns(
@@ -197,11 +229,15 @@ app_ui = ui.page_fluid(
                 ui.h5("Größe der Studien"),
                 ui.input_slider("n_sample", "Fahrten je Studie",
                                 10, 1000, 20, step=10, sep="."),
+                ui.div(ui.input_checkbox("schoenwetter",
+                                         "Nur Schönwetter-Strecken auswerten", False),
+                       class_="ws-schalter"),
             ),
             ui.output_ui("kennzahlen"),
             col_widths={"sm": (5, 7)},
         ),
-        ui.output_plot("sample_plot", height="320px"),
+        # Am Laptop ist die Legende einzeilig: Die Datenfläche bleibt so groß wie mit 320 px.
+        ui.output_plot("sample_plot", height="300px"),
     ),
 )
 
@@ -209,28 +245,40 @@ def server(input, output, session):
 
     @render.plot
     def sample_plot():
-        m = ergebnisse(input.n_sample())
+        schoen = input.schoenwetter()
+        m = ergebnisse(input.n_sample(), schoen)
 
         fig, ax = figur()
         ax.hist(m, bins=KLASSEN, color=NAVY, edgecolor="white",
                 label="Ergebnisse der 100 Studien")
         ax.axvline(WAHR, color=CORAL, linewidth=2.5,
                    label="Wahrer Wert: 2,5 Minuten")
+        if schoen:
+            # Verschiebung benennen: Pfeil vom wahren Wert zur Mitte der Ziehung,
+            # an festen Stellen über den Balken (die höchsten Balken erreichen 57).
+            ax.annotate("", xy=(SCHOEN, 61), xytext=(WAHR, 61),
+                        arrowprops=dict(arrowstyle="->", color=INK, linewidth=1.5,
+                                        shrinkA=0, shrinkB=0))
+            t = ax.text((WAHR + SCHOEN) / 2, 67, "Verzerrung um 1,5 Minuten",
+                        va="center", ha="center", color=INK,
+                        bbox=dict(facecolor="white", edgecolor="none", pad=1))
+            t.set_in_layout(False)   # die Achsen bleiben in beiden Stellungen gleich groß
 
         ax.set_xlim(-6, 11)
-        ax.set_ylim(0, 60)
+        ax.set_ylim(0, 72)
         ax.set_xticks(range(-6, 11, 2))
         ax.set_yticks([0, 20, 40, 60])
         ax.set_xlabel("Eingesparte Minuten je Fahrt")
         ax.set_ylabel("Anzahl der Studien")
         titel(fig, "Was 100 Studien messen")
-        legende_unten(fig, ax)
+        legende_breit(fig, ax, session.clientdata.output_width("sample_plot"))
         return fig
 
     @render.ui
     def kennzahlen():
         n = input.n_sample()
-        m = ergebnisse(n)
+        schoen = input.schoenwetter()
+        m = ergebnisse(n, schoen)
         nah = int(np.sum(np.abs(m - WAHR) <= NAH))
         return ui.div(
             ui.tags.p(ui.tags.strong("Fahrten je Studie: "),
@@ -240,7 +288,9 @@ def server(input, output, session):
                       " Minuten"),
             ui.tags.p(ui.tags.strong("Bis 1 Minute daneben: "),
                       ui.tags.span(f"{nah}", class_="ws-zahl"), " von 100"),
-            ui.tags.p("Wahrer Wert: 2,5 Minuten je Fahrt.", class_="ws-klein"),
+            # Feste Zeilenzahl: Der Schalter tauscht nur den Text der letzten Zeile.
+            ui.tags.p("Verzerrung: Mitte bei 4,0 statt 2,5." if schoen
+                      else "Wahrer Wert: 2,5 Minuten je Fahrt.", class_="ws-klein"),
             class_="ws-info",
         )
 
@@ -254,7 +304,7 @@ app = App(app_ui, server)
 
 **Schritt 3.** Bei 180&nbsp;Fahrten sind es zum ersten Mal 95 Studien. Danach schwankt die Zahl noch leicht, denn auch 100 Studien sind nur eine Stichprobe. Kapitel&nbsp;4 zeigt dir die Formel dahinter. Sie nennt 246&nbsp;Fahrten.
 
-**Was die App nicht zeigt.** Alle Studien ziehen hier zufällig aus allen Fahrten. Deshalb liegt die Mitte des Histogramms immer beim wahren Wert. Mehr Fahrten machen es nur schmaler.
+**Schritt 4.** Auf Schönwetter-Strecken spart SmartRail in unserem Beispiel im Schnitt 4,0&nbsp;Minuten. Das Histogramm rückt deshalb um 1,5&nbsp;Minuten nach rechts: Das ist die Verzerrung. Bei 500&nbsp;Fahrten ist es genauso schmal wie ohne Schalter, aber nur noch 9 der 100 Studien liegen höchstens 1&nbsp;Minute neben dem wahren Wert, bei 20&nbsp;Fahrten waren es 37. Mehr Fahrten machen das Ergebnis ruhiger, nicht richtiger: die große Kelle aus dem nicht umgerührten Topf.
 :::
 
 ## Prüfe dich

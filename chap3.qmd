@@ -27,6 +27,12 @@ Stell dir die Auswertung als Garten mit vielen Weggabelungen vor. An jeder Gabel
 p-Hacking heißt: so lange an der Auswertung drehen, bis das Ergebnis signifikant ist, und dann nur diesen einen Pfad berichten. Beispiel: Wer würfelt, bis eine Sechs fällt, und nur diesen Wurf erwähnt, hat nicht gelogen und trotzdem getäuscht.
 :::
 
+::: {.ws-zufall data-art="wuerfel" data-ziel="6"}
+**Probier es aus.** Würfle, bis eine Sechs fällt. Gemeldet wird nur der letzte Wurf. Wer oft genug würfelt, bekommt irgendwann eine Sechs. Genauso wächst mit jedem weiteren Auswertungspfad die Chance auf einen p-Wert unter 0.05, rein durch Zufall.
+
+[Mit einem echten Würfel geht es auch: würfeln, bis die Sechs fällt, und die Würfe davor zählen.]{.ws-ohne-skript}
+:::
+
 p-Hacking gehört zu den fragwürdigen Forschungspraktiken (QRPs).
 
 ::: {.callout-note title="Begriff: Fragwürdige Forschungspraktiken (QRPs)"}
@@ -62,7 +68,7 @@ Nebenbei ist die Stichprobe geschrumpft: Von 120&nbsp;Fahrten sind 21 übrig. Si
 Die App enthält genau diesen Datensatz: 60&nbsp;Fahrten je Gruppe, kein wahrer Unterschied. Du findest drei Schalter und eine Auswahl. „Ohne Ausreißer“ streicht in jeder Gruppe die Fahrt mit der größten Verspätung. Jede Kombination ist ein eigener Pfad durch den Garten. Zusammen sind es 24 Pfade.
 
 1. Lass alle Schalter aus. Notiere den p-Wert und die beiden Mittelwerte.
-2. Vollziehe den Weg des Teams nach: ohne Regentage, nur Werktage, nur Berufsverkehr. Prüfe p-Wert und Fahrtenzahl. Gibt es einen zweiten Pfad unter 0.05? Setze danach alles zurück: Bringt ein einzelner Schalter allein den p-Wert unter 0.05?
+2. Vollziehe den Weg des Teams nach: ohne Regentage, nur Werktage, nur Berufsverkehr. [Weg des Teams einstellen]{.ws-stell data-werte="drop_outlier=false;control_weather=true;weekdays_only=true;subgroup=morning"} Prüfe p-Wert und Fahrtenzahl. Gibt es einen zweiten Pfad unter 0.05? Setze danach alles zurück: [Alles zurücksetzen]{.ws-stell data-werte="drop_outlier=false;control_weather=false;weekdays_only=false;subgroup=all"} Bringt ein einzelner Schalter allein den p-Wert unter 0.05?
 3. Lies im Feld mit den Kennzahlen die Zeile „Alle 24 Pfade“. Sie ändert sich nicht, wenn du klickst, denn sie fasst alle Kombinationen zusammen. Überlege: Was stünde im Bericht des Teams, alle 24 Auswertungen oder eine?
 
 ::: {.ws-loading}
@@ -281,18 +287,20 @@ def server(input, output, session):
         m_alt, m_sr = pfad()
 
         fig, ax = figur()
+        # Ausgeschlossene Fahrten klein und blass im Hintergrund, ausgewertete groß,
+        # mit dunklem Rand und obenauf. So findet man sie auch nach drei Filtern.
         ax.scatter(np.r_[X_ALT[~m_alt], X_SR[~m_sr]], np.r_[ALT[~m_alt], SR[~m_sr]],
-                   s=36, facecolor="none", edgecolor=GRAU, linewidth=1.1,
-                   label="Fahrt ausgeschlossen")
-        ax.scatter(X_ALT[m_alt], ALT[m_alt], s=36, color=GRAU,
-                   label="Altes System, ausgewertet")
-        ax.scatter(X_SR[m_sr], SR[m_sr], s=36, color=NAVY,
-                   label="SmartRail, ausgewertet")
+                   s=24, facecolor="none", edgecolor=GRAU, linewidth=0.9, alpha=0.55,
+                   zorder=1, label="Fahrt ausgeschlossen")
+        ax.scatter(X_ALT[m_alt], ALT[m_alt], s=56, color=GRAU, edgecolor=INK,
+                   linewidth=0.9, zorder=3, label="Altes System, ausgewertet")
+        ax.scatter(X_SR[m_sr], SR[m_sr], s=56, color=NAVY, edgecolor=INK,
+                   linewidth=0.9, zorder=3, label="SmartRail, ausgewertet")
         mittel_alt = ALT[m_alt].mean()
         mittel_sr = SR[m_sr].mean()
         ax.plot([0.7, 1.3], [mittel_alt, mittel_alt], color=CORAL, linewidth=3,
-                label="Mittelwert der ausgewerteten Fahrten")
-        ax.plot([1.7, 2.3], [mittel_sr, mittel_sr], color=CORAL, linewidth=3)
+                zorder=4, label="Mittelwert der ausgewerteten Fahrten")
+        ax.plot([1.7, 2.3], [mittel_sr, mittel_sr], color=CORAL, linewidth=3, zorder=4)
 
         ax.set_xlim(0.4, 2.6)
         ax.set_ylim(2, 22)
