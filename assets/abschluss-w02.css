@@ -8,7 +8,8 @@
    Weiß als Fläche, Aussparung oder Saum --wsp-papier; Cream als Fläche --ws-senke;
    Ink als Schrift und Linie --ws-text. Hell sind alle Werte die bisherigen.
    Eigene Rollen der Stationen (dunkel unten, nur am Bildschirm):
-     --w2-coral-schrift   Coral als Schrift (B, D), dunkel heller: #F0977A auf #1F283E 6,6:1
+     --w2-coral-schrift   Coral als Schrift (B, D), dunkel heller: --wsp-coral-schrift des Rahmens
+                          (#F0977A auf #1F283E 6,6:1)
      --w2-coral-schrift78 dasselbe mit etwas mehr Coral (A)
      --w2-zufall          Ring und Marke der Zufallsauswahl (A), dunkel Teal als Schrift
                           (#84C2BC auf #1A2238 7,8:1; das dunkle --wsa-passt-marke hätte 2,9:1)
@@ -25,14 +26,11 @@
 }
 @media screen {
   html[data-ws-schema="dunkel"] .ws-parcours[data-dunkel="ja"] {
-    --w2-coral-schrift: #F0977A;
-    --w2-coral-schrift78: #F0977A;
+    --w2-coral-schrift: var(--wsp-coral-schrift);
+    --w2-coral-schrift78: var(--wsp-coral-schrift);
     --w2-zufall: var(--ws-accent-text);
     --w2-zone-farbe: var(--wsa-nicht-grund);
     --w2-zone: 1;
-  }
-  html[data-ws-schema="dunkel"] .ws-parcours[data-dunkel="ja"] .w2-c {
-    --w2c-treffer: #F0977A;            /* Schrift und Blase der Treffer; Schrift in der Blase dunkel */
   }
   /* Nulllinie (B): dunkel kräftiger, 3,9:1 statt 2,4:1 */
   html[data-ws-schema="dunkel"] .ws-parcours[data-dunkel="ja"] .w2-null { opacity: 0.55; }
@@ -54,7 +52,7 @@
 .w2-grafik svg { display: block; overflow: visible; user-select: none; -webkit-user-select: none; }
 .w2-grafik text { font-family: inherit; }
 .w2-ersatz-svg { position: absolute; left: 0; top: 0; }
-.w2-ersatz-schalter[aria-checked="true"] { background: var(--bp-teal); color: #fff; }
+.w2-ersatz-schalter[aria-checked="true"] { background: var(--bp-teal); color: var(--bp-ink); }   /* Ink auf Teal 5,5:1 (Weiß 2,8:1) */
 /* touch-action wirkt in Chrome nicht auf Formen im SVG (kein CSS-Kasten), nur auf das svg selbst.
    Ohne diese Zeilen bricht der Browser einen Fingerzug nach wenigen Pixeln ab (pointercancel). */
 .w2-a .w2-grafik svg { touch-action: none; }
@@ -240,7 +238,9 @@
    Station C: Garten der Pfade (.w2-c…)
    ===================================================================== */
 .w2-c {
-  --w2c-treffer: color-mix(in srgb, var(--bp-coral) 78%, var(--bp-ink));
+  /* Treffer: Coral als Schrift und als Blase mit weißer Schrift. Hell der dunklere Korallton der
+     Rolle (Weiß darauf 5,0:1; die frühere Mischung mit 78 % Coral hatte 4,1:1) */
+  --w2c-treffer: var(--wsp-coral-schrift);
   height: 100%;
   display: flex;
   flex-direction: column;
