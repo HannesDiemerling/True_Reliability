@@ -76,13 +76,12 @@ from matplotlib.layout_engine import ConstrainedLayoutEngine
 # ---------------------------------------------------------------
 # Gemeinsamer Kopf aller Workshop-Apps (siehe App-Vorlage.md)
 # ---------------------------------------------------------------
-# Farben des Hubs mit festen Rollen
-NAVY  = "#2A3F66"   # das Neue, die Hauptreihe (SmartRail)
-GRAU  = "#8A94A6"   # das Alte, die Vergleichsreihe
-CORAL = "#E27C5C"   # Hervorhebung: aktueller Wert, Schwelle
-TEAL  = "#4FA8A0"   # zweite Hervorhebung, Hilfslinien
-SAND  = "#E8C9A4"   # Flächen, Bereiche
-INK   = "#1B2436"   # Text, Achsen
+# Farben des Hubs mit festen Rollen, je Schema ein Satz (siehe farben())
+HELL = dict(NAVY="#2A3F66", GRAU="#8A94A6", CORAL="#E27C5C", TEAL="#4FA8A0",
+            SAND="#E8C9A4", INK="#1B2436", GRUND="#FFFFFF")
+DUNKEL = dict(NAVY="#9DB4E8", GRAU="#A3ACBC", CORAL="#EE8C6C", TEAL="#5FBDB4",
+              SAND="#C9AE8A", INK="#D5D8DF", GRUND="#222B42")
+globals().update(HELL)
 
 PLOT_H = "270px"    # feste Höhe jedes Plots, in jeder Fensterbreite
 
@@ -94,6 +93,18 @@ plt.rcParams.update({
     "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
     "xtick.color": INK, "ytick.color": INK,
 })
+
+def farben(input):
+    """Erste Zeile jeder Funktion mit @render.plot: liest das Schema der Seite
+    und stellt Farbnamen und matplotlib darauf ein. Wechselt das Schema,
+    zeichnet Shiny den Plot neu. Achsen und Layout bleiben."""
+    f = DUNKEL if input.ws_dunkel() else HELL
+    globals().update(f)
+    plt.rcParams.update({
+        "figure.facecolor": f["GRUND"], "axes.facecolor": f["GRUND"], "savefig.facecolor": f["GRUND"],
+        "axes.edgecolor": f["INK"], "axes.labelcolor": f["INK"], "text.color": f["INK"],
+        "xtick.color": f["INK"], "ytick.color": f["INK"],
+    })
 
 def de(x, n=1):
     """Zahl mit Dezimalkomma: de(2.5) ergibt 2,5"""
@@ -156,8 +167,53 @@ h5 { font-size: 1rem; font-weight: 700; margin-bottom: .75rem; }
 .ws-info .ws-klein { font-size: .82rem; color: #5b6577; margin-top: 8px; }
 .shiny-html-output.recalculating, .shiny-plot-output.recalculating { opacity: 1; }
 :focus-visible { outline: 3px solid #E27C5C; outline-offset: 2px; }
+/* Dunkles Schema der Seite (APP_JS setzt data-ws-schema am <html> der App). Nur Farben, keine Maße. */
+@media screen {
+  html[data-ws-schema="dunkel"], html[data-ws-schema="dunkel"] body { background: #222B42; }
+  html[data-ws-schema="dunkel"] body { color: #C5C8D0; }
+  html[data-ws-schema="dunkel"] .card, html[data-ws-schema="dunkel"] .card-body { background: #222B42; color: #C5C8D0; }
+  html[data-ws-schema="dunkel"] h5, html[data-ws-schema="dunkel"] .control-label { color: #E6E8EE; }
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-bar,
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-handle { background: #9DB4E8; border-color: #9DB4E8; }
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-single { background: #9DB4E8; color: #1B2436; }
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-min,
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-max { background: #1A2238; color: #C5C8D0; }
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-line { background: #3A4560; border-color: #3A4560; }
+  html[data-ws-schema="dunkel"] .irs--shiny .irs-grid-text { color: #9AA1B0; }
+  html[data-ws-schema="dunkel"] .ws-info { background: #1A2238; }
+  html[data-ws-schema="dunkel"] .ws-info .ws-klein { color: #9AA1B0; }
+}
+@media screen { html.ws-wechsel .shiny-plot-output img { visibility: hidden; } }
+"""
+APP_JS = """
+(function () {
+  var seite = null, letzter = null;
+  try { seite = window.parent.document.documentElement; } catch (e) {}
+  function dunkel() { return !!(seite && seite.getAttribute("data-ws-schema") === "dunkel"); }
+  function setzen() {
+    var d = dunkel(), h = document.documentElement;
+    h.setAttribute("data-ws-schema", d ? "dunkel" : "hell");
+    if (!(window.Shiny && Shiny.setInputValue)) { return false; }
+    if (d !== letzter) {
+      if (letzter !== null) { h.classList.add("ws-wechsel"); }
+      letzter = d;
+      Shiny.setInputValue("ws_dunkel", d);
+    }
+    return true;
+  }
+  setzen();
+  var warte = setInterval(function () { if (setzen()) { clearInterval(warte); } }, 50);
+  if (seite && window.MutationObserver) {
+    new MutationObserver(setzen).observe(seite, { attributes: true, attributeFilter: ["data-ws-schema"] });
+  }
+  function fertig() { document.documentElement.classList.remove("ws-wechsel"); }
+  if (window.jQuery) { jQuery(document).on("shiny:idle", fertig); }
+  document.addEventListener("shiny:idle", fertig);
+})();
 """
 # ---------------------------------------------------------------
+
+from matplotlib.colors import to_rgb
 
 MESSWERT = 2.5        # gemessene Ersparnis in Minuten, in der App fest
 MINDEST = 1.0         # Mindestwirkung in Minuten, im Text begründet
@@ -178,6 +234,7 @@ def mz(x, n=2):
 
 app_ui = ui.page_fluid(
     ui.tags.style(APP_CSS),
+    ui.tags.script(APP_JS),
     ui.card(
         ui.card_header("SmartRail: Messwert mit Spanne"),
         # Beide Beschriftungen bewusst zweizeilig: So stehen die Regler
@@ -198,10 +255,18 @@ def server(input, output, session):
 
     @render.plot
     def ci_plot():
+        farben(input)
+        # Sandfläche: im Hellen durchscheinend wie bisher. Im Dunkeln als abgedunkelter
+        # Sandton ohne Transparenz (durchscheinend würde sie auf dem blauen Grund grau);
+        # die Linien darauf behalten so mindestens 3:1.
+        if input.ws_dunkel():
+            sand, flaeche = tuple(0.45 * k for k in to_rgb(SAND)), 1.0
+        else:
+            sand, flaeche = SAND, 0.45
         unten, oben = grenzen(input.n_trips(), input.sd_effect())
 
         fig, ax = figur()
-        ax.axvspan(X_MIN, MINDEST, color=SAND, alpha=0.45,
+        ax.axvspan(X_MIN, MINDEST, color=sand, alpha=flaeche,
                    label="Unter der Mindestwirkung (1 Minute)")
         ax.axvline(0, color=GRAU, linestyle="dotted", linewidth=2,
                    label="Keine Wirkung (0 Minuten)")
@@ -214,8 +279,8 @@ def server(input, output, session):
         ax.plot([], [], linestyle="none", marker="|", markersize=12,
                 markeredgewidth=3.5, color=CORAL, label="Messwert: 2,5 Minuten")
         # Zahlen außen neben den Enden: Sie können sich nie überlagern.
-        # Weißes Feld hinter den Ziffern: lesbar, auch wo sie über einer Linie stehen.
-        feld = dict(facecolor="white", edgecolor="none", pad=1.5)
+        # Feld in der Farbe des Grunds hinter den Ziffern: lesbar, auch wo sie über einer Linie stehen.
+        feld = dict(facecolor=GRUND, edgecolor="none", pad=1.5)
         ax.annotate(mz(unten), (unten, 1), xytext=(-6, 0), textcoords="offset points",
                     ha="right", va="center", fontweight="bold", bbox=feld)
         ax.annotate(mz(oben), (oben, 1), xytext=(6, 0), textcoords="offset points",
