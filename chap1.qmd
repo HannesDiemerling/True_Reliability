@@ -326,11 +326,14 @@ def server(input, output, session):
         if schoen:
             # Verschiebung benennen: Pfeil vom wahren Wert zur Mitte der Ziehung,
             # an festen Stellen über den Balken (die höchsten Balken erreichen 57).
+            # Die Beschriftung steht links neben der Linie des wahren Werts, zweizeilig,
+            # damit sie auch am Handy keine Linie kreuzt. Links davon gibt es in dieser
+            # Höhe keine Balken.
             ax.annotate("", xy=(SCHOEN, 61), xytext=(WAHR, 61),
                         arrowprops=dict(arrowstyle="->", color=INK, linewidth=1.5,
                                         shrinkA=0, shrinkB=0))
-            t = ax.text((WAHR + SCHOEN) / 2, 67, "Verzerrung um 1,5 Minuten",
-                        va="center", ha="center", color=INK,
+            t = ax.text(WAHR - 0.35, 61, "Verzerrung um\n1,5 Minuten",
+                        va="center", ha="right", multialignment="right", color=INK,
                         bbox=dict(facecolor=GRUND, edgecolor="none", pad=1))
             t.set_in_layout(False)   # die Achsen bleiben in beiden Stellungen gleich groß
 

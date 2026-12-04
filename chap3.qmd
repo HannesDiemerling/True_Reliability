@@ -368,7 +368,10 @@ def server(input, output, session):
                    zorder=1, label="Fahrt ausgeschlossen")
         ax.scatter(X_ALT[m_alt], ALT[m_alt], s=56, color=GRAU, edgecolor=INK,
                    linewidth=0.9, zorder=3, label="Altes System, ausgewertet")
-        ax.scatter(X_SR[m_sr], SR[m_sr], s=56, color=NAVY, edgecolor=INK,
+        # SmartRail als Quadrate: Im dunklen Schema liegen Grau und Navy in der Helligkeit
+        # nah beieinander, die Form trennt die Gruppen auch in der Legende.
+        # s=44 statt 56, damit ein Quadrat so viel Fläche hat wie ein Kreis.
+        ax.scatter(X_SR[m_sr], SR[m_sr], s=44, marker="s", color=NAVY, edgecolor=INK,
                    linewidth=0.9, zorder=3, label="SmartRail, ausgewertet")
         mittel_alt = ALT[m_alt].mean()
         mittel_sr = SR[m_sr].mean()

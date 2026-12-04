@@ -226,8 +226,19 @@ def mz(x, n=1):
         t = t.lstrip("-")
     return t.replace("-", "−")
 
+def legende_breit(fig, ax, breite_px):
+    """Legende unter dem Plot: zweispaltig, wenn der Plot breit genug ist, sonst einspaltig."""
+    griffe, namen = ax.get_legend_handles_labels()
+    spalten = 2 if (breite_px or 0) >= 500 else 1
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=spalten)
+
+# Am Handy bekommt der Plot mehr Höhe, weil die Legende dort einspaltig ist
+HANDY_CSS = """
+@media (max-width: 575px) { #scatter_plot { height: 330px !important; } }
+"""
+
 app_ui = ui.page_fluid(
-    ui.tags.style(APP_CSS),
+    ui.tags.style(APP_CSS + HANDY_CSS),
     ui.tags.script(APP_JS),
     ui.card(
         ui.card_header("SmartRail: Wenn die schwierigen Fahrten fehlen"),
@@ -240,8 +251,9 @@ app_ui = ui.page_fluid(
             ui.output_ui("kennzahlen"),
             col_widths={"sm": (5, 7)},
         ),
-        # 330 px: Schritt-Leiste und App passen bei 1280 x 720 mit Luft ins Fenster.
-        ui.output_plot("scatter_plot", height="330px"),
+        # Am Laptop ist die Legende zweispaltig: Die Datenfläche ist größer als mit 330 px
+        # und einspaltiger Legende, und Schritt-Leiste und App passen bei 1280 x 720 mit Luft ins Fenster.
+        ui.output_plot("scatter_plot", height="310px"),
     ),
 )
 
@@ -277,7 +289,7 @@ def server(input, output, session):
         ax.set_xlabel("Streckenkomplexität (1 bis 10)")
         ax.set_ylabel("Eingesparte Minuten")
         titel(fig, "Welche Fahrten zählen?")
-        legende_unten(fig, ax)
+        legende_breit(fig, ax, session.clientdata.output_width("scatter_plot"))
         return fig
 
     @render.ui

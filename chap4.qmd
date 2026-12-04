@@ -229,6 +229,17 @@ def noetige_fahrten(grenze):
     treffer = np.where(FEHLER <= grenze)[0]
     return int(N_WERTE[treffer[0]]) if len(treffer) else None
 
+def legende_breit(fig, ax, breite_px):
+    """Legende unter dem Plot: zweispaltig, wenn der Plot breit genug ist, sonst einspaltig."""
+    griffe, namen = ax.get_legend_handles_labels()
+    spalten = 2 if (breite_px or 0) >= 500 else 1
+    return fig.legend(griffe, namen, loc="outside lower center", ncols=spalten)
+
+# Am Handy bekommt der Plot mehr Höhe, weil die Legende dort einspaltig ist
+HANDY_CSS = """
+@media (max-width: 575px) { #precision_plot { height: 330px !important; } }
+"""
+
 # Der Regler zeigt Dezimalzahlen sonst mit Punkt an.
 KOMMA_JS = """
 $(document).on("shiny:sessioninitialized", function () {
@@ -240,7 +251,7 @@ $(document).on("shiny:sessioninitialized", function () {
 """
 
 app_ui = ui.page_fluid(
-    ui.tags.style(APP_CSS),
+    ui.tags.style(APP_CSS + HANDY_CSS),
     ui.tags.script(APP_JS),
     ui.card(
         ui.card_header("SmartRail: Planung der Pilotphase"),
@@ -253,8 +264,9 @@ app_ui = ui.page_fluid(
             ui.output_ui("kennzahlen"),
             col_widths={"sm": (5, 7)},
         ),
-        # 330 px: Schritt-Leiste und App passen bei 1280 x 720 mit Luft ins Fenster.
-        ui.output_plot("precision_plot", height="330px"),
+        # Am Laptop ist die Legende zweispaltig: Die Datenfläche ist größer als mit 330 px
+        # und einspaltiger Legende, und Schritt-Leiste und App passen bei 1280 x 720 mit Luft ins Fenster.
+        ui.output_plot("precision_plot", height="310px"),
     ),
     ui.tags.script(KOMMA_JS),
 )
@@ -303,7 +315,7 @@ def server(input, output, session):
         ax.set_xlabel("Fahrten in der Pilotphase")
         ax.set_ylabel("Schätzfehler (Minuten)")
         titel(fig, "Fahrten und Schätzfehler")
-        legende_unten(fig, ax)
+        legende_breit(fig, ax, session.clientdata.output_width("precision_plot"))
         return fig
 
     @render.ui
