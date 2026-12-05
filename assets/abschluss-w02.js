@@ -1433,7 +1433,7 @@
     }
 
     /* ---------- Skala ---------- */
-    h.flaeche(skalaEl, function (svg, b, hh) {
+    var skala = h.flaeche(skalaEl, function (svg, b, hh) {
       leeren(svg);
       klasseDanach(wurzel, "ist-eng", !ctx.schmal() && b < 800);
       if (!(b > 40 && hh > 40)) { S = null; return; }
@@ -1463,7 +1463,13 @@
       S.mess = h.sv("line", { "class": "w2-f__mess", y1: yB - 14, y2: yB + 14 }, gI);
       S.lo = h.sv("text", { "class": "w2-f__grenze", y: yB - 17, "text-anchor": "middle" }, gI);
       S.hi = h.sv("text", { "class": "w2-f__grenze", y: yB - 17, "text-anchor": "middle" }, gI);
-      S.unter = h.sv("text", { "class": "w2-f__unter", y: yB + 37, "text-anchor": "middle" }, gI);
+      /* Beschriftung fest rechts der Mindestwirkung, bündig mit dem Ende der Achse: So kreuzt sie
+         keine Linie und springt beim Bedienen nicht. Die Fassung richtet sich nach dem längsten
+         möglichen Text (Messwert 5,0, 500 Fahrten), gemessen beim Zeichnen. */
+      S.unter = h.sv("text", { "class": "w2-f__unter", x: (b - re).toFixed(1), y: yB + 37, "text-anchor": "end" }, gI);
+      var platz = b - re - X(F_MIND) - 10;
+      S.unterArt = 2;
+      while (S.unterArt > 0 && textBreite(S.unter, unterText(S.unterArt, F_M[1], F_HB[0])) > platz) { S.unterArt--; }
       S.koerper = h.sv("rect", { "class": "w2-f__koerper", y: yB - 16, height: 32 }, gI);
       S.gL = h.sv("g", { "class": "w2-f__griff" }, gI);
       S.gR = h.sv("g", { "class": "w2-f__griff" }, gI);
@@ -1504,6 +1510,23 @@
       });
       lageZeigen();
     });
+    /* Die Fassung der Beschriftung wird an der Schrift gemessen: Kommt die Schrift erst nach dem
+       ersten Zeichnen, wird einmal neu gezeichnet. */
+    if (document.fonts && document.fonts.status !== "loaded" && document.fonts.ready) {
+      document.fonts.ready.then(function () { skala.neu(); });
+    }
+    /* Beschriftung unter dem Intervall in drei Längen: mit Messwert, ohne, ganz kurz */
+    function unterText(art, mw, hbw) {
+      var n = h.zahl(fFahrten(fRund(hbw)), 0);
+      if (art === 0) { return "Breite wie bei " + n + " Fahrten"; }
+      return (art === 2 ? "Messwert " + h.zahl(fRund(mw), 1) + " · " : "") + "so breit wie bei rund " + n + " Fahrten";
+    }
+    function textBreite(el, t) {
+      var w = 0;
+      el.textContent = t;
+      try { w = el.getComputedTextLength(); } catch (_) { w = 0; }
+      return w > 0 ? w : t.length * 7;
+    }
     function grenzText() {
       return fuellen("Messwert %m%, Intervall von %lo% bis %hi% Minuten, so breit wie bei rund ") + h.zahl(fFahrten(fRund(hb)), 0) + " Fahrten";
     }
@@ -1517,9 +1540,7 @@
       S.gR.setAttribute("transform", "translate(" + x1.toFixed(1) + " 0)");
       S.lo.setAttribute("x", x0.toFixed(1)); S.hi.setAttribute("x", x1.toFixed(1));
       S.lo.textContent = fuellen("%lo%"); S.hi.textContent = fuellen("%hi%");
-      var breit = S.b < 420 ? 118 : 150;
-      S.unter.setAttribute("x", h.begrenzen(xm, breit, S.b - breit).toFixed(1));
-      S.unter.textContent = (S.b < 420 ? "" : "Messwert " + fuellen("%m%") + " · ") + "so breit wie bei rund " + h.zahl(fFahrten(fRund(hb)), 0) + " Fahrten";
+      S.unter.textContent = unterText(S.unterArt, m, hb);
       [S.koerper, S.gL, S.gR].forEach(function (e) { if (e.wspGriff) { e.wspGriff.neu(); } });
     }
 
